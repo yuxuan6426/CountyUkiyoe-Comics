@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light;
+  --ink: #20252b;
+  --muted: #68717a;
+  --paper: #f4f2ed;
+  --card: #fffefa;
+  --line: #d9d6cf;
+  font-family: "Atkinson Hyperlegible Next", "Microsoft YaHei", system-ui, sans-serif;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.65; }
+
+a { color: inherit; text-decoration-thickness: .08em; text-underline-offset: .18em; }
+
+.masthead { padding: 12px max(18px, calc((100vw - 740px) / 2)); background: #19212a; color: #f8f4e9; }
+.masthead a { text-decoration: none; font-size: 14px; font-weight: 700; }
+
+.index, .chapter { width: min(100%, 760px); margin: 0 auto; padding: 24px 16px 64px; }
+.hero { padding: 44px 18px; }
+.hero h1, .chapter-intro h1 { max-width: 18ch; margin: .2em 0 .4em; font-size: clamp(34px, 8vw, 58px); line-height: 1.13; letter-spacing: -.035em; }
+.hero > p:not(.eyebrow) { max-width: 56ch; font-size: 18px; }
+.credits, .cast, small { color: var(--muted); font-size: 13px; }
+.eyebrow { margin: 0; color: #9a4b35; font-size: 12px; font-weight: 800; letter-spacing: .11em; }
+
+.chapters { display: grid; gap: 12px; }
+.chapters article { padding: 18px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.chapters h2 { margin: .25em 0; font-size: 22px; }
+.chapters article > p:not(.eyebrow) { margin: .45em 0 1em; color: #424951; }
+
+.chapter { padding-top: 12px; }
+.chapter-nav { display: flex; min-height: 42px; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; }
+.chapter-intro { padding: 34px 14px 24px; }
+.chapter-intro > p:not(.eyebrow):not(.cast) { max-width: 60ch; font-size: 17px; }
+.long-scroll { display: grid; gap: 14px; }
+.panel { margin: 0; overflow: hidden; border: 1px solid #cbc7bf; border-radius: 4px; background: #e7e1d6; }
+.panel img { display: block; width: 100%; height: auto; }
+.accessible-text { padding: 22px 12px; }
+.accessible-text details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.accessible-text summary { cursor: pointer; font-weight: 700; }
+.accessible-text li { margin: .7em 0; }
+.chapter-nav-bottom { padding: 16px 8px; }
+
+@media (min-width: 600px) {
+  .index, .chapter { padding-inline: 24px; }
+  .chapters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chapter-intro { padding-inline: 22px; }
+  .long-scroll { gap: 20px; }
+}
