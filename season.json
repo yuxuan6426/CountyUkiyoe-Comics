@@ -1,0 +1,287 @@
+{
+  "title": "县城浮世绘·第一季：面子、里子与一张账单",
+  "synopsis": "以彩色写实手机竖屏条漫描绘县城熟人社会里的日常处境、消费反差与情绪转折。十二话各自独立成篇，不虚构跨话人物关联，忠实呈现档案中并存的多版本叙述与具体行为细节，在克制写实的光影与市井对白中照见县城人的体面、精打细算、执念与自我安放。",
+  "chapters": [
+    {
+      "title": "第一话：预约两天八十八，凌晨借油两百块",
+      "arc": "体面与里子",
+      "logline": "在整条街统一定价八十八元、十来平米的县城步行街理发店里，须提前两天预约的陆国富端足了发型总监的体面派头，转身却在打烊后给洗头膏兑水、自取叠券拼好饭，并在凌晨一点半站在加油站冷风里拨通借两百块油钱的电话。",
+      "character_ids": [
+        5,
+        1122
+      ],
+      "cast_names": [
+        "县城陆国富",
+        "县城理发师"
+      ],
+      "references": [
+        {
+          "id": 5,
+          "slug": "0005-lu-guofu",
+          "name": "县城陆国富",
+          "source_indices": [
+            16,
+            260,
+            292
+          ]
+        },
+        {
+          "id": 1122,
+          "slug": "1122-county-barber",
+          "name": "县城理发师",
+          "source_indices": [
+            260
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "午后县城步行街十来平小理发店门口，没预约上门只剪发的男顾客被门口拉长脸的理发师冷淡打发。",
+          "visible_text": [
+            "步行街二十家店，剪头全收八十八。",
+            "没预约？单剪坐那儿等会儿吧。"
+          ],
+          "transcript": "【旁白】步行街二十家店，剪头全收八十八。\n【县城理发师】没预约？单剪坐那儿等会儿吧。",
+          "image_alt": "午后的县城老商业步行街，狭窄的十来平米理发店玻璃门前，黄染短发扎小辫、手臂有纹身的县城理发师拉长着脸靠门看手机，冷淡打发推门进来的戴眼镜男顾客；玻璃门内可见穿黑衬衫灰粉紧身裤的陆国富背影。",
+          "prompt": "2:3竖幅手机彩色写实条漫，准确的中国县城生活空间细节，自然午后日光。外景中远景，县城老商业步行街铺面紧凑，地面铺着磨损的灰红水泥砖，墙角有陈旧市井痕迹。十来平米狭窄理发店玻璃门口，严格参照人物参考图 1122-county-barber（县城理发师）：约30岁中国男性，偏瘦脸型，五官普通却神态冷淡自信、拉长着脸，黄染短发在脑后扎小辫，小臂露纹身，穿无任何品牌标识的深色户外硬壳外套（袖口微挽）、深色长裤与厚底越野鞋，斜靠门框，左手夹着理发剪与梳子，右手拿手机（手机背面朝向镜头，不显示任何屏幕界面），正斜眼打量门口来客。门前站着一名约35岁普通县城男顾客（圆润平实面孔、短黑发略厚重、戴黑色细框眼镜、穿微旧藏青色拉链夹克与深蓝牛仔裤），手推玻璃门略显局促。透过玻璃门可见狭窄店内中景处，严格参照人物参考图 0005-lu-guofu（县城陆国富：约36岁瘦长脸、高颧骨、黑短发脑后扎小辫、修身黑衬衫、灰粉色紧身长裤）正背对门口在镜台前整理工具。画面左上方设白底黑细边矩形旁白框，框内居中排印清晰简体中文：“步行街二十家店，剪头全收八十八。”；画面中右部设指向 1122-county-barber 嘴部的白底椭圆对话气泡，框内排印清晰简体中文：“没预约？单剪坐那儿等会儿吧。”（文字框内不印外引号，四周留白充足）。画面中除上述两处指定文字外，严禁出现任何其他文字、乱码、店铺招牌字、价目表、品牌标识、真实个人头像或社交媒体UI。"
+        },
+        {
+          "beat": "十来平逼仄小店里两人错身都难，陆国富猛喷香水摆足总监派头，立下提前两天小程序预约的规矩。",
+          "visible_text": [
+            "十来平小店，香水喷得像杀虫剂。",
+            "找我得提前两天小程序约。"
+          ],
+          "transcript": "【旁白】十来平小店，香水喷得像杀虫剂。\n【县城陆国富】找我得提前两天小程序约。",
+          "image_alt": "仅十来平米的狭长理发店内，陆国富穿黑衬衫和灰粉紧身裤站在大镜子前，仰头往脖颈猛喷大团香水雾；戴眼镜的男顾客拘谨地坐在塑料圆凳上，另一名黄发理发师在狭窄过道侧身挤过。",
+          "prompt": "2:3竖幅手机彩色写实条漫，中国县城小理发店写实内景，午后斜射自然光与室内日光灯混合光影。室内纵深中景，仅十来平米的狭长理发店逼仄拥挤，墙面泛黄，角落衣架上挂着一件无任何品牌标识的深炭黑色硬壳户外冲锋衣外套。前景主体严格参照人物参考图 0005-lu-guofu（县城陆国富）：约36岁中国男性，瘦长脸，较高颧骨，黑色短发在脑后扎小辫，穿修身黑色长袖衬衫（袖口微挽）、灰粉色紧身长裤与无任何品牌标识的深色机能越野鞋，正站在理发镜前微仰下巴，手持一只无标签透明玻璃香水瓶往自己脖颈和胸前猛按喷头，大团细密香水雾在光线中散开。中景墙边塑料圆凳上，承接上一幅同一位戴黑色细框眼镜、穿藏青色夹克的男顾客并拢双膝拘谨坐着；后景狭窄过道里，严格参照人物参考图 1122-county-barber（县城理发师，黄染短发扎小辫、露小臂纹身、穿深色无标户外外套）正侧身勉强挤过。画面左上方设白底黑细边矩形旁白框，框内排印清晰简体中文：“十来平小店，香水喷得像杀虫剂。”；画面右中部设指向 0005-lu-guofu 嘴部的白底椭圆对话气泡，框内排印清晰简体中文：“找我得提前两天小程序约。”（文字框内不印外引号，四周留白充足）。严禁出现任何其他文字、乱码、墙面海报字、瓶身商标、品牌标识或手机UI。"
+        },
+        {
+          "beat": "陆国富上手剪发，一边端着权威架子挑剔顾客头型难剪，一边顺口催促办卡。",
+          "visible_text": [
+            "就你这头，一般人真剪不了。",
+            "办张卡吧，单剪一次八十八。"
+          ],
+          "transcript": "【县城陆国富】就你这头，一般人真剪不了。\n【县城陆国富】办张卡吧，单剪一次八十八。",
+          "image_alt": "理发椅前中近景，男顾客摘下黑框眼镜围着深色围布端坐，陆国富站在椅后，一手捏起顾客头顶发茬审视，一手悬着剪刀，神情笃定傲慢地边剪边催办卡。",
+          "prompt": "2:3竖幅手机彩色写实条漫，写实光影与细腻人物表情。室内理发椅前中近景，承接前两幅连续空间与人物衣着：男顾客已摘下黑色细框眼镜放在前景旧木纹镜台台面上，身穿深灰色无字理发围布端坐在旧皮质理发椅上，眼神老实局促。椅后站立主体严格参照人物参考图 0005-lu-guofu（县城陆国富）：约36岁瘦长脸、高颧骨、脑后扎黑色小辫，穿同一件黑色修身长袖衬衫与灰粉色紧身长裤，神态自信笃定、微眯双眼摆出权威造型师姿态，左手手指捏起男顾客头顶一撮发茬挑剔审视，右手持银色金属理发剪悬停在半空，午后光束里飘着细碎发茬。画面左上方与右中部分别设两个连贯指向 0005-lu-guofu 嘴部的白底椭圆对话气泡，上方气泡排印清晰简体中文：“就你这头，一般人真剪不了。”，下方气泡排印清晰简体中文：“办张卡吧，单剪一次八十八。”（框内不印外引号，每框少字易读、留白充足）。画面严禁出现任何额外文字、乱码、镜面贴纸字、品牌标识或伪造价目单。"
+        },
+        {
+          "beat": "剪完发陆国富专门给顾客戴回眼镜，痛批“上一位理发师”剪斜了没层次，却忘了上次也是他剪的。",
+          "visible_text": [
+            "上次那人给你剪斜了，没层次！",
+            "他忘了，上回也是他给剪的。"
+          ],
+          "transcript": "【县城陆国富】上次那人给你剪斜了，没层次！\n【旁白】他忘了，上回也是他给剪的。",
+          "image_alt": "理发镜前过肩近景，陆国富俯身郑重给男顾客戴回黑框眼镜，手指着镜中顾客两侧鬓角一脸嫌弃地挑剔上一任手艺；男顾客透过镜片望着镜子，一脸欲言又止的无奈。",
+          "prompt": "2:3竖幅手机彩色写实条漫，镜面反射构图，写实自然肤质与微表情。室内理发镜前过肩近景，承接前三幅人物连续性：男顾客头发两侧已修剪整齐，仍围着深灰色无字围布坐在椅上；严格参照人物参考图 0005-lu-guofu（县城陆国富，约36岁瘦长脸、高颧骨、黑短发扎小辫、黑衬衫、灰粉紧身裤）俯身站在椅侧，左手刚把那副黑色细框眼镜郑重架回男顾客鼻梁上，右手食指点向男顾客鬓角两侧，眉头微蹙、满脸痛心疾首与嫌弃地指点。正面大镜子清晰映出两人的脸：陆国富神色傲慢笃定，男顾客隔着镜片看着他，嘴角微抿、欲言又止又憋着无奈。画面右上方设指向 0005-lu-guofu 嘴部的白底椭圆对话气泡，框内排印清晰简体中文：“上次那人给你剪斜了，没层次！”；画面左下方设白底黑细边矩形旁白框，框内排印清晰简体中文：“他忘了，上回也是他给剪的。”（框内不印外引号，留白充足）。画面严禁出现任何其他文字、乱码、品牌标识或额外标牌。"
+        },
+        {
+          "beat": "傍晚送走客人拉开旧抽屉，八十八元的高冷排面底下，塞满的全是平时三十块一单攒下的皱巴零钱。",
+          "visible_text": [
+            "平时三十三十地挣，抽屉里全是零钱。"
+          ],
+          "transcript": "【旁白】平时三十三十地挣，抽屉里全是零钱。",
+          "image_alt": "傍晚微暗的理发店里，男顾客推门离去，另一名理发师背起包下班；前景陆国富拉开掉漆的镜台木抽屉，里面没有整沓大钞，塞满了揉得皱巴巴的小额零钱，他敛去笑意低头塞钱。",
+          "prompt": "2:3竖幅手机彩色写实条漫，傍晚室内外冷暖过渡自然光影。微俯拍中近景，承接前幅同一间十来平理发店：后景玻璃门外天色渐暗成暮蓝，穿藏青夹克戴眼镜的男顾客已推门走出街道，严格参照人物参考图 1122-county-barber（县城理发师，黄染短发扎小辫、深色无标户外外套）正单肩背起黑色无标背包准备下班离店。前景旧木纹镜台前，严格参照人物参考图 0005-lu-guofu（县城陆国富，约36岁瘦长脸、高颧骨、扎小辫、黑衬衫、灰粉紧身裤）拉开掉漆的木抽屉，抽屉内杂乱塞满一团团揉皱折角的五元、十元、二十元质感零散纸币（仅以写实色彩和折痕表现零钱杂乱感，不刻画任何细微票面文字或人像），陆国富垂下眼帘将手里的纸币往抽屉里按，白天那副总监派头消散，神色沉默平淡。画面左上方设白底黑细边矩形旁白框，框内居中排印清晰简体中文：“平时三十三十地挣，抽屉里全是零钱。”（框内不印外引号，留白充足）。画面严禁出现任何其他文字、乱码、清晰货币字样、伪造票据或品牌标识。"
+        },
+        {
+          "beat": "入夜打烊拉下半截卷帘门，陆国富弯腰在水池边往空洗头膏桶里灌自来水，裤脚露出一截起球的廉价薄袜。",
+          "visible_text": [
+            "两块钱的起球袜，兑了水的洗头膏。",
+            "晃晃还能顶半个月。"
+          ],
+          "transcript": "【旁白】两块钱的起球袜，兑了水的洗头膏。\n【县城陆国富】晃晃还能顶半个月。",
+          "image_alt": "夜晚拉下一半卷帘门的理发店后角，冷白灯光下，陆国富弯腰站在不锈钢洗头池边，拿着白色大号洗头膏空桶对准水龙头灌自来水摇晃；紧身灰粉裤脚上缩，露出一双松垮起球的浅灰薄袜。",
+          "prompt": "2:3竖幅手机彩色写实条漫，夜晚室内单盏节能灯冷白写实光影。室内低机位中景，店铺前门镀锌卷帘门已拉下一半，隔绝街面，店内只留后角不锈钢洗头池上方一盏冷白裸灯亮着。严格参照人物参考图 0005-lu-guofu（县城陆国富，约36岁瘦长脸、高颧骨、脑后扎小辫、穿同一件黑衬衫与灰粉色紧身长裤、无标深色机能越野鞋）正弯腰弓背站在狭窄水池边，双手抱住一只拧开盖子、无任何商标文字的白色大号塑料洗头膏桶，将桶口直接怼在自来水龙头下接水并用力晃荡，桶口泛出稀薄水泡。因弯腰弓腿动作，他紧绷的灰粉色裤管向上缩起一截，清晰露出脚踝上松垮变形、表面布满毛球的浅灰色廉价薄袜。画面左上方设白底黑细边矩形旁白框，框内排印清晰简体中文：“两块钱的起球袜，兑了水的洗头膏。”；画面右中部设指向 0005-lu-guofu 嘴部的白底椭圆对话气泡，框内排印清晰简体中文：“晃晃还能顶半个月。”（框内不印外引号，留白充足）。画面严禁出现任何其他文字、乱码、洗发水瓶身标签字或品牌标识。"
+        },
+        {
+          "beat": "陆国富套上光鲜挺括的硬壳户外外套出门，却拐进背街小快餐铺窗口，自取一份叠券买来、没舍得加肠的拼好饭。",
+          "visible_text": [
+            "一身光鲜行头，到店自取叠券拼好饭。",
+            "尾号零八，没加肠那份。"
+          ],
+          "transcript": "【旁白】一身光鲜行头，到店自取叠券拼好饭。\n【县城陆国富】尾号零八，没加肠那份。",
+          "image_alt": "夜晚县城背街油腻的小巷里，陆国富在黑衬衫外穿上了挺括的深色硬壳冲锋衣、踩着机能越野鞋，打扮光鲜，却站在简陋快餐小铺窗口前，报尾号自取一份没有加肠的廉价一次性盒饭。",
+          "prompt": "2:3竖幅手机彩色写实条漫，县城夜晚背街巷弄写实市井光影。外景中景，潮湿的柏油小巷地面映着油腻暖黄灯光。严格参照人物参考图 0005-lu-guofu（县城陆国富，约36岁瘦长脸、高颧骨、黑短发扎小辫），此时已在黑色衬衫外穿好白天挂在店里的那件无任何品牌标识的深炭黑色硬壳户外冲锋衣外套（拉链半拉露出黑衬衫领口），下穿灰粉色紧身长裤与无任何品牌标识的深色机能越野鞋（鞋帮遮住大半薄袜），一身户外机能行头在老旧街巷中显得格外挺括光鲜。他正站在一家简陋白瓷砖快餐小铺的推拉取餐小窗前，左手将手机背面朝向镜头晃了一下（不露手机屏幕与任何软件界面），右手从窗口内系围裙的中年摊主手里接过一只透明薄塑料袋，袋里装着一个廉价一次性发泡塑料餐盒，隐约可见素菜与白饭，没有烤肠。画面左上方设白底黑细边矩形旁白框，框内排印清晰简体中文：“一身光鲜行头，到店自取叠券拼好饭。”；画面右中部设指向 0005-lu-guofu 嘴部的白底椭圆对话气泡，框内排印清晰简体中文：“尾号零八，没加肠那份。”（框内不印外引号，留白充足）。全图严禁出现任何店铺招牌字、贴纸字、外卖平台标志、服装鞋履品牌标识、手机屏幕UI或乱码。"
+        },
+        {
+          "beat": "深夜冷清的小店里，陆国富敞着光鲜外套独自坐在理发椅上扒着廉价白饭素菜，手边镜台搁着香水瓶与车钥匙。",
+          "visible_text": [
+            "省下配送费，关起门来对付一口。"
+          ],
+          "transcript": "【旁白】省下配送费，关起门来对付一口。",
+          "image_alt": "深夜半拉卷帘门的昏暗理发店内，陆国富敞着深色硬壳外套独自坐在理发椅上，膝头垫着塑料袋低头扒着素淡盒饭；一旁的镜台上摆着半瓶香水和一把无标黑色汽车钥匙。",
+          "prompt": "2:3竖幅手机彩色写实条漫，深夜室内幽暗静谧写实光影。室内中近景，半拉卷帘门的十来平理发店里大灯已关，只剩镜台边缘一条微弱暖白灯带亮着。严格参照人物参考图 0005-lu-guofu（县城陆国富，约36岁瘦长脸、高颧骨、脑后扎小辫，敞着无标深炭黑色硬壳户外冲锋衣外套，内穿黑衬衫、灰粉色紧身长裤与无标深色机能越野鞋），独自一人窝坐在白天的理发椅上，膝头垫着透明塑料袋，端着打开的一次性塑料盒饭，低头用木筷默默往嘴里扒白米饭和青菜。前景右侧旧木纹镜台台面上，并排摆放着白天那只透明无标香水瓶和一把无任何车标图案的黑色汽车遥控钥匙；镜面深处映出他冷清疲惫的侧影。画面左上方暗部留白处设白底黑细边矩形旁白框，框内居中排印清晰简体中文：“省下配送费，关起门来对付一口。”（框内不印外引号，留白充足）。画面严禁出现任何其他文字、乱码、车标或品牌标识。"
+        },
+        {
+          "beat": "凌晨一点半，车停在县城加油站外暗影里油箱盖敞着，陆国富站在冷风中硬着头皮给老同学打电话借两百块加油。",
+          "visible_text": [
+            "凌晨一点半，县城加油站外。",
+            "没睡吧老同学？先借两百块加个油。"
+          ],
+          "transcript": "【旁白】凌晨一点半，县城加油站外。\n【县城陆国富】没睡吧老同学？先借两百块加个油。",
+          "image_alt": "凌晨一点半的县城公路边，远处加油站顶棚亮着惨白灯光，近处暗影里停着一台油箱盖弹开的深色轿车；陆国富穿着硬壳冲锋衣缩在冷风里，一手插兜一手把手机贴在耳边尴尬地借两百块油钱。",
+          "prompt": "2:3竖幅手机彩色写实条漫，凌晨寒夜公路与远处加油站冷白顶灯强烈明暗对比。夜外景中近景，凌晨一点半的县城城郊公路边缘，后景远处一座加油站顶棚亮着清冷惨白的灯光（顶棚、立柱与加油机均呈纯几何色块，无任何石化商标或文字），前景脱离灯区的树影暗处停着一台无任何车标的深色三厢轿车局部，车身侧后方的油箱外盖已经弹开敞着。严格参照人物参考图 0005-lu-guofu（县城陆国富，约36岁瘦长脸、高颧骨、脑后扎小辫，身穿同一件无标深炭黑色硬壳户外冲锋衣外套且拉链拉至胸口、灰粉色紧身长裤、无标深色机能越野鞋）站在车旁夜风里，肩膀微缩御寒，左手揣在冲锋衣兜里，右手把手机贴在右耳边通电话（手机背面朝外，不露任何屏幕界面）。冷白逆光勾勒出他高颧骨的瘦削侧脸，白天那种俯视客人的傲气彻底消失，眉宇紧蹙带着讪讪的局促与窘迫。画面左上方夜空处设白底黑细边矩形旁白框，框内排印清晰简体中文：“凌晨一点半，县城加油站外。”；画面右中部设指向 0005-lu-guofu 嘴部的白底椭圆对话气泡，框内排印清晰简体中文：“没睡吧老同学？先借两百块加个油。”（框内不印外引号，留白充足）。全图严禁出现任何其他文字、乱码、加油站字样、车牌号、车标、服装品牌标识或手机UI。"
+        },
+        {
+          "beat": "电话打完尚未有回音，陆国富握着手机独自站在凌晨空旷的加油站灯影边缘等着，油箱盖仍敞在风里。",
+          "visible_text": [
+            "白天找他剪头，提前两天约，八十八。",
+            "此刻油箱盖敞着，他在风里等那两百块。"
+          ],
+          "transcript": "【旁白】白天找他剪头，提前两天约，八十八。\n【旁白】此刻油箱盖敞着，他在风里等那两百块。",
+          "image_alt": "凌晨一点半空无一人的县城公路边，加油站冷白强光在潮湿路面上切出明暗分界线；陆国富垂手握着手机孤零零站在灯影边缘，身旁深色轿车的油箱盖依然敞着，在夜风里静静等待。",
+          "prompt": "2:3竖幅手机彩色写实条漫，电影感克制留白远景构图，凌晨冷雾与明暗交界写实夜景。夜外景大远景，凌晨一点半空旷寂静的县城公路与加油站交界处，加油站冷白色顶棚强光在潮湿灰黑柏油路面上切出一道清晰的明暗分界线，四周空无一人，薄雾清冷（全图建筑、油机、路边无任何招牌文字、路牌文字或商标）。在画面中下部明暗交界处，严格参照人物参考图 0005-lu-guofu（县城陆国富，约36岁瘦长脸、高颧骨、脑后小辫被夜风吹动，穿同一件无标深炭黑色硬壳户外冲锋衣外套、灰粉色紧身长裤与无标深色机能越野鞋）已把手机从耳边放下，右手垂在身侧握着手机（手机屏幕朝向他大腿内侧、背对镜头，仅有一抹微弱冷光映亮指节），左手插在衣兜里；他身旁暗影里的无标深色轿车局部依然敞着弹开的油箱盖。他低头静静站在冷风里等待尚未到来的回复，挺括的外套轮廓在空旷夜色中显得孤单而单薄。画面左上方深色夜空留白处设白底黑细边矩形旁白框，框内排印清晰简体中文：“白天找他剪头，提前两天约，八十八。”；画面右下方深色路面暗部留白处设第二个白底黑细边矩形旁白框，框内排印清晰简体中文：“此刻油箱盖敞着，他在风里等那两百块。”（框内不印外引号，四周留白充足，字迹端正清晰）。全图严禁出现任何其他文字、乱码、车牌、车标、品牌标识或社交媒体转账界面。"
+        }
+      ]
+    },
+    {
+      "title": "第二话：人造草皮上的“人间四月天”",
+      "arc": "出片与落差",
+      "logline": "周末县城体育场跑道中央的人造草皮上，克里斯汀娜与露营客摆开折叠椅、外卖盒与手冲壶，在风吹草皮渣、小飞虫和上风向厕所气息之间连拍几百张“松弛感”照片，却在收起屏幕后面对尚未发出的定位与真实现场。",
+      "character_ids": [
+        31,
+        223
+      ],
+      "cast_names": [
+        "县城克里斯汀娜",
+        "县城露营客"
+      ],
+      "references": [
+        {
+          "id": 31,
+          "slug": "0031-christina-han",
+          "name": "县城克里斯汀娜",
+          "source_indices": [
+            140,
+            191,
+            228,
+            229,
+            232,
+            245,
+            249,
+            117,
+            126,
+            187,
+            251,
+            253,
+            122,
+            189,
+            238
+          ]
+        },
+        {
+          "id": 223,
+          "slug": "0223-county-camper",
+          "name": "县城露营客",
+          "source_indices": [
+            140,
+            288
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "建置环境：县城老体育场跑道中央的人造草皮露营阵仗",
+          "visible_text": [
+            "周末的县城老体育场，红塑胶跑道围着一块泛旧的人造草皮。",
+            "不远处的砖砌公厕正好在上风向。"
+          ],
+          "transcript": "旁白：周末的县城老体育场，红塑胶跑道围着一块泛旧的人造草皮。\n旁白：不远处的砖砌公厕正好在上风向。",
+          "image_alt": "俯瞰远景镜头下，中国小县城老式体育场红白塑胶跑道环绕着一大片略显磨损的深绿色人造草皮。草皮一角支着两把折叠椅和一张低矮折叠桌，上方远端看台旁可见一座带男女图标的砖砌公厕，旁边几棵杨树被风吹得微斜。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture, amber warm afternoon sunlight and cool slate shadows. High-angle wide establishing shot of an old Chinese county stadium: faded red running track encircling a patch of worn artificial turf. On one corner of the artificial turf, two folding camp chairs and a small low folding table are set up; in the upper background near concrete bleachers stands a brick public restroom building with simple gender icons, upwind with poplar trees bending slightly in the breeze. Place two clean white rectangular narration boxes with crisp black Simplified Chinese text: top-left box reads '周末的县城老体育场，红塑胶跑道围着一块泛旧的人造草皮。', bottom-right box reads '不远处的砖砌公厕正好在上风向。'. Leave generous whitespace inside boxes, no gibberish, no brand logos, no UI overlays."
+        },
+        {
+          "beat": "人物登场：克里斯汀娜穿轻户外外套在折叠桌前摆盘外卖与小画具",
+          "visible_text": [
+            "角度再往左偏一点，把跑道线裁出去。",
+            "拍出来得像在郊外河滩。"
+          ],
+          "transcript": "克里斯汀娜：角度再往左偏一点，把跑道线裁出去。\n克里斯汀娜：拍出来得像在郊外河滩。",
+          "image_alt": "克里斯汀娜参考图中那位30岁左右、编着一条黑长辫、戴透明圆框眼镜、穿橄榄绿轻户外外套与浅米长裤的女性，蹲在低矮折叠桌前调整牛皮纸外卖盒、搪瓷杯和一盒小水彩画具的位置，抬眼朝镜头外比划取景角度。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture, warm amber daylight. Medium shot referencing character 0031-christina-han: the 30-year-old Chinese woman with an oval face, close-set small double eyelids, thin long brows, straight nose, fuller upper lip, tiny mole near her ear, black hair braided into one long plait, transparent round-frame glasses, wearing an olive-green light outdoor jacket and light beige trousers. She kneels beside a small low folding table on the artificial turf of the county stadium, carefully arranging unbranded kraft takeaway boxes, an enamel mug, and a compact watercolor sketch kit while gesturing with one hand to crop out the red running track. Clean white speech bubbles with crisp black Simplified Chinese text: top bubble pointing to her reads '角度再往左偏一点，把跑道线裁出去。', lower-right bubble reads '拍出来得像在郊外河滩。'. No brand logos, no extra text, natural hands."
+        },
+        {
+          "beat": "同行对照：露营客坐在小折叠椅上举着无品牌微单连拍，脚边散落装备",
+          "visible_text": [
+            "已经连拍三百多张了，胳膊都酸了。",
+            "再坚持会儿，凑够六百张好挑。"
+          ],
+          "transcript": "县城露营客：已经连拍三百多张了，胳膊都酸了。\n克里斯汀娜：再坚持会儿，凑够六百张好挑。",
+          "image_alt": "露营客参考图中那位32岁左右、宽梨形脸、扎两条粗辫子、穿亮橙色宽松防风外套与卡其长裤的圆润女性，坐在小折叠椅上双手托着一台无品牌黑色微单相机正对着克里斯汀娜方向按快门，身旁放着未点燃的小营灯和鼓鼓囊囊的帆布装备袋。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture. Medium shot referencing character 0223-county-camper: the 32-year-old Chinese woman with a wide pear-shaped face, short thick brows, narrow eyes, low nose bridge, full lips, light freckles on cheeks, black hair in two thick braids, fuller build, wearing a bright orange loose windbreaker and khaki trousers. Seated on a small folding camp chair on the worn artificial turf, she holds a plain unbranded black mirrorless camera with both hands aiming toward the foreground, looking slightly tired; beside her chair sit an unlit small camp lantern and a stuffed canvas gear bag. Two clean white speech bubbles with crisp black Simplified Chinese text: top bubble from her reads '已经连拍三百多张了，胳膊都酸了。', bottom-left bubble from off-panel reads '再坚持会儿，凑够六百张好挑。'. No logos, no UI, no extra characters."
+        },
+        {
+          "beat": "具体化现场一：一阵风刮过，老草皮碎屑与浮尘扑向桌上的手冲杯与外卖",
+          "visible_text": [
+            "哗——一阵春风卷起塑料草丝和浮尘。",
+            "哎呀，草皮渣子全吹进杯子里了！"
+          ],
+          "transcript": "旁白：哗——一阵春风卷起塑料草丝和浮尘。\n克里斯汀娜：哎呀，草皮渣子全吹进杯子里了！",
+          "image_alt": "近景斜角镜头下，风把体育场地面磨损的深绿色塑料草皮碎屑和细灰吹起，几根碎草丝落进搪瓷杯和掀开盖子的外卖纸盒里；一旁的克里斯汀娜赶紧抬手护住桌面，眉头皱起。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture. Dynamic close-up angled shot of the low folding table on the artificial turf: a gust of dusty spring wind blows loose frayed green plastic grass fibers and fine dust across the tabletop, landing inside the white enamel mug and opened unbranded kraft takeaway box. On the right edge, the woman from 0031-christina-han (olive-green light outdoor jacket, transparent round glasses, long black braid) reaches out hastily to shield the food with a startled frown. Top narration box with crisp Simplified Chinese text: '哗——一阵春风卷起塑料草丝和浮尘。'; bottom speech bubble pointing to her reads '哎呀，草皮渣子全吹进杯子里了！'. Clean margins, no gibberish."
+        },
+        {
+          "beat": "具体化现场二：上风向吹来异味，两人同时皱眉捂鼻，画面反差陡增",
+          "visible_text": [
+            "上风向这风……怎么一股厕所味儿。",
+            "屏住气，快把最后那组端杯子的拍完！"
+          ],
+          "transcript": "县城露营客：上风向这风……怎么一股厕所味儿。\n克里斯汀娜：屏住气，快把最后那组端杯子的拍完！",
+          "image_alt": "双人中景，露营客一手捏着鼻子另一手还端着无品牌相机，表情窘迫；克里斯汀娜穿着橄榄绿外套坐在折叠椅上侧身摆出端起搪瓷杯的优雅姿势，但鼻尖微微皱起，眼神飘向侧面。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture. Medium two-shot on the county stadium artificial turf: on the left, the woman from 0223-county-camper (bright orange windbreaker, two thick braids, khaki trousers) pinches her nose with one hand while still holding the plain black mirrorless camera in the other, looking grimaced; on the right, the woman from 0031-christina-han (olive-green light outdoor jacket, beige trousers, transparent round glasses, long braid) sits poised on a folding chair holding the enamel mug in a relaxed pose while subtly scrunching her nose. Left speech bubble reads '上风向这风……怎么一股厕所味儿。', right speech bubble reads '屏住气，快把最后那组端杯子的拍完！'. No brand marks, no extra text."
+        },
+        {
+          "beat": "具体化现场三：小飞虫绕着甜腻外卖与脚踝盘旋，户外浪漫被琐碎打断",
+          "visible_text": [
+            "嗡嗡的小飞虫围着外卖盒转个不停。",
+            "脚踝又被叮了一口，这草地里也太招虫了。"
+          ],
+          "transcript": "旁白：嗡嗡的小飞虫围着外卖盒转个不停。\n县城露营客：脚踝又被叮了一口，这草地里也太招虫了。",
+          "image_alt": "低角度镜头聚焦在草皮上的脚踝、折叠椅腿和桌面边缘：几只细小黑飞虫在露出的外卖盒与搪瓷杯上方盘旋，露营客穿着卡其裤弯腰用手去挠脚踝，脸上满是烦躁。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture. Low-angle medium-close shot focusing on the worn artificial turf, folding chair legs, and table edge: tiny black midges hover over the open takeaway box and enamel mug, while the woman from 0223-county-camper (bright orange windbreaker, khaki trousers, two thick braids) bends down to scratch her ankle with an irritated expression. Top narration box reads '嗡嗡的小飞虫围着外卖盒转个不停。'; bottom speech bubble pointing to her reads '脚踝又被叮了一口，这草地里也太招虫了。'. Crisp Simplified Chinese text, clean whitespace, no gibberish."
+        },
+        {
+          "beat": "周围环境入侵：不远处跑道边传来居民遛狗与追孩子跑过的日常嘈杂",
+          "visible_text": [
+            "体育场边缘，追着孩子跑的大娘和散步的小狗经过。",
+            "这哪像欧洲小岛，比咱家门口老河沟子还热闹。"
+          ],
+          "transcript": "旁白：体育场边缘，追着孩子跑的大娘和散步的小狗经过。\n县城露营客：这哪像欧洲小岛，比咱家门口老河沟子还热闹。",
+          "image_alt": "中远景镜头，体育场草皮边沿，一位穿普通家居外套的县城大娘正弯腰追着蹒跚学步的小孩，旁边一只小黄狗在草皮边缘嗅闻；前景虚化处可见折叠椅一角和露营客无奈侧头的背影。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture. Medium-wide shot looking past the edge of the folding camp chairs toward the running track perimeter: an ordinary middle-aged county woman in casual everyday clothes chases after a toddler while a small yellow dog sniffs along the edge of the artificial turf; in the foreground right, the woman from 0223-county-camper (bright orange windbreaker, two thick braids) turns her head with a wry, helpless look. Top-left narration box reads '体育场边缘，追着孩子跑的大娘和散步的小狗经过。'; bottom speech bubble from her reads '这哪像欧洲小岛，比咱家门口老河沟子还热闹。'. No text on clothes, no logos."
+        },
+        {
+          "beat": "出片瞬间：两人凑在一块低头看相机小屏幕，滤镜拉满后呈现出截然不同的松弛感",
+          "visible_text": [
+            "你看这张，裁掉跑道再调个暖色调滤镜！",
+            "还真有“阳光正好、微风不燥”那味儿了。"
+          ],
+          "transcript": "克里斯汀娜：你看这张，裁掉跑道再调个暖色调滤镜！\n县城露营客：还真有“阳光正好、微风不燥”那味儿了。",
+          "image_alt": "肩部过肩特写镜头，克里斯汀娜与露营客并排坐在折叠椅上，两人凑近盯着相机背面小液晶屏：屏幕里显示出一张暖阳逆光、构图干净、只见绿草与搪瓷杯侧影的精致照片，与屏幕外略显杂乱的旧草皮形成鲜明对比。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture. Over-the-shoulder close-up shot of the two women sitting side by side on folding chairs—character 0031-christina-han (olive-green light outdoor jacket, transparent round glasses, one long black braid) and character 0223-county-camper (bright orange windbreaker, two thick braids)—leaning in to look at the small rear LCD screen of the unbranded black camera. On the glowing camera screen is a warm-toned, tightly cropped photo showing sunlit green grass and a woman holding an enamel mug, looking idyllic and serene, contrasting with the dusty artificial turf visible outside the camera frame. Top speech bubble from 0031 reads '你看这张，裁掉跑道再调个暖色调滤镜！'; bottom bubble from 0223 reads '还真有“阳光正好、微风不燥”那味儿了。'. No UI icons or English words on the camera."
+        },
+        {
+          "beat": "文案时刻：暮色初降，克里斯汀娜低头在手机上反复斟酌那句“人间四月天”文案与定位",
+          "visible_text": [
+            "“阳光正好，微风不燥，我是人间四月天……”",
+            "定位到底选郊外营地，还是干脆不带定位？"
+          ],
+          "transcript": "克里斯汀娜：“阳光正好，微风不燥，我是人间四月天……”\n克里斯汀娜：定位到底选郊外营地，还是干脆不带定位？",
+          "image_alt": "傍晚琥珀色余晖下，克里斯汀娜独自坐在折叠椅上，双腿微拢，低头看着手里亮着微光的普通智能手机屏幕（屏幕背对观众仅映出柔和光晕），手指停在屏幕上方迟迟没有点下去，旁边的画具盒还合着没打开。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture, late afternoon amber dusk and cool blue-slate shadows. Medium shot of character 0031-christina-han (30-year-old woman, oval face, transparent round glasses, black hair in one long braid, olive-green light outdoor jacket, light beige trousers) sitting on the folding chair on the stadium turf. She holds a plain smartphone angled away from the viewer so only a soft glow lights her face, her thumb hovering hesitantly over the screen while her unopened small watercolor box rests beside her on the table. Two clean white speech bubbles: upper bubble reads '“阳光正好，微风不燥，我是人间四月天……”', lower bubble reads '定位到底选郊外营地，还是干脆不带定位？'. Strictly no phone UI, no app icons, no readable text on the phone."
+        },
+        {
+          "beat": "克制结尾：体育场路灯亮起，两人提着折叠椅与袋子站在草皮边停顿片刻，决定尚未做出",
+          "visible_text": [
+            "夕阳落进看台后面，体育场高杆灯一盏盏亮起来。",
+            "照片挑好了，风里还飘着草皮渣，发送键却还没按下去。"
+          ],
+          "transcript": "旁白：夕阳落进看台后面，体育场高杆灯一盏盏亮起来。\n旁白：照片挑好了，风里还飘着草皮渣，发送键却还没按下去。",
+          "image_alt": "暮色蓝调时刻的远中景：体育场水泥看台后方晚霞褪尽，高杆照明灯刚亮起暖白光。克里斯汀娜与露营客已经收起折叠椅和帆布袋，站在红跑道与人造草皮交界处停下脚步回头望了一眼，微风吹起两人发梢，画面留白安静。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture, blue-hour twilight with cool slate shadows and warm stadium floodlights turning on above the concrete bleachers. Medium-wide shot at the border between the red running track and the worn artificial turf: character 0031-christina-han (olive-green light outdoor jacket, beige trousers, transparent round glasses, long black braid) and character 0223-county-camper (bright orange windbreaker, khaki trousers, two thick braids) stand side by side holding folded camp chairs and canvas gear bags, pausing silently to look back over the empty turf as evening wind stirs their hair. Top-left white narration box reads '夕阳落进看台后面，体育场高杆灯一盏盏亮起来。'; bottom-right white narration box reads '照片挑好了，风里还飘着草皮渣，发送键却还没按下去。'. Generous whitespace, restrained atmospheric pause, no logos, no extra text."
+        }
+      ]
+    }
+  ]
+}
