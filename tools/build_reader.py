@@ -19,7 +19,8 @@ def slugify(value):
     return "-".join(part for part in slug.split("-") if part) or "chapter"
 
 
-def page(title, description, main):
+def page(title, description, main, *, root=False):
+    asset_prefix = "" if root else "../../"
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -28,10 +29,10 @@ def page(title, description, main):
   <meta name="theme-color" content="#19212a">
   <meta name="description" content="{escape(description, quote=True)}">
   <title>{escape(title)} · 县城浮世绘</title>
-  <link rel="stylesheet" href="../../assets/reader.css">
+  <link rel="stylesheet" href="{asset_prefix}assets/reader.css">
 </head>
 <body>
-  <header class="masthead"><a href="../../index.html">县城浮世绘 · 竖屏连环画</a></header>
+  <header class="masthead"><a href="{asset_prefix}index.html">县城浮世绘 · 竖屏连环画</a></header>
   {main}
 </body>
 </html>
@@ -106,7 +107,7 @@ def build():
     <p>{escape(season["synopsis"])}</p><p class="credits">编剧与分镜 · Gemini Carbon　插画 · GPT Image</p></section>
   <section class="chapters" aria-label="章节目录">{''.join(summary_cards)}</section>
 </main>"""
-    (DIST / "index.html").write_text(page(title, season["synopsis"], index_main), encoding="utf-8")
+    (DIST / "index.html").write_text(page(title, season["synopsis"], index_main, root=True), encoding="utf-8")
     (DIST / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
     print(f"Built {len(chapters)} chapters")
 
