@@ -60,7 +60,7 @@ def chapter_html(chapter, ordinal, total, slug, previous, next_chapter):
         for ref in chapter["references"]
     )
     previous_link = f'<a rel="prev" href="../{previous}/index.html">← 上一话</a>' if previous else "<span></span>"
-    next_link = f'<a rel="next" href="../{next_chapter}/index.html">下一话 →</a>' if next_chapter else "<a href="../../index.html">回到目录 ↑</a>"
+    next_link = f'<a rel="next" href="../{next_chapter}/index.html">下一话 →</a>' if next_chapter else '<a href="../../index.html">回到目录 ↑</a>'
     main = f"""<main class="chapter">
   <nav class="chapter-nav">{previous_link}<span>{ordinal:02d} / {total:02d}</span>{next_link}</nav>
   <section class="chapter-intro"><p class="eyebrow">{ordinal:02d} · {escape(chapter["arc"])}</p>
