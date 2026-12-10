@@ -85,6 +85,8 @@ def chapter_html(chapter, ordinal, total, slug, previous, next_chapter):
     source_note = chapter.get("source_note")
     if source_note:
         source_list = f"<p>{escape(source_note)}</p>" + source_list
+    if sources and chapter.get("season") == 4:
+        source_list += "<p>本话为虚构连环画，人物塑造参考公开图鉴。</p>"
     main = f"""<nav class="chapter-nav chapter-nav-top" aria-label="章首导航">
     {previous_link}<span class="chapter-count">第 {ordinal} 话 / 共 {total} 话</span>{next_link}
   </nav>
