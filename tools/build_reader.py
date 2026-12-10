@@ -82,6 +82,9 @@ def chapter_html(chapter, ordinal, total, slug, previous, next_chapter):
         if sources else
         '<h2>人物材料</h2><p>本话人物与故事为原创虚构设定。</p>'
     )
+    source_note = chapter.get("source_note")
+    if source_note:
+        source_list = f"<p>{escape(source_note)}</p>" + source_list
     main = f"""<nav class="chapter-nav chapter-nav-top" aria-label="章首导航">
     {previous_link}<span class="chapter-count">第 {ordinal} 话 / 共 {total} 话</span>{next_link}
   </nav>
