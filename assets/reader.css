@@ -85,6 +85,8 @@ main { padding-block-end: max(3rem, env(safe-area-inset-bottom)); }
   line-height: 1.35;
 }
 
+.season-group + .season-group { margin-block-start: 2rem; }
+
 .chapters {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));

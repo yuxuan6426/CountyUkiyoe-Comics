@@ -77,6 +77,11 @@ def chapter_html(chapter, ordinal, total, slug, previous, next_chapter):
         f'<a class="next" rel="next" href="../{next_chapter}/index.html">下一话</a>'
         if next_chapter else '<a class="next" href="../../index.html">章节目录</a>'
     )
+    source_list = (
+        f'<h2>人物材料</h2><ul>{sources}</ul>'
+        if sources else
+        '<h2>人物材料</h2><p>本话人物与故事为原创虚构设定。</p>'
+    )
     main = f"""<nav class="chapter-nav chapter-nav-top" aria-label="章首导航">
     {previous_link}<span class="chapter-count">第 {ordinal} 话 / 共 {total} 话</span>{next_link}
   </nav>
@@ -85,7 +90,7 @@ def chapter_html(chapter, ordinal, total, slug, previous, next_chapter):
   </section>
   <article class="long-scroll" aria-label="{escape(title, quote=True)}">{''.join(figures)}</article>
   <section class="accessible-text"><details><summary>文字稿与出处</summary>
-    <ol>{transcript}</ol><h2>人物材料</h2><ul>{sources}</ul>
+    <ol>{transcript}</ol>{source_list}
   </details></section>
   <nav class="chapter-nav chapter-nav-bottom" aria-label="章末导航">{previous_link}{next_link}</nav>"""
     return page(title, chapter["logline"], main)
@@ -98,7 +103,7 @@ def build():
     assets = DIST / "assets"
     assets.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(ROOT / "assets" / "reader.css", assets / "reader.css")
-    summary_cards = []
+    season_cards = {}
     slugs = [f"{index:02d}-{slugify(chapter['title'])}" for index, chapter in enumerate(chapters, 1)]
     for index, (chapter, slug) in enumerate(zip(chapters, slugs)):
         output = DIST / "chapters" / slug
@@ -110,18 +115,25 @@ def build():
                          slugs[index + 1] if index + 1 < len(slugs) else None),
             encoding="utf-8",
         )
-        summary_cards.append(
+        season_number = chapter.get("season", 1)
+        season_cards.setdefault(season_number, []).append(
             f'<article class="chapter-card"><p class="chapter-arc">{escape(chapter["arc"])}</p>'
             f'<h3><a href="chapters/{slug}/index.html">{escape(chapter["title"])}</a></h3>'
             f'<p>{escape(chapter["logline"])}</p><p class="chapter-meta">{len(chapter["panels"])} 幅 · '
             f'{escape("、".join(chapter["cast_names"]))}</p></article>'
         )
     title = season["title"]
+    season_sections = "".join(
+        f'<section class="season-group" aria-labelledby="season-{number}-title">'
+        f'<h2 id="season-{number}-title">第{number}季</h2>'
+        f'<div class="chapters">{"".join(cards)}</div></section>'
+        for number, cards in sorted(season_cards.items())
+    )
     index_main = f"""<section class="hero"><h1>{escape(title)}</h1>
     <p>{escape(season["synopsis"])}</p><p class="credits">编剧与分镜 · Gemini Carbon　插画 · GPT Image</p></section>
   <section class="chapter-directory" aria-labelledby="directory-title">
     <h2 id="directory-title">章节目录</h2>
-    <div class="chapters">{''.join(summary_cards)}</div>
+    {season_sections}
   </section>"""
     (DIST / "index.html").write_text(page(title, season["synopsis"], index_main, root=True), encoding="utf-8")
     (DIST / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
