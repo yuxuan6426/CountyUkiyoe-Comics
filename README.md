@@ -4,7 +4,7 @@
 
 ## 阅读
 
-从 [章节目录](index.html) 选择一话。章节中的图像按叙事顺序纵向排列，并附 HTML 文本稿和人物出处。
+从 [章节目录](https://yuxuan6426.github.io/CountyUkiyoe-Comics/) 选择一话。章节中的图像按叙事顺序纵向排列，并附 HTML 文本稿和人物出处。
 
 ## 内容与制作
 

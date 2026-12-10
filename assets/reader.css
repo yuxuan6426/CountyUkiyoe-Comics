@@ -1,51 +1,183 @@
 :root {
   color-scheme: light;
-  --ink: #20252b;
-  --muted: #68717a;
-  --paper: #f4f2ed;
-  --card: #fffefa;
-  --line: #d9d6cf;
+  --paper: #ffffff;
+  --ink: #18181b;
+  --muted: #52525b;
+  --line: #e4e4e7;
+  --gutter: clamp(.75rem, 3vw, 2rem);
   font-family: "Atkinson Hyperlegible Next", "Microsoft YaHei", system-ui, sans-serif;
   font-synthesis: none;
 }
 
 * { box-sizing: border-box; }
 
-body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.65; }
-
-a { color: inherit; text-decoration-thickness: .08em; text-underline-offset: .18em; }
-
-.masthead { padding: 12px max(18px, calc((100vw - 740px) / 2)); background: #19212a; color: #f8f4e9; }
-.masthead a { text-decoration: none; font-size: 14px; font-weight: 700; }
-
-.index, .chapter { width: min(100%, 760px); margin: 0 auto; padding: 24px 16px 64px; }
-.hero { padding: 44px 18px; }
-.hero h1, .chapter-intro h1 { max-width: 18ch; margin: .2em 0 .4em; font-size: clamp(34px, 8vw, 58px); line-height: 1.13; letter-spacing: -.035em; }
-.hero > p:not(.eyebrow) { max-width: 56ch; font-size: 18px; }
-.credits, .cast, small { color: var(--muted); font-size: 13px; }
-.eyebrow { margin: 0; color: #9a4b35; font-size: 12px; font-weight: 800; letter-spacing: .11em; }
-
-.chapters { display: grid; gap: 12px; }
-.chapters article { padding: 18px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
-.chapters h2 { margin: .25em 0; font-size: 22px; }
-.chapters article > p:not(.eyebrow) { margin: .45em 0 1em; color: #424951; }
-
-.chapter { padding-top: 12px; }
-.chapter-nav { display: flex; min-height: 42px; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; }
-.chapter-intro { padding: 34px 14px 24px; }
-.chapter-intro > p:not(.eyebrow):not(.cast) { max-width: 60ch; font-size: 17px; }
-.long-scroll { display: grid; gap: 14px; }
-.panel { margin: 0; overflow: hidden; border: 1px solid #cbc7bf; border-radius: 4px; background: #e7e1d6; }
-.panel img { display: block; width: 100%; height: auto; }
-.accessible-text { padding: 22px 12px; }
-.accessible-text details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
-.accessible-text summary { cursor: pointer; font-weight: 700; }
-.accessible-text li { margin: .7em 0; }
-.chapter-nav-bottom { padding: 16px 8px; }
-
-@media (min-width: 600px) {
-  .index, .chapter { padding-inline: 24px; }
-  .chapters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .chapter-intro { padding-inline: 22px; }
-  .long-scroll { gap: 20px; }
+body {
+  --measure: 45rem;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
 }
+
+.index-page { --measure: 70rem; }
+
+a {
+  color: inherit;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .2em;
+}
+
+a:hover { text-decoration-thickness: .13em; }
+
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.masthead, main {
+  padding-inline: max(var(--gutter), env(safe-area-inset-left))
+                  max(var(--gutter), env(safe-area-inset-right));
+}
+
+.measure {
+  max-inline-size: var(--measure);
+  margin-inline: auto;
+}
+
+.masthead {
+  border-block-end: 1px solid var(--line);
+  padding-block-start: env(safe-area-inset-top);
+}
+
+.masthead a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-block: .5rem;
+  font-size: .9375rem;
+  font-weight: 700;
+}
+
+main { padding-block-end: max(3rem, env(safe-area-inset-bottom)); }
+
+.hero { padding-block: clamp(1.75rem, 5vw, 3.75rem) 2rem; }
+
+.hero h1, .chapter-intro h1 {
+  margin: 0;
+  font-size: clamp(1.625rem, 1.2rem + 2vw, 2.75rem);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.hero > p, .chapter-intro > p { margin: .75rem 0 0; }
+
+.hero > p { max-inline-size: 36em; }
+
+.credits, .cast, .chapter-arc, .chapter-meta, .chapter-count {
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.chapter-directory h2 {
+  margin: 0 0 .75rem;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+.chapters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1.5rem;
+}
+
+.chapter-card {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  min-inline-size: 0;
+  border-block-start: 1px solid var(--line);
+  padding-block: .875rem .5rem;
+}
+
+.chapter-card :is(h3, p) { margin: 0; }
+
+.chapter-card h3 { font-size: 1.1875rem; line-height: 1.4; }
+
+.chapter-card h3 a {
+  display: block;
+  min-block-size: 44px;
+  padding-block: .25rem;
+  text-wrap: balance;
+}
+
+.chapter-card .chapter-meta {
+  margin-block-start: auto;
+  padding-block-start: .25rem;
+}
+
+.chapter .measure { container: reader / inline-size; }
+
+.chapter-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-areas: "previous count next";
+  align-items: center;
+  gap: 0 .75rem;
+  padding-block: .5rem;
+  border-block-end: 1px solid var(--line);
+}
+
+.chapter-nav a {
+  display: flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-block: .375rem;
+  font-weight: 600;
+}
+
+.chapter-nav .previous { grid-area: previous; justify-self: start; }
+
+.chapter-nav .next { grid-area: next; justify-self: end; text-align: end; }
+
+.chapter-count { grid-area: count; text-align: center; }
+
+.chapter-nav-bottom {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas: "previous next";
+  border-block: 1px solid var(--line);
+}
+
+@container reader (max-width: 21rem) {
+  .chapter-nav-top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "previous next" "count count";
+  }
+}
+
+.chapter-intro { padding-block: clamp(1.5rem, 4vw, 2.5rem); }
+
+.chapter-intro .chapter-arc { margin: 0 0 .375rem; }
+
+.long-scroll { display: grid; gap: clamp(.75rem, 2vw, 1.5rem); }
+
+.panel { margin: 0; }
+
+.panel img { display: block; inline-size: 100%; block-size: auto; }
+
+.accessible-text { padding-block: 1rem; }
+
+.accessible-text summary {
+  min-block-size: 44px;
+  padding-block: .625rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.accessible-text h2 { font-size: 1.125rem; }
+
+.accessible-text :is(ol, ul) { padding-inline-start: 1.5rem; }
+
+.accessible-text li + li { margin-block-start: .75rem; }
+
+.transcript-lines { display: block; white-space: pre-line; }
