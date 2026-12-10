@@ -282,6 +282,1486 @@
           "prompt": "2:3 vertical webtoon panel, semi-realistic digital painting with subtle gouache paper texture, blue-hour twilight with cool slate shadows and warm stadium floodlights turning on above the concrete bleachers. Medium-wide shot at the border between the red running track and the worn artificial turf: character 0031-christina-han (olive-green light outdoor jacket, beige trousers, transparent round glasses, long black braid) and character 0223-county-camper (bright orange windbreaker, khaki trousers, two thick braids) stand side by side holding folded camp chairs and canvas gear bags, pausing silently to look back over the empty turf as evening wind stirs their hair. Top-left white narration box reads '夕阳落进看台后面，体育场高杆灯一盏盏亮起来。'; bottom-right white narration box reads '照片挑好了，风里还飘着草皮渣，发送键却还没按下去。'. Generous whitespace, restrained atmospheric pause, no logos, no extra text."
         }
       ]
+    },
+    {
+      "title": "第三话：火锅桌上的车钥匙与三本《瓦尔登湖》",
+      "arc": "攀比与破防",
+      "logline": "同学聚会的火锅桌前，冯玉树搁下宝马M2钥匙、王子路抛出退休目标，却在喝高的老同学与安稳叙事的接连点评下双双破防，散场后各自守着夜色与刚下单的书和裤子。",
+      "character_ids": [
+        6,
+        98,
+        2355
+      ],
+      "cast_names": [
+        "县城小布尔乔亚",
+        "县城冯玉树",
+        "县城王子路"
+      ],
+      "references": [
+        {
+          "id": 6,
+          "slug": "0006-county-petite-bourgeoisie",
+          "name": "县城小布尔乔亚",
+          "source_indices": [
+            205,
+            47
+          ]
+        },
+        {
+          "id": 98,
+          "slug": "0098-feng-yushu",
+          "name": "县城冯玉树",
+          "source_indices": [
+            205,
+            47,
+            187
+          ]
+        },
+        {
+          "id": 2355,
+          "slug": "2355-wang-zilu",
+          "name": "县城王子路",
+          "source_indices": [
+            205
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "过年同学聚会的县城火锅包间里，热气蒸腾，冯玉树刻意把宝马M2车钥匙轻轻搁在转盘边缘。",
+          "visible_text": [
+            "过年同学局，热气刚起。",
+            "“来，大伙吃菜。”"
+          ],
+          "transcript": "旁白：过年同学局，热气刚起。冯玉树：“来，大伙吃菜。”",
+          "image_alt": "2:3竖幅彩色写实条漫分镜。县城火锅店暖黄灯光包间内，35岁左右的县城冯玉树身穿深色户外冲锋衣外套，面带矜持笑意，右手自然地将一枚无标黑色汽车遥控钥匙放在玻璃转盘边缘的骨碟旁，铜锅正冒着白汽，周围坐着几位衣着厚实的初中同学。",
+          "prompt": "Vertical 2:3 color realistic webtoon panel, narrative realism with subtle gouache paper texture, amber warm indoor light and cool slate shadows. Inside a lively Chinese county town hotpot restaurant private room with steam rising from a boiling copper hotpot on a glass lazy Susan. Reference character 县城冯玉树 (35-year-old Chinese man, slender oval face, close-set eyes, thick curved eyebrows, small double eyelids, long nose bridge, thin lower lip, light stubble, glossy side-parted slightly wavy black hair, wearing a dark unadorned outdoor shell jacket) leans slightly forward with a restrained, expectant half-smile, casually placing a plain black car key fob without any logo next to his porcelain plate near the edge of the glass turntable. Other classmates in winter coats sit around the round table. Top-left white rectangular narration box with clean black Simplified Chinese text: '过年同学局，热气刚起。'. White speech bubble near Feng Yushu's shoulder with clean black text: '“来，大伙吃菜。”'. No logos, no brand marks, no extra text, crisp realistic hands and lighting."
+        },
+        {
+          "beat": "饭桌斜对面同桌，清秀漂亮的王子路端起饮料杯，顺着话头说自己攒够四百万就退休。",
+          "visible_text": [
+            "“等我攒够四百万，我就退休。”"
+          ],
+          "transcript": "王子路：“等我攒够四百万，我就退休。”",
+          "image_alt": "2:3竖幅彩色写实条漫分镜。火锅桌旁，年轻清秀的县城王子路穿着米白色针织开衫，长发自然披肩，神情既松弛又带着打拼多年的笃定，举着玻璃杯对同桌同学微笑开口。",
+          "prompt": "Vertical 2:3 color realistic webtoon panel, narrative realism with subtle gouache paper texture, warm amber restaurant lighting. Medium close-up across the hotpot table focusing on reference character 县城王子路 (pretty young Chinese woman in her late 20s, delicate clean features, natural makeup, soft dark hair over her shoulders, wearing a cream knit cardigan over a simple dark top, medium build). She holds a glass of warm beverage with both hands, smiling with quiet pride and determination toward the table amid drifting hotpot steam. Clean white speech bubble positioned in the upper-right open space with black Simplified Chinese text: '“等我攒够四百万，我就退休。”'. No logos, no extra text, natural anatomy."
+        },
+        {
+          "beat": "钥匙搁了不到两分钟没人问价，斜对面微醺的高大老同学指着冯玉树的车钥匙直接开了腔。",
+          "visible_text": [
+            "“兄弟，不是我说你，你这个人啊，不实在。”",
+            "“这小宝马一看就不值钱，我坐进去都挤得慌。”"
+          ],
+          "transcript": "老同学：“兄弟，不是我说你，你这个人啊，不实在。”“这小宝马一看就不值钱，我坐进去都挤得慌。”",
+          "image_alt": "2:3竖幅彩色写实条漫分镜。过肩镜头从冯玉树侧后方拍向桌对面，一名脸颊泛红、身材魁梧的中年男同学穿着深色夹克，端着白酒杯手指点向桌上的车钥匙，神情直白而带着酒意。",
+          "prompt": "Vertical 2:3 color realistic webtoon panel, narrative realism with subtle gouache paper texture. Over-the-shoulder shot from behind reference character 县城冯玉树's dark-jacketed shoulder looking across the steamy hotpot table at a burly, flushed-faced male classmate in a plain dark padded jacket holding a small liquor glass and gesturing bluntly toward the black car key on the table. Warm overhead lamp light, realistic dishes and bowls on the turntable. Two staggered white speech bubbles in the upper area with clean black Simplified Chinese text: top bubble '“兄弟，不是我说你，你这个人啊，不实在。”' and lower bubble '“这小宝马一看就不值钱，我坐进去都挤得慌。”'. No logos, no extra text."
+        },
+        {
+          "beat": "酒劲上来那人越说越来劲，搬出在县城某局当副科长的李宝库作比，末了点破他当年中考与辅导班的老底。",
+          "visible_text": [
+            "“有这二十万不如学李宝库买个君越，气派！”",
+            "“整天咋咋呼呼的，你不就弄个辅导班吗？”"
+          ],
+          "transcript": "老同学：“有这二十万不如学李宝库买个君越，气派！”“整天咋咋呼呼的，你不就弄个辅导班吗？”",
+          "image_alt": "2:3竖幅彩色写实条漫分镜。低角度半身镜头，微醺老同学身体前倾，摆手高谈阔论，旁边两三位同学低头夹菜或露出忍俊不禁的神色，包间墙面挂着普通山水装饰画。",
+          "prompt": "Vertical 2:3 color realistic webtoon panel, narrative realism with subtle gouache paper texture. Slightly low-angle medium shot of the flushed burly classmate leaning forward over the hotpot table, waving one hand dismissively as he lectures loudly, while two neighboring classmates stifle amused grins over their bowls. Plain county restaurant interior with warm lighting and a simple landscape painting on the wall. Two clean white speech bubbles in the upper frame with crisp black Simplified Chinese text: '“有这二十万不如学李宝库买个君越，气派！”' and '“整天咋咋呼呼的，你不就弄个辅导班吗？”'. No logos, no brand marks, no extra text."
+        },
+        {
+          "beat": "满桌笑声里冯玉树没接话，脸上的笑容僵住，桌上的车钥匙在热气里显得格外局促。",
+          "visible_text": [
+            "满桌人笑，他没接话。"
+          ],
+          "transcript": "旁白：满桌人笑，他没接话。",
+          "image_alt": "2:3竖幅彩色写实条漫分镜。特写与近景结合，冯玉树坐在原位沉默不语，眼神微垂、下颌紧绷，右手悄悄把桌上的黑色车钥匙往自己骨碟边收回半寸，背景虚化中隐约可见同桌人笑谈的身影。",
+          "prompt": "Vertical 2:3 color realistic webtoon panel, narrative realism with subtle gouache paper texture. Tight medium close-up of reference character 县城冯玉树 (35-year-old Chinese man, slender oval face, close-set eyes, thick curved eyebrows, light stubble, side-parted black hair, dark outdoor shell jacket). His earlier smile has vanished; his jaw is tight and eyes cast downward in quiet embarrassment as his fingers subtly pull the plain black car key back closer to his own plate. Softly blurred background figures laughing around the warm amber-lit hotpot table. Clean white rectangular narration box at the top-left with black Simplified Chinese text: '满桌人笑，他没接话。'. No logos, no extra text."
+        },
+        {
+          "beat": "话锋转到另一头，穿花棉袄的女同学接过王子路的话茬，拿自己的物业月薪三千把四百万退休账算得一文不值。",
+          "visible_text": [
+            "“四百万二十年后通胀，连条像样裤衩都买不上。”",
+            "“我在物业月入三千，稳扎稳打，未来可期。”"
+          ],
+          "transcript": "穿花棉袄的女同学：“四百万二十年后通胀，连条像样裤衩都买不上。”“我在物业月入三千，稳扎稳打，未来可期。”",
+          "image_alt": "2:3竖幅彩色写实条漫分镜。一位穿着传统碎花棉袄、扎着利落马尾的年轻女子坐在饭桌旁，双手抱臂、神态笃定地侃侃而谈，桌面摆着茶壶与蘸料碗。",
+          "prompt": "Vertical 2:3 color realistic webtoon panel, narrative realism with subtle gouache paper texture. Medium shot at the hotpot table of a young Chinese woman wearing a traditional floral-patterned padded cotton jacket (花棉袄), hair tied back neatly, sitting upright with arms crossed and a confident, matter-of-fact expression as she delivers a lecture across the table. Teapot, dipping bowls, and hotpot steam in the foreground. Two white speech bubbles in the upper open space with clean black Simplified Chinese text: '“四百万二十年后通胀，连条像样裤衩都买不上。”' and '“我在物业月入三千，稳扎稳打，未来可期。”'. No logos, no extra text."
+        },
+        {
+          "beat": "王子路听完彻底气坏了，端起水杯猛喝一口，指节发白却一时找不到能压过“稳当”的词。",
+          "visible_text": [
+            "“你……”",
+            "一桌子人，只认“稳当”。"
+          ],
+          "transcript": "王子路：“你……” 旁白：一桌子人，只认“稳当”。",
+          "image_alt": "2:3竖幅彩色写实条漫分镜。近景拍摄王子路，她眉心微蹙、唇线抿紧，耳根泛红，握着玻璃杯的手指微微用力，眼神里满是憋闷与不服气。",
+          "prompt": "Vertical 2:3 color realistic webtoon panel, narrative realism with subtle gouache paper texture. Close-up of reference character 县城王子路 (pretty young Chinese woman in her late 20s, cream knit cardigan, natural makeup) visibly flushed and upset, eyebrows knitted, lips pressed tight, fingers gripping her glass tightly as she holds back an argument under the warm yellow restaurant light. Small white speech bubble near her lips with black Simplified Chinese text: '“你……”'. White rectangular narration box at the bottom-right with black text: '一桌子人，只认“稳当”。'. No logos, no extra text."
+        },
+        {
+          "beat": "夜深聚会散场，县城街道冷清，两人各自离开那张热气腾腾却话不投机的饭桌。",
+          "visible_text": [
+            "散场后，夜风一吹，谁也没说服谁。"
+          ],
+          "transcript": "旁白：散场后，夜风一吹，谁也没说服谁。",
+          "image_alt": "2:3竖幅彩色写实条漫分镜。远景与中景构图，深夜县城商业街路灯泛着青灰与暖橙交织的光，火锅店门脸灯光渐暗，冯玉树低头走向路边停着的一台紧凑型双门轿跑，另一侧王子路裹紧外套独自走入夜色。",
+          "prompt": "Vertical 2:3 color realistic webtoon panel, narrative realism with subtle gouache paper texture, cool slate night shadows and warm amber streetlights. Wide-medium street view outside the county town hotpot restaurant late at night. Reference character 县城冯玉树 in his dark shell jacket walks head-down toward an unbranded compact dark two-door coupe parked by the curb, while reference character 县城王子路 in her cream cardigan walks away in the opposite direction along the quiet sidewalk. Clean white rectangular narration box at top-left with black Simplified Chinese text: '散场后，夜风一吹，谁也没说服谁。'. No brand logos, no street signs with text, no extra text."
+        },
+        {
+          "beat": "回到各自的卧室，夜色里两块手机屏幕同时亮起，一个在橱窗下单三本《瓦尔登湖》，一个连夜拍下两条蓝色高腰瑜伽裤。",
+          "visible_text": [
+            "一个连夜下单三本《瓦尔登湖》。",
+            "一个连夜拍下两条蓝色高腰瑜伽裤。"
+          ],
+          "transcript": "旁白：一个连夜下单三本《瓦尔登湖》。旁白：一个连夜下单三本《瓦尔登湖》。（下框）旁白：一个连夜拍下两条蓝色高腰瑜伽裤。",
+          "image_alt": "2:3竖幅彩色写实条漫分镜。上下分屏构图：上半格昏暗卧室床头，冯玉树靠在枕头上盯着手机微光；下半格柔和台灯下的卧室床边，王子路坐在床沿低头刷着手机，屏幕蓝光照亮她未褪尽委屈的侧脸。",
+          "prompt": "Vertical 2:3 color realistic webtoon panel divided horizontally into two equal split scenes, narrative realism with subtle gouache paper texture. Top half: in a dimly lit county apartment bedroom, reference character 县城冯玉树 (35-year-old Chinese man, side-parted hair, light stubble, wearing a simple grey home t-shirt) leans against his headboard awake late at night, phone screen glow illuminating his thoughtful, restless face. Bottom half: in a tidy bedroom under a warm bedside lamp, reference character 县城王子路 (pretty young Chinese woman, hair loosely tied, wearing home loungewear) sits on the edge of her bed scrolling on her phone with a determined, slightly aggrieved expression. No visible phone UI or text on screens. Two white rectangular narration boxes—one in the top-left corner reading '一个连夜下单三本《瓦尔登湖》。' and one in the bottom-left corner reading '一个连夜拍下两条蓝色高腰瑜伽裤。' in clean black Simplified Chinese. No logos, no extra text."
+        },
+        {
+          "beat": "几天后的白天，停在县城路边的紧凑型轿跑副驾驶座上，静静躺着一本尚未拆封的《瓦尔登湖》，留下一道克制的停顿。",
+          "visible_text": [
+            "一本白天看，一本晚上看，一本放在副驾驶。",
+            "三本书，都还没拆封。"
+          ],
+          "transcript": "旁白：一本白天看，一本晚上看，一本放在副驾驶。旁白：三本书，都还没拆封。",
+          "image_alt": "2:3竖幅彩色写实条漫分镜。车内静物特写与中景，午后自然阳光透过车窗斜照在深色真皮副驾驶座椅上，一本包裹着透明塑封膜的平装书静静躺在座椅中央，书封隐约印着中文书名《瓦尔登湖》，车窗外是县城寻常的街树与楼房。",
+          "prompt": "Vertical 2:3 color realistic webtoon panel, narrative realism with subtle gouache paper texture, natural afternoon sunlight filtering through a car window onto a dark leather passenger seat. Inside the cabin of an unbranded compact coupe parked on a quiet county town street, a single paperback book still wrapped in clear plastic shrink-wrap rests neatly in the center of the passenger seat, its plain cover bearing only the clean Simplified Chinese title '瓦尔登湖' without author or publisher logos. Softly blurred county street trees and residential buildings outside the window. Two clean white rectangular narration boxes—top-left reading '一本白天看，一本晚上看，一本放在副驾驶。' and bottom-right reading '三本书，都还没拆封。' in crisp black Simplified Chinese. No logos, no brand marks, no extra text."
+        }
+      ]
+    },
+    {
+      "title": "第四话：抢着走单位账的春节饭局",
+      "arc": "面子与家庭账",
+      "logline": "春节聚会上，赵铁柱刚要抢着结账，李宝库便揽过账单称走单位接待费报销；酒桌上的阔绰与气得吃不下饭的暗较劲，在散场后的零花钱、家规与账本留白中显出真实落差。",
+      "character_ids": [
+        9,
+        15,
+        68
+      ],
+      "cast_names": [
+        "县城赵铁柱",
+        "县城体制内人员",
+        "县城李宝库"
+      ],
+      "references": [
+        {
+          "id": 9,
+          "slug": "0009-zhao-tiezhu",
+          "name": "县城赵铁柱",
+          "source_indices": [
+            31,
+            47,
+            96,
+            108,
+            127,
+            168,
+            175,
+            186,
+            191,
+            199,
+            205,
+            208,
+            219,
+            228,
+            229,
+            232,
+            238,
+            239,
+            245,
+            246,
+            249,
+            253,
+            251
+          ]
+        },
+        {
+          "id": 15,
+          "slug": "0015-county-system-insider",
+          "name": "县城体制内人员",
+          "source_indices": [
+            15,
+            19,
+            20,
+            47,
+            86,
+            104,
+            131,
+            145,
+            213,
+            220,
+            230,
+            233,
+            364
+          ]
+        },
+        {
+          "id": 68,
+          "slug": "0068-li-baoku",
+          "name": "县城李宝库",
+          "source_indices": [
+            186,
+            199,
+            205,
+            219,
+            245
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "建立饭局处境：春节聚会圆桌旁，赵铁柱亮出店面与现金流话术准备买单",
+          "visible_text": [
+            "二马路四家店，现金流稳得很！",
+            "这顿我来结，别跟我客气。"
+          ],
+          "transcript": "赵铁柱：二马路四家店，现金流稳得很！这顿我来结，别跟我客气。",
+          "image_alt": "2:3竖幅彩色写实连环画第1幅。县城餐馆明亮包间内，赵铁柱坐在圆桌前抬手示意结账，李宝库和体制内人员在旁落座，桌上有家常菜与普通餐具。",
+          "prompt": "2:3 vertical color realistic mobile comic panel, natural county restaurant lighting, clear body poses and narrative framing. Reference character sheet for 县城赵铁柱 (0009-zhao-tiezhu: ~39yo man, slightly square wide face, short black hair, flat eyebrows, wearing dark blue top and light brown apron), 县城李宝库 (0068-li-baoku: wide round face, light thin eyebrows, small round eyes, wide nose tip, thin lips, short neat black hair, dark brown rectangular glasses, slightly chubby build, wearing white shirt and dark blue thin cardigan with plain thermos nearby), and 县城体制内人员 (0015-county-system-insider: ~43yo man, round-square face, slightly receding forehead, gentle slight double eyelids, natural thick eyebrows, black hair slightly graying at temples, wearing light gray shirt and dark blue trousers). Medium shot at a plain round dinner table in a county restaurant private room during Spring Festival; Zhao Tiezhu gestures toward paying with a boastful grin while Li Baoku and the county system insider look on. Clean simplified Chinese speech bubbles with ample whitespace in the upper area: top-left bubble reads \"二马路四家店，现金流稳得很！\" and upper-right bubble reads \"这顿我来结，别跟我客气。\" No gibberish, no extra text, no brand logos, no celebrity faces, no social UI or fake IDs."
+        },
+        {
+          "beat": "抢单转折：李宝库抬手拦下赵铁柱，声称走单位账报销接待费",
+          "visible_text": [
+            "风里来雨里去不容易，我来结。",
+            "走单位的账，接待费报销一下就行。"
+          ],
+          "transcript": "李宝库：风里来雨里去不容易，我来结。走单位的账，接待费报销一下就行。",
+          "image_alt": "2:3竖幅彩色写实连环画第2幅。餐桌前李宝库摆手拦下赵铁柱，神情一本正经地提出走单位接待费报销，赵铁柱伸出的手停在半空。",
+          "prompt": "2:3 vertical color realistic mobile comic panel, realistic county dining room light and shadow, clear expressive hand and body gestures. Maintain exact character appearance and clothing from previous panel: 县城李宝库 (0068-li-baoku, white shirt, dark blue thin cardigan, dark brown rectangular glasses) waves a hand to intercept 县城赵铁柱 (0009-zhao-tiezhu, dark blue top, light brown apron), whose outstretched hand pauses mid-air, while 县城体制内人员 (0015-county-system-insider, light gray shirt, dark blue trousers) watches from the side of the round table. Over-the-shoulder medium two-shot emphasizing the hand gesture and facial reactions. Clean simplified Chinese speech bubbles with generous whitespace: upper-left bubble reads \"风里来雨里去不容易，我来结。\" and upper-right bubble reads \"走单位的账，接待费报销一下就行。\" Strictly no extra text, no logos, no gibberish, no celebrity likenesses, no UI or fake documents."
+        },
+        {
+          "beat": "席间暗流：体制内人员点出账本与零花钱的反差，气氛微妙",
+          "visible_text": [
+            "听着挺排面，真能报销吗？",
+            "月薪几千块，零花钱才五百……"
+          ],
+          "transcript": "县城体制内人员：听着挺排面，真能报销吗？月薪几千块，零花钱才五百……",
+          "image_alt": "2:3竖幅彩色写实连环画第3幅。县城体制内人员在餐桌旁低声议论账单与零花钱反差，李宝库仍维持着体面神态，桌上菜肴未动几口。",
+          "prompt": "2:3 vertical color realistic mobile comic panel, natural warm indoor lighting in a county restaurant room, subtle body language and clear eye lines. Keep continuous character designs and outfits: 县城体制内人员 (0015-county-system-insider, light gray shirt, dark blue trousers) speaks quietly with a skeptical, realistic expression while 县城李宝库 (0068-li-baoku, white shirt, dark blue thin cardigan, dark brown rectangular glasses) keeps a composed posture across the plain round table. Medium close-up framing with shallow depth on background walls and plain tableware. Clean simplified Chinese speech bubbles with easy-to-read spacing: top bubble reads \"听着挺排面，真能报销吗？\" and second bubble reads \"月薪几千块，零花钱才五百……\" No gibberish, no extra text, no brand logos, no celebrity faces, no UI or fake IDs."
+        },
+        {
+          "beat": "矛盾具体化：赵铁柱筷子停住，气得吃不下饭，想起上次被拦下的憋屈",
+          "visible_text": [
+            "上次就被他拦下，气得我六天没吃饭！",
+            "这口饭，我实在咽不下去。"
+          ],
+          "transcript": "赵铁柱：上次就被他拦下，气得我六天没吃饭！这口饭，我实在咽不下去。",
+          "image_alt": "2:3竖幅彩色写实连环画第4幅。赵铁柱双手搭在桌边或握着筷子停在菜盘前，眉头紧锁、神色憋闷，几乎没有动筷吃菜。",
+          "prompt": "2:3 vertical color realistic mobile comic panel, natural county restaurant light and shadow, focused emotional expression and stillness. Keep 县城赵铁柱 (0009-zhao-tiezhu: ~39yo man, slightly square wide face, short black hair, flat eyebrows, wearing dark blue top and light brown apron) seated at the round table with chopsticks held still above an untouched plate, jaw tight and brows knitted in pent-up frustration, with 县城李宝库 (0068-li-baoku, white shirt, dark blue thin cardigan, dark brown rectangular glasses) partially visible in soft focus across the table. Medium close-up shot. Clean simplified Chinese speech bubbles with plenty of padding: upper-left bubble reads \"上次就被他拦下，气得我六天没吃饭！\" and lower-right bubble reads \"这口饭，我实在咽不下去。\" No gibberish, no extra text, no logos, no celebrity faces, no social UI or fake IDs."
+        },
+        {
+          "beat": "账单落地：李宝库在酒桌上撑足排面，实际掏出的却与零花钱形成反差",
+          "visible_text": [
+            "几千块先垫上，面子得撑住。",
+            "单位那边的事，回头再说。"
+          ],
+          "transcript": "李宝库：几千块先垫上，面子得撑住。单位那边的事，回头再说。",
+          "image_alt": "2:3竖幅彩色写实连环画第5幅。餐桌边李宝库神情镇定地处理结账事宜，微胖身形略挺胸，旁边体制内人员看着他，桌上气氛沉闷。",
+          "prompt": "2:3 vertical color realistic mobile comic panel, warm natural ambient light in a county restaurant, clear posture and restrained facial expression. Keep continuous appearance and clothing: 县城李宝库 (0068-li-baoku, wide round face, light thin eyebrows, small round eyes, wide nose tip, thin lips, short neat black hair, dark brown rectangular glasses, slightly chubby build, white shirt, dark blue thin cardigan) stands or sits beside the round table keeping a composed front, while 县城体制内人员 (0015-county-system-insider, light gray shirt, dark blue trousers) looks on. Medium shot. Clean simplified Chinese speech bubbles with ample whitespace: top-left bubble reads \"几千块先垫上，面子得撑住。\" and upper-right bubble reads \"单位那边的事，回头再说。\" No gibberish, no extra text, no brand logos, no celebrity likenesses, no UI or fake IDs."
+        },
+        {
+          "beat": "散场对比：饭局散场走到县城街边，体面与现实的落差浮出水面",
+          "visible_text": [
+            "酒桌上喊得响，散了场各回各家。",
+            "那笔接待费，到底报不报得下来？"
+          ],
+          "transcript": "县城体制内人员：酒桌上喊得响，散了场各回各家。那笔接待费，到底报不报得下来？",
+          "image_alt": "2:3竖幅彩色写实连环画第6幅。县城餐馆门外傍晚或晚间街道上，赵铁柱、李宝库与体制内人员各自站在路边或分向而立，街头灯光自然。",
+          "prompt": "2:3 vertical color realistic mobile comic panel, authentic county-town street dusk/evening natural lighting with warm shop glow and cool twilight shadows, clear spatial separation between characters. Maintain exact faces and outfits: 县城赵铁柱 (0009-zhao-tiezhu, dark blue top, light brown apron) stands slightly apart with a stiff expression, 县城李宝库 (0068-li-baoku, white shirt, dark blue thin cardigan, dark brown rectangular glasses) holds his plain thermos quietly, and 县城体制内人员 (0015-county-system-insider, light gray shirt, dark blue trousers) stands nearby on the county sidewalk. Wide-medium shot of a realistic county street entrance with no brand logos or store signs. Clean simplified Chinese speech bubbles with clear whitespace: top bubble reads \"酒桌上喊得响，散了场各回各家。\" and second bubble reads \"那笔接待费，到底报不报得下来？\" No gibberish, no extra text, no celebrity faces, no UI or fake IDs."
+        },
+        {
+          "beat": "家庭账反扑：回到家中，五百块零花钱与几千块开销引来严厉训斥",
+          "visible_text": [
+            "零花钱就五百，还敢往外掏几千？",
+            "这日子还过不过了！"
+          ],
+          "transcript": "旁白与家中声音：零花钱就五百，还敢往外掏几千？这日子还过不过了！",
+          "image_alt": "2:3竖幅彩色写实连环画第7幅。县城普通居室客厅玄关处，李宝库低头站立、神情拘谨，屋内灯光柔和，展现回家后的紧绷气氛。",
+          "prompt": "2:3 vertical color realistic mobile comic panel, realistic home interior lighting in a modest county apartment living room/entryway, restrained posture showing domestic tension without adding unverified characters. Keep 县城李宝库 (0068-li-baoku, wide round face, light thin eyebrows, small round eyes, wide nose tip, thin lips, short neat black hair, dark brown rectangular glasses, slightly chubby build, white shirt, dark blue thin cardigan) standing quietly near the doorway with lowered head and hands clasped in front, looking subdued. Medium shot framed by plain apartment walls and everyday furniture. Clean simplified Chinese text boxes with generous whitespace: top narration/dialogue box reads \"零花钱就五百，还敢往外掏几千？\" and second box reads \"这日子还过不过了！\" No gibberish, no extra text, no brand logos, no celebrity faces, no UI or fake IDs."
+        },
+        {
+          "beat": "克制细节：夜深睡在地板上、没有添置挡风被的冷清画面",
+          "visible_text": [
+            "地板凉，挡风被也没舍得买。",
+            "这顿饭的账，算到哪儿才算完？"
+          ],
+          "transcript": "李宝库：地板凉，挡风被也没舍得买。这顿饭的账，算到哪儿才算完？",
+          "image_alt": "2:3竖幅彩色写实连环画第8幅。县城卧室夜色中，李宝库躺在靠墙的铺盖与凉地板旁，没有多余的挡风被，眼神望向天花板，画面克制安静。",
+          "prompt": "2:3 vertical color realistic mobile comic panel, quiet dim night lighting in a modest county bedroom, restrained camera angle looking slightly down along the floor bedding. Keep 县城李宝库 (0068-li-baoku, wide round face, light thin eyebrows, small round eyes, wide nose tip, thin lips, short neat black hair, dark brown rectangular glasses, white shirt, dark blue thin cardigan) lying on a simple thin mat/blanket near the bare floor without an extra windproof quilt, eyes open looking upward in quiet reflection. Medium-wide shot with simple room walls and no brand logos. Clean simplified Chinese text boxes with easy-to-read whitespace: top narration box reads \"地板凉，挡风被也没舍得买。\" and lower bubble reads \"这顿饭的账，算到哪儿才算完？\" No gibberish, no extra text, no brand logos, no celebrity faces, no UI or fake IDs."
+        },
+        {
+          "beat": "另一端的账本：赵铁柱在狭小店面中面对猪头肉涨价与面子落差",
+          "visible_text": [
+            "猪头肉涨两毛，铺面加起来不到六十平。",
+            "装了一桌子阔绰，心里却堵得慌。"
+          ],
+          "transcript": "赵铁柱：猪头肉涨两毛，铺面加起来不到六十平。装了一桌子阔绰，心里却堵得慌。",
+          "image_alt": "2:3竖幅彩色写实连环画第9幅。赵铁柱站在狭小的县城熟食卤货店玻璃柜前，神情凝重，店面空间紧凑，没有多余文字或招牌乱码。",
+          "prompt": "2:3 vertical color realistic mobile comic panel, natural daytime/evening shop lighting inside a compact county cooked-food/braised-meat shop. Keep 县城赵铁柱 (0009-zhao-tiezhu: ~39yo man, slightly square wide face, short black hair, flat eyebrows, wearing dark blue top and light brown apron) standing behind a glass display counter with cooked meats and braised cuts, looking down with a heavy, unamused expression in a tight storefront space (under 60 sq meters combined across shops, with no brand logos or extra text on glass). Medium shot. Clean simplified Chinese speech bubbles with ample whitespace: top bubble reads \"猪头肉涨两毛，铺面加起来不到六十平。\" and lower bubble reads \"装了一桌子阔绰，心里却堵得慌。\" No gibberish, no extra text, no celebrity faces, no UI or fake IDs."
+        },
+        {
+          "beat": "结尾留白：县城暮色下的克制停顿，接待费下文与面子里子悬而未决",
+          "visible_text": [
+            "接待费有没有下文，谁也没说准。",
+            "面子和里子，还在县城的账本里扯着。"
+          ],
+          "transcript": "旁白：接待费有没有下文，谁也没说准。面子和里子，还在县城的账本里扯着。",
+          "image_alt": "2:3竖幅彩色写实连环画第10幅。县城街道与楼宇在柔和光影中呈现安静留白，远处可见赵铁柱、李宝库与体制内人员各自生活轨迹的剪影或中景留白，克制而有余韵。",
+          "prompt": "2:3 vertical color realistic mobile comic panel, calm natural twilight and early lamp light across a realistic Chinese county town street and residential building facade, restrained composition leaving narrative space. Subtle distant/medium presence of 县城赵铁柱 (0009-zhao-tiezhu, dark blue top, light brown apron), 县城李宝库 (0068-li-baoku, white shirt, dark blue thin cardigan, dark brown rectangular glasses), and 县城体制内人员 (0015-county-system-insider, light gray shirt, dark blue trousers) along everyday county paths without forcing a neat resolution. Clean simplified Chinese narration boxes with generous whitespace: top narration box reads \"接待费有没有下文，谁也没说准。\" and bottom narration box reads \"面子和里子，还在县城的账本里扯着。\" Strictly no gibberish, no extra text, no brand logos, no celebrity likenesses, no social UI or fake documents."
+        }
+      ]
+    },
+    {
+      "title": "第五话：三毛大白菜砍到二毛八",
+      "arc": "节俭与梭哈",
+      "logline": "清晨菜市场里为两分钱和几只塑料袋反复拉扯的县城长辈，转身却在儿女婚事的账单前把半辈子攒下的家底一把推上牌桌。",
+      "character_ids": [
+        11,
+        1171,
+        1970
+      ],
+      "cast_names": [
+        "县城老社保",
+        "县城老一辈",
+        "收入稳定且节俭的老人"
+      ],
+      "references": [
+        {
+          "id": 11,
+          "slug": "0011-county-old-pensioner",
+          "name": "县城老社保",
+          "source_indices": [
+            171,
+            7,
+            8,
+            18,
+            63,
+            72,
+            83,
+            107,
+            113,
+            163,
+            168,
+            176,
+            178,
+            182,
+            184,
+            198,
+            207,
+            211,
+            214
+          ]
+        },
+        {
+          "id": 1171,
+          "slug": "1171-county-older-generation",
+          "name": "县城老一辈",
+          "source_indices": [
+            206
+          ]
+        },
+        {
+          "id": 1970,
+          "slug": "1970-stable-frugal-elder",
+          "name": "收入稳定且节俭的老人",
+          "source_indices": [
+            29
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "第一幅：建立清晨菜市场与精算开场",
+          "visible_text": [
+            "清晨七点，县城新菜场",
+            "大白菜三毛一斤，二毛八卖不卖？"
+          ],
+          "transcript": "旁白：清晨七点，县城新菜场。收入稳定且节俭的老人（72岁短发微胖老太太，穿暗紫长棉外套）：大白菜三毛一斤，二毛八卖不卖？",
+          "image_alt": "现代干净的中国县城室内农贸市场清晨，光线清亮。一位72岁灰白齐耳短发、穿暗紫长棉外套的微胖老太太站在整洁的蔬菜摊前，手指点着几颗大白菜，神情认真地向摊主讲价，周围摆放着新鲜青菜，无任何杂乱价格牌或文字标签。",
+          "prompt": "2:3 vertical realistic color webtoon panel. Bright, clean modern Chinese county indoor farmers market at 7 AM, crisp morning daylight filtering through high windows. Consistent character reference for 收入稳定且节俭的老人: 72-year-old East Asian woman, slightly plump build, wide oval face, thin grey eyebrows, small eyes, rounded nose, thin lips, deep natural wrinkles, ear-length grey-white hair, wearing a clean dark purple long quilted coat. She stands beside a neat vegetable stall stacked with fresh green napa cabbages, pointing deliberately at six cabbages with a calm, practiced bargaining expression. Clean tiled floor, fresh produce, no price signs, no logos, no brand labels. Top-left white rectangular narration box with clean black Simplified Chinese text: '清晨七点，县城新菜场'. White speech bubble pointing to the woman with clean black Simplified Chinese text: '大白菜三毛一斤，二毛八卖不卖？'."
+        },
+        {
+          "beat": "第二幅：一早上省四毛与七个塑料袋的战利品",
+          "visible_text": [
+            "六颗白菜省四毛",
+            "再多扯几个袋子装葱姜。"
+          ],
+          "transcript": "旁白：六颗白菜省四毛。收入稳定且节俭的老人：再多扯几个袋子装葱姜。",
+          "image_alt": "菜摊卷筒塑料袋旁，同一位暗紫长棉外套的72岁老太太把六颗白菜装进袋子，顺手又从卷筒上扯下几只空白透明塑料袋叠进兜里，神态自在满足。",
+          "prompt": "2:3 vertical realistic color webtoon panel, medium shot continuing the bright clean modern Chinese county farmers market setting. Consistent character reference for 收入稳定且节俭的老人: 72-year-old East Asian woman in the same dark purple long quilted coat, ear-length grey-white hair, deep wrinkles. Having packed six napa cabbages, she casually pulls several extra plain blank clear plastic bags off the stall's roll and tucks them neatly into her coat pocket with a satisfied, unhurried expression. Soft natural market lighting, clean background stalls out of focus, no brands or extra text. Upper-right white narration box with clean black Simplified Chinese text: '六颗白菜省四毛'. White speech bubble from her with clean black Simplified Chinese text: '再多扯几个袋子装葱姜。'."
+        },
+        {
+          "beat": "第三幅：引入县城老一辈与老社保，三人在菜场出口汇合",
+          "visible_text": [
+            "转了一钟头，终于把菜买齐了。",
+            "顺路去看看酒店酒席的报价。"
+          ],
+          "transcript": "县城老一辈（65岁瘦体格短发女性，穿深蓝素净棉衬衫，提无字布袋）：转了一钟头，终于把菜买齐了。县城老社保（68岁银灰短发男性，穿浅卡其夹克、枣红毛衣、深棕西裤，拿保温杯）：顺路去看看酒店酒席的报价。",
+          "image_alt": "整洁明亮的县城菜市场玻璃大门出口处，三位长辈汇合。65岁穿深蓝棉衬衫的瘦削女性双手把青菜放进重复使用的无字米色布袋；68岁穿浅卡其夹克、枣红毛衣、深棕西裤、手持保温杯的男性走四方步迎上来，神情严肃有派头；旁边是提着白菜的72岁暗紫棉外套老太太。",
+          "prompt": "2:3 vertical realistic color webtoon panel, medium-wide three-shot at the bright glass exit of a clean modern Chinese county farmers market, new apartment buildings and clean street trees visible outside in morning sunlight. Consistent character references: on the left, 县城老一辈, 65-year-old slender East Asian woman, narrow long face, sparse grey eyebrows, small eyes, thin lips, very short grey-white hair, wearing a plain dark blue cotton shirt, carefully placing fresh greens into a plain reusable unprinted beige cloth tote bag; in the center, 县城老社保, 68-year-old upright East Asian man, long face, broad forehead, thick white eyebrows, deep crow's feet, neat silver-grey short hair, wearing a light khaki administrative-style jacket over a burgundy sweater and dark brown dress trousers, holding a stainless steel thermos cup with a serious, dignified posture; on the right, 收入稳定且节俭的老人 in her dark purple long quilted coat holding her bagged cabbages. Natural daylight, realistic webtoon line and color, no logos or street signs. Left white speech bubble pointing to the woman in blue: '转了一钟头，终于把菜买齐了。'. Right white speech bubble pointing to the man in khaki jacket: '顺路去看看酒店酒席的报价。'."
+        },
+        {
+          "beat": "第四幅：客厅小桌上的日常寒碜账本",
+          "visible_text": [
+            "几百块的椅子舍不得换，腰疼就贴膏药。",
+            "平时花钱，能省一分是一分。"
+          ],
+          "transcript": "县城老一辈：几百块的椅子舍不得换，腰疼就贴膏药。旁白：平时花钱，能省一分是一分。",
+          "image_alt": "现代县城住宅明亮整洁的客厅里，65岁穿深蓝棉衬衫的女性坐在一把几十块钱的普通旧款式塑料折叠椅上，一手扶着后腰，桌上放着一只重复使用的无字布袋和刚买的白菜，窗外是现代县城住宅楼。",
+          "prompt": "2:3 vertical realistic color webtoon panel, indoor medium shot inside a clean, bright contemporary Chinese county apartment living room with tiled floors and sunlit curtains. Consistent character reference for 县城老一辈: 65-year-old slender East Asian woman in the same plain dark blue cotton shirt and very short grey-white hair. She sits on an inexpensive, basic plain plastic chair, resting one hand gently against her lower back with a mild wince, while the reusable unprinted cloth bag and cabbages rest neatly on the clean table beside her. Natural morning window light, cool blue-grey shadows, clean modern room without clutter or text. Speech bubble pointing to her with clean black Simplified Chinese text: '几百块的椅子舍不得换，腰疼就贴膏药。'. Bottom white narration box with clean black Simplified Chinese text: '平时花钱，能省一分是一分。'."
+        },
+        {
+          "beat": "第五幅：从单位顺来的茶叶与保温杯排场",
+          "visible_text": [
+            "在外讲究体面，在家里喝的都是顺手带回的茶叶。",
+            "我这辈子攒下的数，心里有底。"
+          ],
+          "transcript": "旁白：在外讲究体面，在家里喝的都是顺手带回的茶叶。县城老社保：我这辈子攒下的数，心里有底。",
+          "image_alt": "客厅茶几旁，68岁穿浅卡其夹克和枣红毛衣的县城老社保正往保温杯里续热水，夹克搭在椅背上，茶几上放着一只普通无标铁罐，神态从容自信。",
+          "prompt": "2:3 vertical realistic color webtoon panel, medium close-up in the same sunlit modern county apartment living room. Consistent character reference for 县城老社保: 68-year-old East Asian man with broad forehead, thick white eyebrows, neat silver-grey short hair, wearing the burgundy sweater and dark brown dress trousers with his light khaki jacket neatly draped over the chair behind him. He pours hot water from a plain kettle into his stainless steel thermos cup beside an unbranded plain tin tea canister on the coffee table, speaking with calm elder pride. Soft warm daylight, realistic fabric textures, no logos or labels. Top white narration box with clean black Simplified Chinese text: '在外讲究体面，在家里喝的都是顺手带回的茶叶。'. White speech bubble from him with clean black Simplified Chinese text: '我这辈子攒下的数，心里有底。'."
+        },
+        {
+          "beat": "第六幅：两套账的对撞——酒店宴会厅看场地",
+          "visible_text": [
+            "婚宴必须订县里最好的厅，婚车不能落了排场。",
+            "大事上不能让人看笑话。"
+          ],
+          "transcript": "县城老社保：婚宴必须订县里最好的厅，婚车不能落了排场。县城老一辈：大事上不能让人看笑话。",
+          "image_alt": "现代县城星级酒店宽敞明亮的宴会厅内，吊灯亮起。68岁穿浅卡其夹克的老社保背着手昂首打量大厅，65岁穿深蓝棉衬衫的老一辈站在身旁点头附和，两人神情郑重。",
+          "prompt": "2:3 vertical realistic color webtoon panel, medium-wide shot inside a bright, spacious modern Chinese county hotel banquet hall with warm chandeliers and clean round tables draped in white tablecloths. Consistent character references: 县城老社保 (68-year-old man in light khaki jacket, burgundy sweater, dark brown trousers, holding his thermos cup behind his back, looking up at the grand hall with an authoritative, proud expression) and 县城老一辈 (65-year-old woman in plain dark blue cotton shirt, very short grey-white hair, standing beside him nodding seriously). Realistic architectural lighting, clean polished floors, no hotel logos or signage. Left white speech bubble pointing to the man: '婚宴必须订县里最好的厅，婚车不能落了排场。'. Right white speech bubble pointing to the woman: '大事上不能让人看笑话。'."
+        },
+        {
+          "beat": "第七幅：桌上摊开的婚事开销清单",
+          "visible_text": [
+            "彩礼、酒席、新房装修，全算在一张纸上。",
+            "这些年抠出来的钱，全等这一天。"
+          ],
+          "transcript": "旁白：彩礼、酒席、新房装修，全算在一张纸上。收入稳定且节俭的老人：这些年抠出来的钱，全等这一天。",
+          "image_alt": "回到家里餐桌前，72岁穿暗紫长棉外套的老人把一张写着几行手写算式的白纸推到桌中央，桌旁放着刚才市场带回的空白塑料袋与存折封皮（无任何证件文字或数字），三人围坐看着账单。",
+          "prompt": "2:3 vertical realistic color webtoon panel, high-angle over-the-shoulder medium shot around a clean wooden dining table in the modern county apartment. Consistent character references: 收入稳定且节俭的老人 (72-year-old woman in dark purple long quilted coat, ear-length grey-white hair) pushes a plain sheet of white paper with faint unreadable handwritten ink lines toward the center of the table, alongside a plain unprinted dark red passbook cover and two folded blank clear plastic bags; 县城老社保 (in khaki jacket and burgundy sweater) and 县城老一辈 (in dark blue cotton shirt) lean forward looking at the paper. No legible numbers, no ID cards, no logos. Top white narration box with clean black Simplified Chinese text: '彩礼、酒席、新房装修，全算在一张纸上。'. Bottom speech bubble pointing to the 72-year-old woman: '这些年抠出来的钱，全等这一天。'."
+        },
+        {
+          "beat": "第八幅：一把梭哈的决心与两难",
+          "visible_text": [
+            "咱自己省吃俭用没人看见，孩子办事全场都盯着。",
+            "半辈子攒的底子，全押这一回？"
+          ],
+          "transcript": "县城老社保：咱自己省吃俭用没人看见，孩子办事全场都盯着。县城老一辈：半辈子攒的底子，全押这一回？",
+          "image_alt": "中近景特写，68岁县城老社保一只手坚定地按在桌面的红封皮本子上，眼神笃定；65岁县城老一辈双手交握放在膝上，眉头微蹙，既有决断又带着一丝犹豫。",
+          "prompt": "2:3 vertical realistic color webtoon panel, dramatic medium two-shot across the sunlit dining table. Consistent character references: on the left, 县城老社保 (68-year-old man, thick white eyebrows, neat silver-grey hair, light khaki jacket over burgundy sweater) places one steady hand firmly over the plain unprinted red passbook cover on the table, looking resolute; on the right, 县城老一辈 (65-year-old woman, narrow face, very short grey-white hair, plain dark blue cotton shirt) clasps her hands together, her brow slightly furrowed in quiet calculation and hesitation. Warm natural side light from the window, crisp shadows, no readable numbers or text on the table. Upper-left white speech bubble from the man: '咱自己省吃俭用没人看见，孩子办事全场都盯着。'. Lower-right white speech bubble from the woman: '半辈子攒的底子，全押这一回？'."
+        },
+        {
+          "beat": "第九幅：从酒席排场回到菜市场与回收点的日常",
+          "visible_text": [
+            "账还没最后拍板，日子照旧一分一厘地过。",
+            "这两只空瓶子也一起带下去。"
+          ],
+          "transcript": "旁白：账还没最后拍板，日子照旧一分一厘地过。收入稳定且节俭的老人：这两只空瓶子也一起带下去。",
+          "image_alt": "下午光线柔和的现代县城小区清洁分类回收点旁，72岁穿暗紫长棉外套的老人神态自在，双手稳稳扶着两只洗净的空无标透明塑料瓶，身后是干净整洁的新建小区绿化带。",
+          "prompt": "2:3 vertical realistic color webtoon panel, medium portrait shot outdoors beside a clean, modern recycling station in a tidy contemporary Chinese county residential complex in warm late-afternoon light. Consistent character reference for 收入稳定且节俭的老人: 72-year-old East Asian woman, slightly plump build, wide oval face, deep natural wrinkles, ear-length grey-white hair, wearing the same dark purple long quilted coat. She holds two clean, completely unbranded empty clear plastic bottles comfortably in her hands with a calm, unbothered expression. Neat greenery and clean apartment facades in soft focus behind her, no dirt, no logos, no signs. Top white narration box with clean black Simplified Chinese text: '账还没最后拍板，日子照旧一分一厘地过。'. White speech bubble from her with clean black Simplified Chinese text: '这两只空瓶子也一起带下去。'."
+        },
+        {
+          "beat": "第十幅：黄昏厨房里的两毛八与一辈子",
+          "visible_text": [
+            "菜叶掰干净，明天还能炖一锅。",
+            "三毛砍到二毛八的双手，正算着几十万的账。"
+          ],
+          "transcript": "县城老一辈：菜叶掰干净，明天还能炖一锅。旁白：三毛砍到二毛八的双手，正算着几十万的账。",
+          "image_alt": "傍晚暖色灯光照亮整洁的现代县城厨房操作台，65岁穿深蓝棉衬衫的县城老一辈正仔细把上午买回的大白菜外层老叶掰下留作他用，灶台旁放着那只不锈钢保温杯，画面安静而有余味。",
+          "prompt": "2:3 vertical realistic color webtoon panel, quiet atmospheric medium shot inside a clean, modern Chinese county apartment kitchen at dusk, warm indoor light blending with cool blue twilight outside the window. Consistent character reference for 县城老一辈: 65-year-old slender East Asian woman in her plain dark blue cotton shirt and very short grey-white hair, standing at a clean countertop carefully peeling the outer leaves of a fresh napa cabbage to save for tomorrow's meal, while the stainless steel thermos cup rests quietly nearby on the counter. Calm, contemplative mood, natural skin and fabric textures, no logos or extra text. Upper-left white speech bubble from her with clean black Simplified Chinese text: '菜叶掰干净，明天还能炖一锅。'. Bottom white narration box with clean black Simplified Chinese text: '三毛砍到二毛八的双手，正算着几十万的账。'."
+        }
+      ]
+    },
+    {
+      "title": "第六话：墙上的流程表与门外的“百事通”",
+      "arc": "人情与流程",
+      "logline": "办事大厅墙上明明贴着清楚的流程，家人却习惯找熟人领着办、送烟答谢，甚至在亲戚调走后仍想打车请人带路，直到自己独自走进大厅才看清墙上的纸。",
+      "character_ids": [
+        75,
+        909,
+        1177
+      ],
+      "cast_names": [
+        "县城事业编",
+        "县城办事大厅亲戚",
+        "县城老实人"
+      ],
+      "references": [
+        {
+          "id": 75,
+          "slug": "0075-county-public-institution-staff",
+          "name": "县城事业编",
+          "source_indices": [
+            145,
+            178,
+            203,
+            324
+          ]
+        },
+        {
+          "id": 909,
+          "slug": "0909-service-hall-relative",
+          "name": "县城办事大厅亲戚",
+          "source_indices": [
+            72
+          ]
+        },
+        {
+          "id": 1177,
+          "slug": "1177-county-honest-folk",
+          "name": "县城老实人",
+          "source_indices": [
+            151
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "起：大厅里的带路习惯",
+          "visible_text": [
+            "本来都是合法合规的事，家里人图个放心，进大厅先找熟人问一嘴。"
+          ],
+          "transcript": "旁白：本来都是合法合规的事，家里人图个放心，进大厅先找熟人问一嘴。",
+          "image_alt": "现代县城公共服务大厅自助区，43岁办事大厅亲戚身穿米白短袖衬衫与褐色西裤，侧身抬手指引流程展板方向，51岁老实人穿着砖棕针织背心与蓝白格长袖手抱无字资料袋认真倾听。",
+          "prompt": "2:3 vertical comic panel in realistic colored manhwa style with light gouache paper texture, amber warm indoor lighting and slate-blue shadows. Medium shot in a clean modern Chinese county public service hall with self-service kiosks and white walls. Reference character 909 (43-year-old Chinese man, long oval face, slightly raised light brows, narrow double eyelids, long rounded nose, small mouth, high cheekbones, side-parted black hair with gray temples, dark brown thin rectangular glasses, slim build, wearing off-white short-sleeve button-up shirt, brown trousers, holding a folded umbrella in left hand) gestures politely toward an abstract block-colored guide board on the wall without readable signs. Reference character 1177 (51-year-old Chinese woman, broad trapezoidal face, thick flat brows, small eyes, low wide nose, full lips, short curly salt-and-pepper hair, ordinary sturdy build, wearing brick-brown knit vest over blue-and-white plaid long-sleeve shirt) holds a plain unmarked folder with both hands, listening earnestly. No logos, no brand names, no extra text. Place a clean white rectangular narration box at the top left with plenty of margin containing the exact Simplified Chinese text: '本来都是合法合规的事，家里人图个放心，进大厅先找熟人问一嘴。'"
+        },
+        {
+          "beat": "起：一步步走成熟人路",
+          "visible_text": [
+            "问完，他领着走了一趟。",
+            "不让人白忙活，家里人转身就拎了烟。"
+          ],
+          "transcript": "旁白一：问完，他领着走了一趟。\n旁白二：不让人白忙活，家里人转身就拎了烟。",
+          "image_alt": "办事大厅窗口外过道，办事大厅亲戚领着老实人走向窗口区，老实人手捧资料袋紧随其后，两人神情平和。",
+          "prompt": "2:3 vertical comic panel in realistic colored manhwa style, warm daylight filtering through glass doors of a modern Chinese county service hall, clean tiled floor, white pillars. Over-the-shoulder three-quarter tracking shot: reference character 909 (43-year-old man in off-white short-sleeve shirt, brown trousers, dark brown thin rectangular glasses, carrying folded umbrella) walks slightly ahead turning his head slightly back to guide; reference character 1177 (51-year-old woman in brick-brown knit vest over blue-and-white plaid long-sleeve shirt, holding unmarked folder) follows closely behind. No tobacco logos, no brand marks, no readable signage. Place two clean white rectangular narration boxes—one at top left with exact text: '问完，他领着走了一趟。' and one at bottom right with exact text: '不让人白忙活，家里人转身就拎了烟。'"
+        },
+        {
+          "beat": "起：硬捧出来的“百事通”",
+          "visible_text": [
+            "家里人找，亲戚也找，硬生生捧成了县城“百事通”。"
+          ],
+          "transcript": "旁白：家里人找，亲戚也找，硬生生捧成了县城“百事通”。",
+          "image_alt": "县城居民楼客厅门口一角，木桌上与门边摆满包装模糊的无字礼盒与手提袋，门口光影柔和。",
+          "prompt": "2:3 vertical comic panel in realistic colored manhwa style with light gouache texture, warm late-afternoon light entering a tidy modern Chinese county apartment entryway. Medium-wide still-life and doorway composition showing stacks of plain unmarked gift boxes and paper gift bags piled neatly beside a wooden shoe cabinet and dining table so there is scarcely room left to set another down. No brand names, no logos, no readable labels or numbers, no faces. Place a clean white rectangular narration box across the upper center with generous padding containing the exact Simplified Chinese text: '家里人找，亲戚也找，硬生生捧成了县城“百事通”。'"
+        },
+        {
+          "beat": "承：饭桌上的编制标尺",
+          "visible_text": [
+            "带编的就是不一样，走亲访友是一张通行证。",
+            "家里一个带编的都没有，遇事总觉得得靠人。"
+          ],
+          "transcript": "旁白一：带编的就是不一样，走亲访友是一张通行证。\n旁白二：家里一个带编的都没有，遇事总觉得得靠人。",
+          "image_alt": "县城家庭聚餐圆桌旁，48岁县城事业编女性戴金色细框眼镜、穿墨绿衬衣神态平和自持地坐着，身旁51岁老实人女性坐在桌边敬重地侧身倾听。",
+          "prompt": "2:3 vertical comic panel in realistic colored manhwa style, warm amber dining room lighting with cool slate shadows. Medium two-shot at a round home dining table with plain porcelain bowls and tea cups (no alcohol labels). Reference character 75 (48-year-old Chinese woman, wide oval face, long straight brows, slightly downturned eyes, wide nose bridge, full lips, natural crow's feet, black hair streaked with gray pulled into a low bun, thin gold-rimmed glasses, wearing dark green button-up shirt) sits upright with calm, composed restraint. Beside her, reference character 1177 (51-year-old woman in brick-brown knit vest over blue-and-white plaid long-sleeve shirt) leans slightly toward her with respectful deference. No logos, no brand marks. Place a white narration box at top left with exact text: '带编的就是不一样，走亲访友是一张通行证。' and another at bottom right with exact text: '家里一个带编的都没有，遇事总觉得得靠人。'"
+        },
+        {
+          "beat": "承：薄薄一张工资条的另一面",
+          "visible_text": [
+            "外人看的是体面，自己知道一个月四千三、在副科级单位说不上话。"
+          ],
+          "transcript": "旁白：外人看的是体面，自己知道一个月四千三、在副科级单位说不上话。",
+          "image_alt": "县城街道办公楼办公桌前，48岁县城事业编女性独自坐在台式打印机旁，手里拿着一张无字白纸，神情平静克制。",
+          "prompt": "2:3 vertical comic panel in realistic colored manhwa style, cool overcast window light mixed with warm interior fluorescent tone in a neat modern county subdistrict office. Medium shot of reference character 75 (48-year-old woman, wide oval face, low gray-streaked bun, thin gold-rimmed glasses, dark green shirt and beige-gray tailored trousers) seated beside a standard office printer on a light wood desk, holding a plain blank sheet of A4 paper with both hands, gaze lowered in quiet reflection. No text on the paper, no office plaques, no badges or brand logos. Place a clean white rectangular narration box at the bottom left with ample margin containing the exact Simplified Chinese text: '外人看的是体面，自己知道一个月四千三、在副科级单位说不上话。'"
+        },
+        {
+          "beat": "承：亲戚调走后的慌神",
+          "visible_text": [
+            "后来这位亲戚调走了，再遇到事，家里人不会办了。",
+            "打个电话，花钱送礼请他打车来带路吧？"
+          ],
+          "transcript": "旁白：后来这位亲戚调走了，再遇到事，家里人不会办了。\n县城老实人：打个电话，花钱送礼请他打车来带路吧？",
+          "image_alt": "现代县城客厅窗边，51岁老实人女性一手攥着无字资料袋，另一手拿着智能手机犹豫着要不要拨号，眉头微蹙。",
+          "prompt": "2:3 vertical comic panel in realistic colored manhwa style, late morning natural light through a clean double-glazed apartment window with sheer curtains. Medium close-up of reference character 1177 (51-year-old woman, broad trapezoidal face, thick flat brows, small eyes, short curly salt-and-pepper hair, wearing brick-brown knit vest over blue-and-white plaid long-sleeve shirt) standing near a sofa, clutching a plain unmarked folder in one arm and holding a dark smartphone screen-down in the other hand, hesitant and anxious. No phone UI visible, no logos. Place a white rectangular narration box at top left with exact text: '后来这位亲戚调走了，再遇到事，家里人不会办了。' and a white speech bubble pointing to her on the right with exact text: '打个电话，花钱送礼请他打车来带路吧？'"
+        },
+        {
+          "beat": "转：贴在墙上的那张纸",
+          "visible_text": [
+            "连贴在墙上的办事流程都看不懂，才总想找人走捷径。"
+          ],
+          "transcript": "旁白：连贴在墙上的办事流程都看不懂，才总想找人走捷径。",
+          "image_alt": "大厅走廊内，51岁老实人女性站在浅色墙面展板前，抬头望着墙上用色块与箭头排布的办事流程图，神情从紧张转为惊讶。",
+          "prompt": "2:3 vertical comic panel in realistic colored manhwa style, bright natural daylight in a clean modern county public service hall corridor. Three-quarter angle medium shot from behind and to the side of reference character 1177 (51-year-old woman in brick-brown knit vest over blue-and-white plaid long-sleeve shirt, holding unmarked folder), standing alone before a neat wall-mounted board displaying clean geometric step-by-step flowchart blocks and directional arrows (abstract shapes only, no gibberish characters). Her posture shifts from tense hesitation to quiet realization as she looks at the clear step blocks. No logos or extra text. Place a white rectangular narration box at the bottom left with exact text: '连贴在墙上的办事流程都看不懂，才总想找人走捷径。'"
+        },
+        {
+          "beat": "转：顺着步骤自己走到窗口",
+          "visible_text": [
+            "按墙上的顺序走完，窗口顺顺当当收下了材料。"
+          ],
+          "transcript": "旁白：按墙上的顺序走完，窗口顺顺当当收下了材料。",
+          "image_alt": "办事大厅开放式服务柜台前，51岁老实人女性将无字资料袋递向柜台内工作人员伸出的双手，大厅明亮整洁。",
+          "prompt": "2:3 vertical comic panel in realistic colored manhwa style, warm daylight and clean glass counter in a modern Chinese county public service hall. Medium shot of reference character 1177 (51-year-old woman in brick-brown knit vest over blue-and-white plaid long-sleeve shirt) standing calmly at a bright service counter, handing her plain unmarked folder across the counter to the neatly sleeved arms of a clerk (face cropped out of frame to keep focus on the handoff). No counter signs, no computer screen text, no badges. Place a clean white rectangular narration box at top right with plenty of margin containing the exact Simplified Chinese text: '按墙上的顺序走完，窗口顺顺当当收下了材料。'"
+        },
+        {
+          "beat": "合：大厅内外的两笔账",
+          "visible_text": [
+            "流程一直贴在墙上，此前没省半步，净往里搭烟搭钱了。"
+          ],
+          "transcript": "旁白：流程一直贴在墙上，此前没省半步，净往里搭烟搭钱了。",
+          "image_alt": "服务大厅全景俯视斜角，明亮整洁的自助机区与墙面流程展板清晰可见，大厅里群众各自按序办理，空间安静有序。",
+          "prompt": "2:3 vertical comic panel in realistic colored manhwa style, high-angle wide shot of the modern Chinese county public service hall bathed in soft natural light. On the clean white wall sits the clear block-and-arrow flowchart board; in the foreground right, reference character 1177 (51-year-old woman in brick-brown knit vest and plaid shirt) walks calmly toward the glass exit doors holding a single plain receipt slip without text, while other ordinary visitors quietly stand near self-service kiosks. No logos, no readable signs. Place a clean white rectangular narration box at the top left with exact text: '流程一直贴在墙上，此前没省半步，净往里搭烟搭钱了。'"
+        },
+        {
+          "beat": "合：门口阳光下的停顿",
+          "visible_text": [
+            "走出大厅，风吹过台阶，手机里那个电话最终没有拨出去。"
+          ],
+          "transcript": "旁白：走出大厅，风吹过台阶，手机里那个电话最终没有拨出去。",
+          "image_alt": "现代县城政务服务中心玻璃门外浅灰石阶上，51岁老实人女性站在午后暖光里，把熄屏的手机放回衣袋，抬头望向开阔的县城街景。",
+          "prompt": "2:3 vertical comic panel in realistic colored manhwa style with light gouache paper texture, golden late-afternoon sunlight and crisp slate-blue shadows outside the glass entrance of a modern Chinese county public service center. Medium-wide shot of reference character 1177 (51-year-old woman, broad trapezoidal face, short curly salt-and-pepper hair, wearing brick-brown knit vest over blue-and-white plaid long-sleeve shirt) pausing on the clean light-gray stone steps outside, slipping her dark screen-off smartphone back into her pocket and looking calmly down the tree-lined county street. No shop signs, no car plates, no logos. Place a clean white rectangular narration box at the bottom center with generous margins containing the exact Simplified Chinese text: '走出大厅，风吹过台阶，手机里那个电话最终没有拨出去。'"
+        }
+      ]
+    },
+    {
+      "title": "第七话：躺平作息撞上加班卷王",
+      "arc": "秩序与反卷",
+      "logline": "早八晚五、手捧《瓦尔登湖》的躺编00后，遇上自带《厚黑学》主动加班到后半夜的小工贼，原本平静的县城办公室空气骤紧。",
+      "character_ids": [
+        62,
+        200,
+        2875
+      ],
+      "cast_names": [
+        "县城编制内刚上岸的躺编00后",
+        "县城小工贼",
+        "躺鞭零零后"
+      ],
+      "references": [
+        {
+          "id": 62,
+          "slug": "0062-lying-flat-post00s-insider",
+          "name": "县城编制内刚上岸的躺编00后",
+          "source_indices": [
+            104,
+            113,
+            135,
+            159,
+            168,
+            170
+          ]
+        },
+        {
+          "id": 200,
+          "slug": "0200-county-scab",
+          "name": "县城小工贼",
+          "source_indices": [
+            167,
+            168
+          ]
+        },
+        {
+          "id": 2875,
+          "slug": "2875-lying-tenure-post00s",
+          "name": "躺鞭零零后",
+          "source_indices": [
+            122
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "Panel 1: Establish the post-00s lying-flat insider's unbothered morning arrival and zero-debt baseline.",
+          "visible_text": [
+            "没车没房没贷款，早八踩点进门。",
+            "刚过八点，不慌。"
+          ],
+          "transcript": "旁白：没车没房没贷款，早八踩点进门。\n躺编00后：刚过八点，不慌。",
+          "image_alt": "清晨阳光照进整洁明亮的现代县城机关大楼走廊，年轻的躺编00后背着帆布包、肩搭白色耳机，手里拿着一本无文字封面书，神态从容走进办公室门。",
+          "prompt": "2:3 vertical mobile comic panel, realistic color manhwa style with subtle gouache paper texture, warm amber morning light and cool slate shadows. Reference character 62 (24-year-old East Asian young man, short wide face, low flat eyebrows, slender monolid eyes, round nose tip, thin lips, messy short black hair with natural bangs, slim build, wearing a light green loose sweatshirt, grey trousers, white headphones resting on shoulders, carrying a canvas tote bag and a plain teal book with no text on the cover). Medium shot in a bright, modern Chinese county administrative building corridor with clean glass partitions and light wood trim. He walks casually through the open office doorway right after 8:00 AM, relaxed posture, slight calm smile. Include two clean white comic text boxes with generous padding and crisp simplified Chinese text: top-left rectangular caption box reading '没车没房没贷款，早八踩点进门。' and lower-right speech bubble pointing to him reading '刚过八点，不慌。'. No extra text, no logos, no ID badges, no watermarks."
+        },
+        {
+          "beat": "Panel 2: Show the peaceful office desk setup with Walden-style solitary comfort before disruption.",
+          "visible_text": [
+            "工作生活互不打扰，桌面只留茶杯与书。"
+          ],
+          "transcript": "旁白：工作生活互不打扰，桌面只留茶杯与书。",
+          "image_alt": "躺编00后坐在整洁的浅木色办公桌前，面前放着保温杯和翻开的绿色封面书籍，桌面文件寥寥无几，窗外是现代县城街景。",
+          "prompt": "2:3 vertical mobile comic panel, realistic color manhwa style with soft gouache texture, clear natural daylight through large office windows. Reference character 62 (same 24-year-old young man in light green sweatshirt, grey trousers, white headphones on shoulders, messy black hair). Over-the-shoulder three-quarter medium shot at a tidy modern county office desk with light wood veneer, a desktop monitor in sleep mode, a stainless steel insulated tumbler, and an open thick green-covered book with blank illustrated pages (no printed text). Outside the clean glass window is a neat modern Chinese county street with green trees. His posture is relaxed and unhurried. Place a clean white rectangular narration box at the top left with clear simplified Chinese text: '工作生活互不打扰，桌面只留茶杯与书。'. No garbled text, no brand logos, no UI overlays."
+        },
+        {
+          "beat": "Panel 3: Introduce the county scab arriving early with stacks of folders, shifting the room's energy.",
+          "visible_text": [
+            "直到那个男人，提着两摞文件夹推门进来。",
+            "早啊！昨晚顺手把台账理完了。"
+          ],
+          "transcript": "旁白：直到那个男人，提着两摞文件夹推门进来。\n县城小工贼：早啊！昨晚顺手把台账理完了。",
+          "image_alt": "瘦削的县城小工贼穿着白衬衫和深色西裤，怀抱两摞厚文件夹、手里握着手机，满脸殷勤笑容地快步走进办公室。",
+          "prompt": "2:3 vertical mobile comic panel, realistic color manhwa style, crisp indoor fluorescent mixed with natural window light. Reference character 200 (25-year-old East Asian young man, thin long face, slightly high cheekbones, sharp narrow eyes, flattering eager smile, short buzz cut, slim build, wearing a crisp white button-up shirt tucked into dark trousers and worn leather shoes). Medium-full shot at the office entrance as he hurries in leaning forward eagerly, cradling two thick stacks of manila folders in one arm and holding a smartphone in the other hand. In the background, blurred office desks and potted plants. Include two clean white text boxes with ample margin: top-left caption box reading '直到那个男人，提着两摞文件夹推门进来。' and middle-right speech bubble pointing to him reading '早啊！昨晚顺手把台账理完了。'. No logos, no extra text, no badges."
+        },
+        {
+          "beat": "Panel 4: The county scab eagerly volunteers to take over extra tasks and even uses his own phone.",
+          "visible_text": [
+            "不用电脑，我买部新手机专门干这个。",
+            "大姐，您明年的总结我也替您写好了。"
+          ],
+          "transcript": "县城小工贼：不用电脑，我买部新手机专门干这个。\n县城小工贼：大姐，您明年的总结我也替您写好了。",
+          "image_alt": "县城小工贼弯腰凑在资深女同事和老同事工位旁，双手递上打印好的厚报告，脸上堆满热情讨好的笑容。",
+          "prompt": "2:3 vertical mobile comic panel, realistic color manhwa style, natural daylight in a modern Chinese county office. Reference character 200 (25-year-old young man with buzz cut, thin long face, high cheekbones, flattering smile, white shirt and dark trousers). Medium two-shot inside the office cubicle area: character 200 leans forward respectfully beside a desk where a middle-aged female colleague (seen from the back/side in neat casual cardigan) sits, handing her a neatly stapled paper report with both hands while holding up his phone. Add two clean white speech bubbles on the upper left and right pointing to character 200: first bubble reading '不用电脑，我买部新手机专门干这个。' and second bubble slightly lower reading '大姐，您明年的总结我也替您写好了。'. Clean edges, zero unreadable text on papers."
+        },
+        {
+          "beat": "Panel 5: Contrast their two bedside/desk books side by side—Walden vs. Thick Black Theory.",
+          "visible_text": [
+            "一个案头摊着《瓦尔登湖》，",
+            "一个抽屉压着《厚黑学》。"
+          ],
+          "transcript": "旁白：一个案头摊着《瓦尔登湖》，\n旁白：一个抽屉压着《厚黑学》。",
+          "image_alt": "上下分镜对比构图：上方是躺编00后桌面上安静摊开的浅绿封面书与白色耳机，下方是县城小工贼半开抽屉里露出的深褐封面厚书与成排荧光笔。",
+          "prompt": "2:3 vertical mobile comic panel split horizontally into two clean realistic close-up frames separated by a crisp white gutter. Top frame: warm sunlit light-wood desk surface showing character 62's green-covered book resting next to white over-ear headphones and a glass of water, serene and uncluttered. Bottom frame: cool-lit open office drawer of character 200 revealing a dark brown hardcover book tucked beneath neatly aligned red pens, sticky notes, and a black smartphone. Include two clean white rectangular caption boxes with generous margins: top-left of upper frame reading '一个案头摊着《瓦尔登湖》，' and bottom-right of lower frame reading '一个抽屉压着《厚黑学》。'. No garbled book titles or tiny text."
+        },
+        {
+          "beat": "Panel 6: 5:00 PM sharp—the lying-flat insider packs up on time while the scab stays glued to his screen.",
+          "visible_text": [
+            "下午五点整，准点下班。",
+            "才五点，今晚我守到后半夜！"
+          ],
+          "transcript": "旁白：下午五点整，准点下班。\n县城小工贼：才五点，今晚我守到后半夜！",
+          "image_alt": "傍晚余晖洒进办公室，躺编00后戴上耳机单肩背包准备离开，身后工位上的县城小工贼却卷起袖子紧盯电脑屏幕敲键盘。",
+          "prompt": "2:3 vertical mobile comic panel, realistic color manhwa style, late afternoon golden amber sunlight streaming through large office windows casting long slate shadows. Foreground left: reference character 62 (24-year-old young man in light green sweatshirt, grey trousers, messy short black hair) puts white headphones over his ears and slings his canvas bag over one shoulder, turning toward the exit with calm detachment. Midground right: reference character 200 (25-year-old man in white shirt with rolled-up sleeves, buzz cut, intense eager expression) hunches over a glowing computer monitor typing rapidly beside a tall stack of files. Place a clean white caption box at top left reading '下午五点整，准点下班。' and a white speech bubble near character 200 on the right reading '才五点，今晚我守到后半夜！'. No UI clutter, no extra text."
+        },
+        {
+          "beat": "Panel 7: The office atmosphere turns sour; senior colleagues who used to smile now look sternly at the post-00s insider.",
+          "visible_text": [
+            "节奏一被带起来，老同事的笑脸全收了。",
+            "年轻人，不能光想着到点就走。"
+          ],
+          "transcript": "旁白：节奏一被带起来，老同事的笑脸全收了。\n老同事：年轻人，不能光想着到点就走。",
+          "image_alt": "第二天早晨办公室走廊茶水间旁，原本和气的中年老同事端着茶杯板着脸看向刚到的躺编00后，远处县城小工贼正殷勤地给领导递材料。",
+          "prompt": "2:3 vertical mobile comic panel, realistic color manhwa style, cool overcast morning daylight inside a modern Chinese county office hallway near a water dispenser. Foreground right: an older male colleague in his 50s wearing a dark zip-up sweater holds a glass tea mug, looking sideways with a stern, disapproving expression toward reference character 62 (24-year-old young man in light green sweatshirt and white headphones on neck), who stands still holding his bag, mildly taken aback. In the soft-focus background, reference character 200 bows slightly while handing folders to a supervisor in the corridor. Include two clean white text boxes: top-left caption box reading '节奏一被带起来，老同事的笑脸全收了。' and middle-left speech bubble pointing to the older colleague reading '年轻人，不能光想着到点就走。'. No extra text or logos."
+        },
+        {
+          "beat": "Panel 8: Meeting room tension—the lying-flat insider sits quietly under unspoken pressure as the scab's competition win is praised.",
+          "visible_text": [
+            "凑人头的比赛，他硬是拿了全市第一。",
+            "会议室里，空气安静得发紧。"
+          ],
+          "transcript": "旁白：凑人头的比赛，他硬是拿了全市第一。\n旁白：会议室里，空气安静得发紧。",
+          "image_alt": "现代县城单位明亮的会议室里，县城小工贼坐在前排腰杆笔直、难掩得意，后排的躺编00后低垂眼帘安静坐着，手指轻搭在笔记本边缘。",
+          "prompt": "2:3 vertical mobile comic panel, realistic color manhwa style, crisp overhead office lighting mixed with window daylight in a clean modern county conference room with a long light-oak table. Midground left: reference character 200 sits upright in the front row in his white shirt, thin face beaming with restrained pride and eager posture. Foreground right: reference character 62 sits slightly further back, wearing his light green sweatshirt with white headphones resting by his closed notebook, eyes lowered, jaw relaxed yet visibly weighed down by the room's tense silence. Other anonymous colleagues sit blurred along the table. Place two clean white rectangular caption boxes with generous margins: top-left reading '凑人头的比赛，他硬是拿了全市第一。' and bottom-right reading '会议室里，空气安静得发紧。'. No banners, no screen text, no logos."
+        },
+        {
+          "beat": "Panel 9: After work at a county public rest area, the two lying-flat post-00s variants meet quietly, feeling the squeeze.",
+          "visible_text": [
+            "平时谁也崩不动，这回倒有点躺不平了。",
+            "今晚还去不去吃烧烤？"
+          ],
+          "transcript": "旁白：平时谁也崩不动，这回倒有点躺不平了。\n躺鞭零零后：今晚还去不去吃烧烤？",
+          "image_alt": "傍晚县城现代公共休息区的玻璃窗前，穿着浅灰圆领针织衫、手扶素色折叠伞的躺鞭零零后看向身旁插兜站立的躺编00后，两人神色平静却若有所思。",
+          "prompt": "2:3 vertical mobile comic panel, realistic color manhwa style, warm dusk amber streetlights glowing outside large floor-to-ceiling glass windows of a modern Chinese county public lounge. Medium two-shot: on the left stands reference character 2875 (23-year-old East Asian young man, narrow youthful face, fluffy short black hair, white over-ear headphones, wearing a light grey crewneck knit sweater and dark blue trousers, holding a folded plain dark umbrella vertically with one hand), turning slightly toward reference character 62 on the right (24-year-old young man in light green sweatshirt, grey trousers, messy black hair, hands in pockets, looking out the glass thoughtfully). Include two clean white text boxes: top-left narration box reading '平时谁也崩不动，这回倒有点躺不平了。' and lower-left speech bubble pointing to character 2875 reading '今晚还去不去吃烧烤？'. Clean composition, no commercial signs or watermarks."
+        },
+        {
+          "beat": "Panel 10: Quiet, unresolved ending pause—neither folds nor fights back yet, suspended between a still-lit office window and evening street life.",
+          "visible_text": [
+            "楼上那盏灯还亮着，楼下的晚风刚起。",
+            "走吧，先去捏个脚。"
+          ],
+          "transcript": "旁白：楼上那盏灯还亮着，楼下的晚风刚起。\n躺编00后：走吧，先去捏个脚。",
+          "image_alt": "暮色中的县城街道远近景：低矮现代办公楼三楼仍有一扇窗亮着白炽灯，楼下人行道上躺编00后与躺鞭零零后并肩走入暖黄街灯暮色中。",
+          "prompt": "2:3 vertical mobile comic panel, realistic color manhwa style, atmospheric twilight blue sky contrasting with warm amber streetlights on a clean modern Chinese county sidewalk. High-angle three-quarter wide-medium shot: in the upper background, a neat four-story county office building has almost all windows dark except one brightly lit third-floor office window where a tiny silhouette sits at a desk. In the lower foreground, reference character 62 (light green sweatshirt, grey trousers, white headphones) and reference character 2875 (light grey knit sweater, dark blue trousers, holding folded umbrella) walk side by side along the tree-lined pavement away from the building, unhurried, leaving the outcome open. Place two clean white text boxes with ample whitespace: top-left rectangular narration box reading '楼上那盏灯还亮着，楼下的晚风刚起。' and bottom-right speech bubble pointing to character 62 reading '走吧，先去捏个脚。'. No shop signs with text, no logos, no extra characters."
+        }
+      ]
+    },
+    {
+      "title": "第八话：碎屏老安卓机上的三千七",
+      "arc": "消费与错位",
+      "logline": "发薪夜的县城KTV包厢里，酒意上头的“县城葱姜蒜”攥着蛛网裂屏的旧安卓机，对着“红浪漫音乐老师”亮眼的手机扫码转出三千七，把刚到手的工钱花在看得见的场面里，却始终没打算换掉裂纹夹灰的旧手机。",
+      "character_ids": [
+        4,
+        26
+      ],
+      "cast_names": [
+        "县城葱姜蒜",
+        "红浪漫音乐老师"
+      ],
+      "references": [
+        {
+          "id": 4,
+          "slug": "0004-county-scallion-ginger-garlic",
+          "name": "县城葱姜蒜",
+          "source_indices": [
+            175,
+            176
+          ]
+        },
+        {
+          "id": 26,
+          "slug": "0026-red-romance-hostess",
+          "name": "红浪漫音乐老师",
+          "source_indices": [
+            175,
+            176
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "建立夜场环境与人物处境：县城夜晚霓虹映着“红浪漫”走廊，刚领到月薪的县城葱姜蒜推门走进带酒气的KTV包厢。",
+          "visible_text": [
+            "刚发了工资，今晚不提那三千八的工钱。"
+          ],
+          "transcript": "旁白：刚发了工资，今晚不提那三千八的工钱。",
+          "image_alt": "中国县城商K包厢门口，42岁中年男性县城葱姜蒜推门步入，暖红与青灰交织的走廊灯光照亮他微醺笑意与海蓝棉衬衫。",
+          "prompt": "2:3 vertical realistic webtoon comic panel, delicate narrative realism digital painting with subtle gouache paper texture, amber warm light and slate-blue shadows, authentic modern Chinese county KTV corridor doorway. Referencing character 4 (county-scallion-ginger-garlic): a 42-year-old Chinese man with an oval wide face, short straight eyebrows, monolids, flat nose bridge, slightly thick lower lip, natural short black hair, lean sturdy build, wearing a sea-blue cotton button-up shirt and light gray trousers, pushing open a heavy acoustic KTV room door with a relaxed half-drunk smile. Inside the dimly lit room, warm magenta and amber ambient lights reflect off a glass table with fruit platters and beer bottles. No brand logos, no extra text, no UI. Place a clean white rectangular narration box with thin dark border in the top-left corner with generous whitespace, clearly rendering exact Simplified Chinese text: '刚发了工资，今晚不提那三千八的工钱。'"
+        },
+        {
+          "beat": "建立对象与反差：包厢内红浪漫音乐老师专业得体地接过话筒，保持职业微笑与克制距离，另一侧她的镶钻手机壳在灯光下反光。",
+          "visible_text": [
+            "大哥今天气色真好，先点首拿手的？"
+          ],
+          "transcript": "红浪漫音乐老师：大哥今天气色真好，先点首拿手的？",
+          "image_alt": "包厢沙发一侧，29岁女性红浪漫音乐老师端坐，酒红宽松西装内搭黑色高领上衣，手持无标志麦克风礼貌微笑，茶几旁放着一台套着镶钻手机壳的大屏智能手机。",
+          "prompt": "2:3 vertical realistic webtoon comic panel, delicate narrative realism digital painting with subtle gouache paper texture, warm amber stage lighting and cool slate shadows, modern Chinese county KTV booth. Referencing character 26 (red-romance-hostess): a 29-year-old Chinese woman with a short oval face, high cheekbones, straight thick eyebrows, monolids, slightly wide nose bridge, small mouth, chestnut-black chin-length wavy bob hair, wearing a loose burgundy blazer over a black turtleneck top and black trousers. She sits upright with polite professional poise holding an unbranded wireless microphone, smiling warmly yet keeping respectful distance. On the dark glass table beside her rests a large modern smartphone in a sparkling rhinestone-studded case catching amber light. No brand logos, no extra text. Place a clean white speech bubble with clear tail pointing to her in the upper-right area with ample margins, rendering exact Simplified Chinese text: '大哥今天气色真好，先点首拿手的？'"
+        },
+        {
+          "beat": "酒桌气场铺垫：酒过几巡，葱姜蒜满面红光仰靠在沙发里摆手高谈，把排面摆在嘴边。",
+          "visible_text": [
+            "钱算啥，咱出来玩图的就是个痛快！"
+          ],
+          "transcript": "县城葱姜蒜：钱算啥，咱出来玩图的就是个痛快！",
+          "image_alt": "微醺的县城葱姜蒜靠在KTV皮沙发上，脸颊泛红，一手拿着玻璃杯一手豪爽摆动，桌上散落几瓶空啤酒瓶和果盘。",
+          "prompt": "2:3 vertical realistic webtoon comic panel, medium shot, delicate narrative realism digital painting with gouache paper texture, warm amber and dim magenta KTV lighting. Referencing character 4 (county-scallion-ginger-garlic): the 42-year-old Chinese man in his sea-blue cotton shirt and light gray trousers leans back on a dark tufted KTV sofa, cheeks flushed from alcohol, smiling broadly and waving one hand expansively while holding a small clear glass in the other. Empty unbranded green glass beer bottles and a plate of cut apples and grapes sit on the glass table. No logos, no extra text. Place a clean white speech bubble with pointer toward him at the top-center with generous padding, rendering exact Simplified Chinese text: '钱算啥，咱出来玩图的就是个痛快！'"
+        },
+        {
+          "beat": "矛盾浮现：酒劲上头，葱姜蒜从裤兜摸出自己的旧安卓手机，屏幕布满蛛网裂纹且缝隙夹着灰，却依然亮着。",
+          "visible_text": [
+            "老师，把你收款码亮出来！"
+          ],
+          "transcript": "县城葱姜蒜：老师，把你收款码亮出来！",
+          "image_alt": "中近景镜头下，县城葱姜蒜一手举起屏幕碎成蛛网状的老旧黑色安卓手机，身体前倾笑着示意对面的音乐老师亮出收款码。",
+          "prompt": "2:3 vertical realistic webtoon comic panel, medium close-up, delicate narrative realism digital painting with subtle gouache paper texture, moody amber and cool cyan-gray KTV glow. Referencing character 4 (county-scallion-ginger-garlic): the 42-year-old Chinese man in his sea-blue cotton shirt leans forward eagerly across the KTV table, grinning with flushed cheeks as he holds up an old black Android smartphone whose glass screen is covered in dense spiderweb cracks with fine dust trapped in the fractures, yet the screen still glows brightly. No logos, no extra text. Place a clean white speech bubble pointing to him in the upper-left corner with clear whitespace, rendering exact Simplified Chinese text: '老师，把你收款码亮出来！'"
+        },
+        {
+          "beat": "视觉对比具体化：特写镜头并置两部手机——布满裂纹的老安卓机摄像头正对着镶钻手机壳大屏手机上的无标识二维码。",
+          "visible_text": [
+            "蛛网裂屏对准了镶钻手机壳上的亮屏。"
+          ],
+          "transcript": "旁白：蛛网裂屏对准了镶钻手机壳上的亮屏。",
+          "image_alt": "双手机局部特写：左侧粗粝手指握着裂纹纵横、边缘磨损的老旧安卓机，右侧纤细手指托着套着闪亮镶钻保护壳的大屏手机，屏幕显示抽象黑白方块二维码图案。",
+          "prompt": "2:3 vertical realistic webtoon comic panel, dramatic close-up on hands and phones over a dark KTV glass table reflecting warm amber lights, delicate narrative realism digital painting with gouache texture. On the left, a working man's weathered hand (matching character 4) holds an old worn black Android phone with dense spiderweb screen cracks and tiny dust in the crevices, scanning forward. On the right, a woman's neatly manicured hand (matching character 26 in burgundy blazer cuff) holds a sleek large modern smartphone encased in a glittering rhinestone case, displaying a generic abstract black-and-white QR code square without any app UI, brand marks, or readable numbers. Place a clean white rectangular narration box at the top-center with generous whitespace, rendering exact Simplified Chinese text: '蛛网裂屏对准了镶钻手机壳上的亮屏。'"
+        },
+        {
+          "beat": "动作高潮：葱姜蒜指尖悬在碎屏输入栏上方，毫不犹豫按下确认，旁白点出“三千七”与一月工钱的对照。",
+          "visible_text": [
+            "三千七，刚好抵上他一整个月的工钱。"
+          ],
+          "transcript": "旁白：三千七，刚好抵上他一整个月的工钱。",
+          "image_alt": "俯拍近景：县城葱姜蒜微微颤抖又干脆的右手拇指按向碎屏老安卓机屏幕下方的确认键位置，冷白屏幕光映亮他指节与裂纹。",
+          "prompt": "2:3 vertical realistic webtoon comic panel, over-the-shoulder close-up looking down at hands, delicate narrative realism digital painting with gouache paper texture, cold white screen glow contrasting with warm amber room shadows. Referencing character 4: the 42-year-old Chinese man in his sea-blue cotton shirt presses his right thumb firmly onto the glowing, spiderweb-cracked screen of his old black Android phone. The screen shows only abstract blurred light and a simple green confirmation button shape with no readable numbers, bank logos, or app UI. Place a clean white rectangular narration box in the upper-left area with generous margins, rendering exact Simplified Chinese text: '三千七，刚好抵上他一整个月的工钱。'"
+        },
+        {
+          "beat": "职业回应与情绪捧高：红浪漫音乐老师看到提示后保持得体微笑，用职业话术把情绪价值给足。",
+          "visible_text": [
+            "谢谢大哥支持，还是大哥最痛快！"
+          ],
+          "transcript": "红浪漫音乐老师：谢谢大哥支持，还是大哥最痛快！",
+          "image_alt": "红浪漫音乐老师手持麦克风微微欠身致意，高颧骨与平直眉眼在琥珀灯光下显得礼貌而克制，桌面放着镶钻手机壳手机。",
+          "prompt": "2:3 vertical realistic webtoon comic panel, medium close-up, delicate narrative realism digital painting with subtle gouache paper texture, warm amber lighting and slate-blue shadows. Referencing character 26 (red-romance-hostess): the 29-year-old Chinese woman with chestnut-black chin-length wavy bob hair, short oval face, high cheekbones, straight thick eyebrows, monolids, wearing her loose burgundy blazer and black turtleneck top, gives a polite slight nod with a practiced, appreciative smile while holding the unbranded microphone. Her rhinestone-cased smartphone lies face-down on the table. No logos, no extra text. Place a clean white speech bubble with tail pointing to her in the top-right corner with ample whitespace, rendering exact Simplified Chinese text: '谢谢大哥支持，还是大哥最痛快！'"
+        },
+        {
+          "beat": "散场过渡：深夜走出“红浪漫”大门，冷风一吹酒意退去几分，县城街道空旷安静，两人各自走向不同方向。",
+          "visible_text": [
+            "出了这道门，谁也不必认识谁。"
+          ],
+          "transcript": "旁白：出了这道门，谁也不必认识谁。",
+          "image_alt": "深夜县城商K建筑外街景，暖红门头灯映在湿润路面上，红浪漫音乐老师裹紧酒红西装外套快步走向路边，后方县城葱姜蒜站在台阶旁微风中。",
+          "prompt": "2:3 vertical realistic webtoon comic panel, wide-medium street shot at night in a modern Chinese county town, delicate narrative realism digital painting with gouache paper texture, amber doorway lights contrasting with cool slate-blue night air. Outside the entrance of a county KTV building (no legible signage text), character 26 (29-year-old woman in burgundy blazer and black trousers) walks briskly along the sidewalk away from the door, while further back near the steps character 4 (42-year-old man in sea-blue cotton shirt and light gray trousers) stands quietly in the cool night breeze. Empty county street with parked electric scooters and dim streetlamps. No brand logos, no extra text. Place a clean white rectangular narration box at the top-left with generous whitespace, rendering exact Simplified Chinese text: '出了这道门，谁也不必认识谁。'"
+        },
+        {
+          "beat": "回到日常处境：次日清晨县城老旧与新建相接的社区楼道口，葱姜蒜推着普通电动车准备去上工，口袋里依旧揣着那部碎屏机。",
+          "visible_text": [
+            "天亮照样上工，这部碎屏机还能凑合。"
+          ],
+          "transcript": "旁白：天亮照样上工，这部碎屏机还能凑合。",
+          "image_alt": "清晨柔和日光下，新旧相接的县城居民楼楼道口，穿海蓝棉衬衫和浅灰长裤的县城葱姜蒜正准备骑上普通电动车，上衣口袋露出一角旧安卓机边框。",
+          "prompt": "2:3 vertical realistic webtoon comic panel, medium full shot in soft early morning sunlight, delicate narrative realism digital painting with gouache paper texture, warm morning amber light and cool slate shadows in a Chinese county residential neighborhood where older brick buildings meet newer apartment blocks. Referencing character 4 (county-scallion-ginger-garlic): the 42-year-old Chinese man in his sea-blue cotton button-up shirt and light gray trousers stands beside an ordinary unbranded commuter electric scooter outside a clean stairwell entrance, one hand on the handlebar, the top edge of his old black Android phone peeking from his trouser pocket. No logos, no extra text. Place a clean white rectangular narration box in the upper-right area with generous whitespace, rendering exact Simplified Chinese text: '天亮照样上工，这部碎屏机还能凑合。'"
+        },
+        {
+          "beat": "克制而有记忆点的结尾停顿：阳光斜照下，葱姜蒜低头按亮老安卓机看了一眼时间，蛛网裂纹在日光下清晰可见，他笑了笑收起手机，没有去手机店的打算。",
+          "visible_text": [
+            "裂纹里夹着灰，他也没打算换。"
+          ],
+          "transcript": "旁白：裂纹里夹着灰，他也没打算换。",
+          "image_alt": "特写与半身结合的收尾画面：晨光照在县城葱姜蒜平和带笑的脸上，他低头瞥了一眼掌中布满蛛网裂纹、夹着细灰的老安卓机屏幕，神情坦然。",
+          "prompt": "2:3 vertical realistic webtoon comic panel, intimate medium close-up, delicate narrative realism digital painting with subtle gouache paper texture, crisp morning sunlight and soft slate-blue shadows. Referencing character 4 (county-scallion-ginger-garlic): the 42-year-old Chinese man with short black hair, short straight eyebrows, monolids, flat nose bridge, and slightly thick lower lip, wearing his sea-blue cotton shirt, glances down at the old black Android phone in his hand. Morning light catches the dense spiderweb cracks and fine dust in the glass crevices while he wears an easy, unbothered half-smile, about to slip the phone back into his pocket. Soft-focus county residential alley behind him. No logos, no extra text. Place a clean white rectangular narration box in the bottom-left area with generous whitespace, rendering exact Simplified Chinese text: '裂纹里夹着灰，他也没打算换。'"
+        }
+      ]
+    },
+    {
+      "title": "第九话：三百块预算与五百块“周总”",
+      "arc": "返乡与演戏",
+      "logline": "回村过年预算拮据却想撑足排面，他没租豪车，而是雇来五百块一天的随行“小弟”在村口递手机喊“周总”，又在酒桌上以三百块饭钱换来满桌名酒与面子，却在席散灯暗时面对那句无人应答的“后天那批货”。",
+      "character_ids": [
+        1062,
+        1206,
+        3027
+      ],
+      "cast_names": [
+        "县城撑场小弟",
+        "县城装哥",
+        "预算3000回村装阔的人"
+      ],
+      "references": [
+        {
+          "id": 1062,
+          "slug": "1062-county-entourage-bro",
+          "name": "县城撑场小弟",
+          "source_indices": [
+            189
+          ]
+        },
+        {
+          "id": 1206,
+          "slug": "1206-county-fake-bro",
+          "name": "县城装哥",
+          "source_indices": [
+            187
+          ]
+        },
+        {
+          "id": 3027,
+          "slug": "3027-3000-budget-village-showoff",
+          "name": "预算3000回村装阔的人",
+          "source_indices": [
+            189
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "1. 返乡前算账：预算三千的局促与面子焦虑",
+          "visible_text": [
+            "回村过年，拢共三千块预算，买件像样羽绒服都紧巴。",
+            "“租车？三千块连老款A6都费劲。”"
+          ],
+          "transcript": "【旁白】回村过年，拢共三千块预算，买件像样羽绒服都紧巴。\n【县城装哥】“租车？三千块连老款A6都费劲。”",
+          "image_alt": "2026年中国县城新净客运站外，微胖平头青年提着素色行李包低头看手机余额，一旁穿棕色西装的县城装哥抱臂靠在玻璃门边冷笑。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic gouache-textured digital illustration, natural winter afternoon light with cool slate shadows. Reference character 3027 (35yo East Asian man, wide short square face, thick short eyebrows, small monolids, low wide nose, thin lips, black buzzcut, small light mole on right cheek, slightly chubby build, wearing a light brown plain casual jacket over dark pants, holding a plain handbag beside a blank suitcase) and character 1206 (37yo East Asian man, long oval face, low sparse eyebrows, wide-set small eyes, wide low nose, thick lips, short light stubble, receding side-parted black short hair, wearing a brown plain blazer with a grey-green unbranded scarf). Outside a clean modern 2026 Chinese county bus terminal glass entrance, character 3027 looks down with a tense frown at his plain black smartphone screen, while character 1206 leans casually against the doorframe with an amused, knowing smirk. Top-left white rectangular narration box with black Simplified Chinese text: '回村过年，拢共三千块预算，买件像样羽绒服都紧巴。'. Bottom-right white speech bubble pointing to character 1206 with clean black Simplified Chinese text: '“租车？三千块连老款A6都费劲。”'. No logos, no brand names, no UI icons, no extra text."
+        },
+        {
+          "beat": "2. 差异化支招：不拼豪车，改花五百块租人撑场",
+          "visible_text": [
+            "“别跟门口那些A8硬碰硬，把钱花在人身上。”",
+            "“五百块，租个戴眼镜的狠角色当贴身秘书。”"
+          ],
+          "transcript": "【县城装哥】“别跟门口那些A8硬碰硬，把钱花在人身上。”\n【县城装哥】“五百块，租个戴眼镜的狠角色当贴身秘书。”",
+          "image_alt": "县城装哥凑近预算3000回村装阔的人，竖起一根手指点拨，眼神笃定，后者半信半疑地听着。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic gouache-textured digital painting, crisp natural daylight. Close-medium two-shot of character 1206 (37yo East Asian man, long oval face, receding side-parted black hair, brown plain blazer, grey-green unbranded scarf) leaning in toward character 3027 (35yo East Asian man, wide short square face, buzzcut, small light mole on right cheek, light brown plain casual jacket). Character 1206 raises one index finger in a shrewd, persuasive gesture with a confident half-smile; character 3027 listens intently with narrowed eyes and slightly parted lips, holding his plain handbag strap. Background shows clean 2026 county street pavement and modern shopfront glass softly out of focus. Top-left white speech bubble from character 1206: '“别跟门口那些A8硬碰硬，把钱花在人身上。”'. Bottom-right white speech bubble also pointing to character 1206: '“五百块，租个戴眼镜的狠角色当贴身秘书。”'. Clean margins, crisp Simplified Chinese typography, no trademarks or extra text."
+        },
+        {
+          "beat": "3. 撑场小弟登场：白手套、窄框眼镜与反差派头",
+          "visible_text": [
+            "五百块一天的临时搭档：模样冷峻，偏戴副斯文眼镜。",
+            "“老板，台词和白手套我都备齐了。”"
+          ],
+          "transcript": "【旁白】五百块一天的临时搭档：模样冷峻，偏戴副斯文眼镜。\n【县城撑场小弟】“老板，台词和白手套我都备齐了。”",
+          "image_alt": "明亮新民居玻璃门前，高壮的县城撑场小弟戴着黑框窄眼镜，正慢条斯理地往手上套纯白棉手套，神情严肃。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic gouache-textured digital illustration, warm afternoon sun with cool blue-grey shadows. Medium portrait of character 1062 (27yo East Asian man, tall sturdy build, long trapezoidal face, thick eyebrows, small narrow monolids, wide nose bridge, thick lips, light chin stubble, black buzzcut, wearing thin black narrow rectangular eyeglasses, dark brown unbranded suit jacket over a black turtleneck). Standing in front of a bright 2026 Chinese county newly built residential glass door, he calmly pulls a crisp white cotton glove onto his right hand while his left hand is already gloved, maintaining a serious, unreadable expression. Top-left white rectangular narration box: '五百块一天的临时搭档：模样冷峻，偏戴副斯文眼镜。'. Bottom-right white speech bubble pointing to character 1062: '“老板，台词和白手套我都备齐了。”'. No brand logos, no text on phone or clothing, no extra characters."
+        },
+        {
+          "beat": "4. 村口交锋：豪车停在门前，怀疑目光落来",
+          "visible_text": [
+            "村口新楼前停着亮黑轿车，熟人打量的目光扫过来。",
+            "“哟，今年在外面发大财了？车停哪儿呢？”"
+          ],
+          "transcript": "【旁白】村口新楼前停着亮黑轿车，熟人打量的目光扫过来。\n【画外音】“哟，今年在外面发大财了？车停哪儿呢？”",
+          "image_alt": "2026年县城新村宽敞水泥院坝里，一辆无标亮黑豪华轿车停在一侧，预算3000回村装阔的人站在院中面对旁人投来的审视目光，身旁立着黑西装小弟。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic gouache-textured digital illustration, late afternoon winter sunlight. Wide-medium shot in a clean 2026 Chinese county modern village courtyard with pale tile-clad new houses. On the left, the sleek rear corner of an unbranded glossy black luxury sedan is parked. In the center-right, character 3027 (35yo East Asian man, square face, buzzcut, mole on right cheek, light brown casual jacket, dark pants) stands squarely with hands behind his back, keeping a calm poker face while a blurred foreground shoulder of a villager faces him. Half a step behind character 3027 stands character 1062 (27yo tall sturdy man, dark brown unbranded suit jacket, black turtleneck, narrow black rectangular glasses, white cotton gloves). Top-left white narration box: '村口新楼前停着亮黑轿车，熟人打量的目光扫过来。'. Bottom-left jagged-tail speech bubble from off-panel foreground villager: '“哟，今年在外面发大财了？车停哪儿呢？”'. No car badges, no license plate numbers, no extra text."
+        },
+        {
+          "beat": "5. 震慑定场：一步跨前，眼镜后的冷眼神",
+          "visible_text": [
+            "没有一句废话，小弟大步跨前，目光直接锁死对方。"
+          ],
+          "transcript": "【旁白】没有一句废话，小弟大步跨前，目光直接锁死对方。",
+          "image_alt": "低角度近景，县城撑场小弟向前跨出一步挡在半侧，浓眉微压，透过窄框眼镜冷冷盯着镜头方向，气场压人。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic gouache-textured digital art, dramatic low-angle medium close-up, crisp winter sidelight. Character 1062 (27yo tall sturdy East Asian man, long trapezoidal face, thick eyebrows, small narrow monolids, wide nose bridge, thick lips, chin stubble, black buzzcut, thin black narrow rectangular glasses, dark brown unbranded suit jacket over black turtleneck, white cotton gloves at his sides) steps forward abruptly into the foreground, staring straight ahead with a cold, intimidating, silent gaze that stops conversation without violence. Behind his shoulder, character 3027 remains calm and unbothered. Top-left white rectangular narration box: '没有一句废话，小弟大步跨前，目光直接锁死对方。'. Clean composition, no shouting, no weapons, no logos."
+        },
+        {
+          "beat": "6. 高潮戏码：白手套双手递上折叠手机喊“周总”",
+          "visible_text": [
+            "“周总，韩副总给您来电话，应该是商量后天那批货的事，要不要接一下？”"
+          ],
+          "transcript": "【县城撑场小弟】“周总，韩副总给您来电话，应该是商量后天那批货的事，要不要接一下？”",
+          "image_alt": "县城撑场小弟略微弯腰，戴着白棉手套的双手平托一台展开的黑色折叠屏手机递到预算3000回村装阔的人面前，后者神色淡然。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic gouache-textured digital illustration, warm golden-hour sunlight with slate shadows. Medium two-shot: on the left, character 1062 (27yo tall sturdy man, dark brown unbranded suit jacket, black turtleneck, narrow black glasses) bows his torso slightly forward, his white cotton-gloved palms carefully cradling and presenting an unfolded plain black tri-fold smartphone (screen dark/blank, no logos) toward character 3027. On the right, character 3027 (35yo square-faced man, light brown casual jacket, small mole on right cheek) glances down at the phone with restrained, unhurried composure, one hand raised slightly as if deciding. Top-left large clear white speech bubble pointing to character 1062 with clean black Simplified Chinese text: '“周总，韩副总给您来电话，应该是商量后天那批货的事，要不要接一下？”'. No screen text, no logos, no extra captions."
+        },
+        {
+          "beat": "7. 趁势转场：摆手压下电话，顺势揽下晚饭局",
+          "visible_text": [
+            "“告诉老韩，后天再说，今晚我先陪老家兄弟喝两杯。”",
+            "电话里早把话递透：饭钱他包，酒让来客随手带。"
+          ],
+          "transcript": "【预算3000回村装阔的人】“告诉老韩，后天再说，今晚我先陪老家兄弟喝两杯。”\n【旁白】电话里早把话递透：饭钱他包，酒让来客随手带。",
+          "image_alt": "预算3000回村装阔的人抬手轻摆示意先不接电话，神情云淡风轻，小弟收起手机退回半步垂手而立。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic gouache-textured digital illustration, dusk blue-hour ambient light mixed with warm indoor lights from a modern 2026 county restaurant entrance. Medium shot of character 3027 (35yo East Asian man, wide short square face, buzzcut, small right cheek mole, light brown plain casual jacket) casually waving one hand to dismiss the call with a relaxed, understated smile. Just behind him, character 1062 (27yo tall sturdy man, dark brown unbranded suit jacket, black turtleneck, narrow black glasses, white cotton gloves) steps back half a pace, holding the folded blank black phone down at his side with stiff, attentive gloved fingers. Top-left white speech bubble pointing to character 3027: '“告诉老韩，后天再说，今晚我先陪老家兄弟喝两杯。”'. Bottom-right white rectangular narration box: '电话里早把话递透：饭钱他包，酒让来客随手带。'. No trademarks, no signage text."
+        },
+        {
+          "beat": "8. 酒桌算盘：三百块一桌菜与客人自带的四瓶好酒",
+          "visible_text": [
+            "一桌家常菜拢共三百上下，桌角却摆着客人拎来的四瓶好酒。",
+            "“今天我组的局，大家别客气，满上！”"
+          ],
+          "transcript": "【旁白】一桌家常菜拢共三百上下，桌角却摆着客人拎来的四瓶好酒。\n【预算3000回村装阔的人】“今天我组的局，大家别客气，满上！”",
+          "image_alt": "县城现代餐馆包间圆桌旁，桌上是普通家常热菜，桌角立着四瓶无标白酒礼盒，预算3000回村装阔的人端杯招呼，小弟静立在椅后。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic gouache-textured digital illustration, warm indoor overhead lighting in a clean modern 2026 Chinese county restaurant private room. High-angle medium shot around a round dining table set with modest stir-fried dishes costing around three hundred yuan, while four unbranded plain red-and-gold baijiu bottles brought by guests sit prominently on the table edge. Character 3027 (35yo square-faced man, light brown casual jacket, mole on right cheek) raises a small glass with a generous, host-like smile toward blurred dining companions. Behind character 3027's chair stands character 1062 (27yo tall sturdy man, dark brown suit jacket, black turtleneck, narrow glasses, white cotton gloves folded neatly in front of him), standing guard silently. Top-left white narration box: '一桌家常菜拢共三百上下，桌角却摆着客人拎来的四瓶好酒。'. Bottom-right white speech bubble from character 3027: '“今天我组的局，大家别客气，满上！”'. No alcohol brand logos, no label text."
+        },
+        {
+          "beat": "9. 酒桌反客为主：听人吹嘘千万生意，只淡淡点头",
+          "visible_text": [
+            "对座正高谈一年几千万流水，他只端茶淡淡一笑。",
+            "“也还行吧，这两年买卖确实不好干，到我这步你就知道了。”"
+          ],
+          "transcript": "【旁白】对座正高谈一年几千万流水，他只端茶淡淡一笑。\n【预算3000回村装阔的人】“也还行吧，这两年买卖确实不好干，到我这步你就知道了。”",
+          "image_alt": "过肩镜头，对面食客正比划着高谈阔论，预算3000回村装阔的人微微后仰端着茶杯，神情淡泊老练，毫不捧场。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic gouache-textured digital painting, warm restaurant interior light. Over-the-shoulder medium close-up past an out-of-focus gesturing dinner guest toward character 3027 (35yo East Asian man, wide short square face, thick short eyebrows, small monolids, buzzcut, small right cheek mole, light brown plain casual jacket). Leaning back comfortably in his chair, character 3027 holds a simple ceramic teacup, offering a calm, faintly world-weary nod instead of flattery. In the softly lit background behind him, character 1062's dark-suited shoulder and white-gloved hand remain visible. Top-left white narration box: '对座正高谈一年几千万流水，他只端茶淡淡一笑。'. Bottom-right white speech bubble pointing to character 3027: '“也还行吧，这两年买卖确实不好干，到我这步你就知道了。”'. Clean margins, no logos or extra text."
+        },
+        {
+          "beat": "10. 散场留白：三百块账单、白手套与悬而未决的“后天”",
+          "visible_text": [
+            "饭钱三百，酒水没花一分，满桌排面全落进了口袋。",
+            "至于五百块结没结清、“后天那批货”究竟在哪——夜风里没人再提。"
+          ],
+          "transcript": "【旁白】饭钱三百，酒水没花一分，满桌排面全落进了口袋。\n【旁白】至于五百块结没结清、“后天那批货”究竟在哪——夜风里没人再提。",
+          "image_alt": "夜色下的县城餐馆门口，食客散去，预算3000回村装阔的人站在路灯下摸出黑色手机，身旁的小弟摘下一只白手套，两人各自沉默。",
+          "prompt": "2:3 vertical webtoon panel, semi-realistic gouache-textured digital illustration, quiet cool night streetlight and warm glass door glow outside a modern 2026 Chinese county restaurant. Medium-wide shot: the dinner guests have dispersed into the night street. Under the pale streetlamp, character 3027 (35yo square-faced man, light brown casual jacket, dark pants, small right cheek mole) stands alone looking quietly at his plain black smartphone in hand, his earlier host smile gone. Two steps away by the glass door, character 1062 (27yo tall sturdy man, dark brown unbranded suit jacket, black turtleneck, narrow black glasses) slowly pulls off one white cotton glove, looking down the empty street in silence. Top-left white narration box: '饭钱三百，酒水没花一分，满桌排面全落进了口袋。'. Bottom-right white narration box: '至于五百块结没结清、“后天那批货”究竟在哪——夜风里没人再提。'. No cash shown, no logos, no extra text."
+        }
+      ]
+    },
+    {
+      "title": "第十话：菜市场压低嗓门的追问",
+      "arc": "熟人舆论场",
+      "logline": "离婚的消息在县城里不胫而走，菜市场摊前的一声压低嗓门的追问与会议室里的一次拍肩提醒，把一段散场婚姻变成全家人在熟人眼皮底下的无声连续剧。",
+      "character_ids": [
+        211,
+        919,
+        1150
+      ],
+      "cast_names": [
+        "县城离婚者",
+        "县城卖菜大姐",
+        "县城离婚者的父母"
+      ],
+      "references": [
+        {
+          "id": 211,
+          "slug": "0211-county-divorcee",
+          "name": "县城离婚者",
+          "source_indices": [
+            33,
+            196
+          ]
+        },
+        {
+          "id": 919,
+          "slug": "0919-vegetable-vendor-sister",
+          "name": "县城卖菜大姐",
+          "source_indices": [
+            33
+          ]
+        },
+        {
+          "id": 1150,
+          "slug": "1150-divorcees-parents",
+          "name": "县城离婚者的父母",
+          "source_indices": [
+            33
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "【建立人物与日常处境】清晨的现代县城菜市场摊位前，母亲王姐像往常一样挑拣青菜，卖菜大姐一边整理萝卜芹菜一边熟络地打招呼。",
+          "visible_text": [
+            "县城里没有秘密，一顿买菜的工夫，消息就传开了。"
+          ],
+          "transcript": "旁白框：县城里没有秘密，一顿买菜的工夫，消息就传开了。",
+          "image_alt": "清晨明亮的县城菜市场蔬菜摊前，约60岁宽圆脸、黑灰短卷发、穿深紫碎点棉衫的母亲王姐手提装有青菜的透明塑料袋，正俯身看摊位上的菜；摊位后方站着约44岁、包蓝色小头巾、穿紫红格子衬衫和深绿防水围裙的卖菜大姐，正侧过头看她。",
+          "prompt": "2:3 vertical webtoon panel, narrative realism digital painting with subtle gouache paper texture, warm morning overhead market lighting with cool blue-grey shadows. In a clean modern Chinese county wet market, medium shot of the 60-year-old mother 'Wang Jie' (reference character 1150: round wide face, sparse grey eyebrows, small eyes, low wide nose, thin lips, natural wrinkles, short curly black-grey hair, average slightly plump build, wearing a dark purple dotted cotton blouse) holding a small plastic bag of greens at a vegetable stall. Behind the metal counter stacked with fresh celery and white radishes, the 44-year-old vegetable vendor sister (reference character 919: wide face with high cheekbones, thick slanted eyebrows, narrow eyes, short wide nose, full lips, naturally tanned skin, black hair in a high bun wrapped in a small blue headscarf, sturdy shoulders, wearing a purplish-red plaid shirt and dark green waterproof apron) leans slightly forward looking toward her. Background shows clean metal racks and produce with no price tags, no numbers, no logos. At the top left, place a clean white rectangular narration box with thin black border containing exact Simplified Chinese text: '县城里没有秘密，一顿买菜的工夫，消息就传开了。' No other text."
+        },
+        {
+          "beat": "【建立人物与日常处境】另一边，40岁上下的县城离婚者刚理了中短发，独坐在安静的客厅餐桌前喝水，神情平静中带着一丝疲惫。",
+          "visible_text": [
+            "旁白：本以为办完手续，日子就能各过各的。"
+          ],
+          "transcript": "旁白框：本以为办完手续，日子就能各过各的。",
+          "image_alt": "县城居民楼普通客厅内，约40岁、普通中年脸型、眉眼带疲惫感、刚剪了利落中短发、穿米灰色针织开衫的女性坐在木餐桌旁，双手捧着一只玻璃水杯，窗外透进柔和自然光。",
+          "prompt": "2:3 vertical webtoon panel, narrative realism digital painting with light gouache paper texture, soft natural daylight from a side window with cool blue-grey shadows. Medium shot inside an ordinary Chinese county apartment living room: the 40-year-old county divorcee (reference character 211: average middle-aged East Asian face, plain features with faint fatigue around the eyes, freshly trimmed neat medium-short black hair, average everyday build, wearing a muted beige-grey knit cardigan over a plain tee) sits quietly at a wooden dining table holding a plain glass of water with both hands. Simple home background with a thermos and a small potted plant, no brand logos or text. At the top right, place a clean white rectangular narration box with thin black border containing exact Simplified Chinese text: '旁白：本以为办完手续，日子就能各过各的。' No other text."
+        },
+        {
+          "beat": "【建立人物与日常处境】单位会议室散会间隙，约60岁的父亲老刘正在收拾笔记本，一名中年男领导走过他身旁。",
+          "visible_text": [
+            "旁白：可在这座小城里，家事从来不是关起门的事。"
+          ],
+          "transcript": "旁白框：可在这座小城里，家事从来不是关起门的事。",
+          "image_alt": "县城单位朴素会议室里，约60岁、面容忠厚略显拘谨、穿深色夹克与浅色衬衫的父亲老刘正站在会议桌旁整理本子，身旁一位穿深蓝夹克的男领导正抬手准备拍他的肩膀。",
+          "prompt": "2:3 vertical webtoon panel, narrative realism digital painting with light gouache paper texture, neutral indoor fluorescent and window light with cool grey shadows. Medium shot inside a plain Chinese county office meeting room: the 60-year-old father 'Lao Liu' (paired with reference character 1150: ordinary older Chinese man, short graying hair, weathered honest face, wearing a dark zip jacket over a light collared shirt) stands beside a long conference table gathering a plain notebook. Beside him, a middle-aged male supervisor in a dark blue jacket steps closer, raising one hand toward Lao Liu's shoulder. Plain chairs, teacups, and pale walls without slogans or text. At the bottom left, place a clean white rectangular narration box with thin black border containing exact Simplified Chinese text: '旁白：可在这座小城里，家事从来不是关起门的事。' No other text."
+        },
+        {
+          "beat": "【矛盾具体化：第一刀】菜市场摊位前，卖菜大姐身体前倾，刻意压低嗓门向王姐打探，眼神里带着藏不住的好奇。",
+          "visible_text": [
+            "哎，王姐，听说你家闺女离了呀？",
+            "哎，是不是真的呀？是老爷们不行啊，还是咋回事啊？"
+          ],
+          "transcript": "卖菜大姐（压低声音）：哎，王姐，听说你家闺女离了呀？\n卖菜大姐（压低声音）：哎，是不是真的呀？是老爷们不行啊，还是咋回事啊？",
+          "image_alt": "菜市场摊位特写双人镜头，卖菜大姐隔着菜摊凑近王姐，抬起一只手虚掩在嘴边压低声音追问；王姐攥紧手里的青菜袋，嘴唇微抿，神情沉静却明显一顿。",
+          "prompt": "2:3 vertical webtoon panel, narrative realism digital painting with light gouache paper texture, warm market lighting with cool blue-grey shadows. Close medium two-shot across the vegetable stall: the 44-year-old vegetable vendor sister (reference character 919: wide face, high cheekbones, thick slanted eyebrows, small blue headscarf over black bun, purplish-red plaid shirt, dark green waterproof apron) leans across the celery and radishes, raising one hand slightly beside her mouth as she lowers her voice inquisitively. Across from her, the 60-year-old mother Wang Jie (reference character 1150: round wide face, short curly black-grey hair, dark purple dotted cotton blouse) pauses mid-motion, fingers tightening slightly on her plastic bag of greens, keeping a composed, tight-lipped expression. Two clean white speech bubbles with thin black borders and tails pointing to the vendor sister at the top and middle-left contain exact Simplified Chinese text: Bubble 1: '哎，王姐，听说你家闺女离了呀？' Bubble 2: '哎，是不是真的呀？是老爷们不行啊，还是咋回事啊？' No other text."
+        },
+        {
+          "beat": "【矛盾具体化：传话链】菜市场另一个角落与县城小饭馆的饭桌旁，几个熟人端着茶杯低声议论，话在口口相传中走了样。",
+          "visible_text": [
+            "旁白：性格不合，传着传着就成了“太作”“被人逐出家门”。"
+          ],
+          "transcript": "旁白框：性格不合，传着传着就成了“太作”“被人逐出家门”。",
+          "image_alt": "县城小饭馆圆桌一角，三名县城中年熟人凑在一起端杯低声聊天，眉飞色舞地比划着，背景模糊虚化，气氛热闹却透着八卦的审视。",
+          "prompt": "2:3 vertical webtoon panel, narrative realism digital painting with light gouache paper texture, warm indoor restaurant lighting with cool grey shadows. Medium shot at a round table in a modest Chinese county eatery: three ordinary middle-aged county acquaintances lean inward over teacups and dishes, whispering and gesturing animatedly as they gossip, their faces expressive with idle curiosity. Softly blurred background of tiled walls and empty tables with no signs or text. At the top left, place a clean white rectangular narration box with thin black border containing exact Simplified Chinese text: '旁白：性格不合，传着传着就成了“太作”“被人逐出家门”。' No other text."
+        },
+        {
+          "beat": "【矛盾具体化：会议室拍肩】单位会议室门口，领导的手重重拍在父亲老刘的肩膀上，语气听着像关照，实则带着审视。",
+          "visible_text": [
+            "老刘啊，家里的事得处理好啊，别影响工作呀。"
+          ],
+          "transcript": "领导：老刘啊，家里的事得处理好啊，别影响工作呀。",
+          "image_alt": "会议室门边半身镜头，男领导的手按在老刘肩膀上拍了两下，面带看似温和实则居高临下的神色；老刘微微低头，夹着本子的手紧了紧，脸上露出客套又局促的笑。",
+          "prompt": "2:3 vertical webtoon panel, narrative realism digital painting with light gouache paper texture, cool fluorescent corridor light mixed with daylight. Medium two-shot near the doorway of the county office meeting room: the middle-aged male supervisor rests a firm hand on the shoulder of 60-year-old father Lao Liu (dark zip jacket, light collared shirt, graying short hair), speaking with a polite yet pointedly admonishing expression. Lao Liu slightly bows his head, clutching his plain notebook tightly with an awkward, restrained half-smile. Clean white speech bubble with thin black border and tail pointing to the supervisor at the top right contains exact Simplified Chinese text: '老刘啊，家里的事得处理好啊，别影响工作呀。' No other text."
+        },
+        {
+          "beat": "【矛盾具体化：贴标签】周末县城小公园步道上，离婚者换了新发型陪孩子散步，身后两个路人侧目低语，眼神像在打量一件贬值的物品。",
+          "visible_text": [
+            "呦，离了婚换个新发型，这是又找着人了？"
+          ],
+          "transcript": "路人低语：呦，离了婚换个新发型，这是又找着人了？",
+          "image_alt": "县城小公园树荫步道上，穿米灰针织开衫、中短发微卷的县城离婚者牵着一个小女孩往前走；后方石凳旁两位县城中年路人偏过头盯着她的背影小声嘀咕。",
+          "prompt": "2:3 vertical webtoon panel, narrative realism digital painting with light gouache paper texture, dappled afternoon sunlight through park trees with cool blue-grey shadows. Over-the-shoulder perspective along a Chinese county park footpath: in the mid-ground, the 40-year-old county divorcee (reference character 211: neat freshly styled medium-short hair, beige-grey knit cardigan, dark trousers) walks calmly forward holding the hand of a young child. In the foreground left near a stone bench, two middle-aged county passersby glance sideways after her, whispering behind a raised hand. Clean white speech bubble with thin black border and tail pointing to the whispering passerby at the bottom left contains exact Simplified Chinese text: '呦，离了婚换个新发型，这是又找着人了？' No other text."
+        },
+        {
+          "beat": "【对照与刺痛】夜里客厅沙发上，离婚者刷着手机，屏幕上闪过别人晒离婚证、穿瑜伽裤配大彻大悟文案的画面，她却只是关掉了屏幕。",
+          "visible_text": [
+            "旁白：屏幕里有人把离婚晒成风景，屏幕外只剩一刀刀“为你好”的惋惜。"
+          ],
+          "transcript": "旁白框：屏幕里有人把离婚晒成风景，屏幕外只剩一刀刀“为你好”的惋惜。",
+          "image_alt": "昏暗客厅沙发上，40岁县城离婚者垂眼看着手里的手机，微弱冷光映在她略显疲惫的脸上，手机屏幕只见模糊亮光不见具体文字，她拇指正按向锁屏键。",
+          "prompt": "2:3 vertical webtoon panel, narrative realism digital painting with light gouache paper texture, dim evening room light with a cool smartphone glow and deep blue-grey shadows. Close medium shot of the 40-year-old county divorcee (reference character 211: average middle-aged face, faint fatigue around the eyes, short black hair, beige-grey knit cardigan) sitting on a sofa in the evening, looking down at her smartphone held in one hand while her thumb presses the side power button to turn the screen off; the phone screen shows only an indistinct bright glow with no legible text or UI icons. At the top left, place a clean white rectangular narration box with thin black border containing exact Simplified Chinese text: '旁白：屏幕里有人把离婚晒成风景，屏幕外只剩一刀刀“为你好”的惋惜。' No other text."
+        },
+        {
+          "beat": "【情绪收敛】傍晚单元楼楼道口，提着青菜回家的母亲与下楼买酱油的女儿迎面遇上，两人都没提菜市场和单位里的那些话。",
+          "visible_text": [
+            "妈，菜沉，我来拎吧。",
+            "不沉，刚在路口称了两把青菜。"
+          ],
+          "transcript": "女儿：妈，菜沉，我来拎吧。\n母亲：不沉，刚在路口称了两把青菜。",
+          "image_alt": "县城老式居民楼单元门口，傍晚暖黄路灯初亮，穿深紫碎点棉衫的母亲王姐手提一袋青菜上台阶，穿米灰针织开衫的女儿伸手去接袋子，母女俩神情温和而克制。",
+          "prompt": "2:3 vertical webtoon panel, narrative realism digital painting with light gouache paper texture, warm dusk streetlight mixed with cool evening blue-grey shadows. Medium two-shot at the entrance steps of a Chinese county apartment building: the 60-year-old mother Wang Jie (reference character 1150: round wide face, short curly black-grey hair, dark purple dotted cotton blouse) walks up the steps carrying the small plastic bag of greens, while her 40-year-old daughter (reference character 211: neat short hair, beige-grey knit cardigan) steps down to reach for the bag handle. Both keep calm, understated expressions, tacitly avoiding mentioning the gossip. Two clean white speech bubbles with thin black borders and tails pointing to the daughter (top right) and mother (middle left) contain exact Simplified Chinese text: Bubble 1: '妈，菜沉，我来拎吧。' Bubble 2: '不沉，刚在路口称了两把青菜。' No other text."
+        },
+        {
+          "beat": "【结尾停顿】母女并肩走进楼道，楼道里的一盏声控灯亮起，外面依然是灯火零星的县城傍晚，谁也没有给出下一步的答案。",
+          "visible_text": [
+            "旁白：这出全县免费连载的戏还在演，而关上门后的日子，才刚刚开始。"
+          ],
+          "transcript": "旁白框：这出全县免费连载的戏还在演，而关上门后的日子，才刚刚开始。",
+          "image_alt": "单元楼敞开的防盗门向内延伸的楼道背影镜头，母女俩一前一后提着菜走上台阶，暖色楼道灯光照亮她们的背影，门外是暮色四合的县城街巷。",
+          "prompt": "2:3 vertical webtoon panel, narrative realism digital painting with light gouache paper texture, warm stairwell light contrasting with cool twilight blue-grey outside. Quiet rear three-quarter medium-wide shot looking into the open doorway of a Chinese county apartment stairwell: the mother Wang Jie (dark purple dotted cotton blouse) and her 40-year-old daughter (beige-grey knit cardigan, carrying the bag of greens) walk side by side up the concrete stairs into the warm stairwell light, while dusk settles over the quiet county alley behind them. No signs, numbers, or logos. At the bottom right, place a clean white rectangular narration box with thin black border containing exact Simplified Chinese text: '旁白：这出全县免费连载的戏还在演，而关上门后的日子，才刚刚开始。' No other text."
+        }
+      ]
+    },
+    {
+      "title": "第十一话：凌晨四点的婚车与散场后的房贷",
+      "arc": "仪式与日常",
+      "logline": "凌晨四点，婚车车队在县城街头排阵，婚宴席主摆出名酒却盼着少开多退；热闹与誓言落幕、租赁物品归还后，卸妆的新人回到算计三千房贷与三百块短袖的日常停顿里。",
+      "character_ids": [
+        109,
+        110,
+        977,
+        1795
+      ],
+      "cast_names": [
+        "县城新娘",
+        "县城新郎",
+        "县城婚宴席主",
+        "开大奔跑婚车的人"
+      ],
+      "references": [
+        {
+          "id": 109,
+          "slug": "0109-county-bride",
+          "name": "县城新娘",
+          "source_indices": [
+            67,
+            196,
+            320
+          ]
+        },
+        {
+          "id": 110,
+          "slug": "0110-county-groom",
+          "name": "县城新郎",
+          "source_indices": [
+            67,
+            196,
+            320
+          ]
+        },
+        {
+          "id": 977,
+          "slug": "0977-county-wedding-host",
+          "name": "县城婚宴席主",
+          "source_indices": [
+            67
+          ]
+        },
+        {
+          "id": 1795,
+          "slug": "1795-benz-wedding-driver",
+          "name": "开大奔跑婚车的人",
+          "source_indices": [
+            29,
+            67
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "凌晨四点婚车出车与县城清晨街头",
+          "visible_text": [
+            "凌晨四点，县城街灯还没灭。",
+            "开大奔跑一趟婚车，二三百，还是二百六？"
+          ],
+          "transcript": "凌晨四点，县城街灯还没灭。开大奔跑一趟婚车，二三百，还是二百六？",
+          "image_alt": "凌晨四点的中国县城街头，开大奔跑婚车的人站在黑色轿车旁，天色尚暗，路灯亮着，画面上方和下方配有简体中文旁白框。",
+          "prompt": "2:3竖幅手机彩色写实连环画，细腻叙事现实主义数字绘画带轻微水粉纸张质感，琥珀暖光与青灰阴影，准确的中国县城清晨街道场景。画面主体为开大奔跑婚车的人（约40岁男性，方脸，皮肤黝黑，五官普通，眉眼略显疲惫，短发微乱，中等偏壮身材，穿深色旧夹克），站在停靠在路边的黑色大奔轿车旁，一手扶着车门把手，神情清醒却带着早起的困倦；远处县城低矮楼宇与街灯在凌晨四点的青灰天色下亮着微光，无品牌标识、无车标文字、无路牌杂字。中景偏下构图，留出充足呼吸空间。顶部设一个留白充足的简体中文旁白框，框内清晰写着：“凌晨四点，县城街灯还没灭。”；底部设一个留白充足的简体中文旁白框，框内清晰写着：“开大奔跑一趟婚车，二三百，还是二百六？”字数少、易读，无乱码与多余文字。"
+        },
+        {
+          "beat": "车队清晨排阵与新娘新郎筹备礼服",
+          "visible_text": [
+            "对讲机呜呜喳喳摆着队形，像在拍一场“一日豪门体验卡”。",
+            "礼服是租的，走两步都得小心裙摆和鞋。"
+          ],
+          "transcript": "对讲机呜呜喳喳摆着队形，像在拍一场“一日豪门体验卡”。礼服是租的，走两步都得小心裙摆和鞋。",
+          "image_alt": "上下分层的县城清晨与准备间画面，上半部分是婚车车队与开大奔跑婚车的人手持对讲机，下半部分是穿租来婚纱的县城新娘和穿租来西装的县城新郎，配有简体中文旁白框。",
+          "prompt": "2:3竖幅手机彩色写实连环画，细腻叙事现实主义数字绘画带轻微水粉纸张质感，琥珀暖光与青灰阴影，中国县城清晨街头与婚礼准备间。画面采用上下双层叙事构图保持连续性：上层清晨马路上，开大奔跑婚车的人（约40岁男性，方脸，黝黑皮肤，眉眼疲惫，微乱短发，中等偏壮，穿深色旧夹克）站在黑色大奔旁手持老式对讲机指挥车队排阵；下层县城现代婚礼酒店准备间内，县城新娘（28岁女性，宽鹅蛋脸，平弯眉，较大内双，圆鼻头，上唇略厚，黑发低盘髻带额边细碎发，普通真实体态，穿象牙白有袖婚纱、戴小珍珠耳钉，双手小心拎着宽大裙摆）与县城新郎（25-30岁青年，方圆脸，五官普通，眉眼略显拘谨，短黑发，中等偏瘦，穿深色租来西装、白衬衫、腰带略松、胸前别红花）站在一起，神情拘谨而小心。无品牌标识、无文字水印。上层左侧留白处设简体中文旁白框，写着：“对讲机呜呜喳喳摆着队形，像在拍一场“一日豪门体验卡”。”；下层右侧留白处设简体中文旁白框，写着：“礼服是租的，走两步都得小心裙摆和鞋。”字迹清晰易读。"
+        },
+        {
+          "beat": "自建房门口横幅与婚宴桌上的名酒",
+          "visible_text": [
+            "“我们永远是你最强大的娘家人！”——转头又问：这能给多少底气？",
+            "好酒摆上桌撑场面，可席主心里盼着一瓶都别开。"
+          ],
+          "transcript": "“我们永远是你最强大的娘家人！”——转头又问：这能给多少底气？好酒摆上桌撑场面，可席主心里盼着一瓶都别开。",
+          "image_alt": "县城自建房门口拉着横幅的人群与县城新娘，搭配婚宴厅内摆着无标酒瓶的餐桌与县城婚宴席主，配有简体中文文字框。",
+          "prompt": "2:3竖幅手机彩色写实连环画，细腻叙事现实主义数字绘画带轻微水粉纸张质感，琥珀暖光与青灰阴影，中国县城自建房门口与明亮婚宴厅。上半景在县城自建房门前，县城新娘（28岁女性，宽鹅蛋脸，平弯眉，较大内双，圆鼻头，上唇略厚，黑发低盘髻带碎发，穿象牙白有袖婚纱、小珍珠耳钉）站在门口，两侧几位穿厚实棉服或夹克、戴深色墨镜的亲友拉着横幅，横幅上清晰写着：“我们永远是你最强大的娘家人”，新娘神情复杂。下半景在县城当代明亮婚宴厅，县城婚宴席主（51岁男性，宽梯形脸，秃顶两侧黑灰短发，细弯眉，小内双，圆鼻头，宽嘴厚唇，黑圆框眼镜，微胖，穿藏蓝休闲西装配浅绿衬衫）站在餐桌旁，一手扶餐巾，一手将无字无商标的高档酒瓶摆上桌，神情专注克制。中景构图，无真实名人头像、无品牌商标。上方设留白简体中文旁白框，写着：““我们永远是你最强大的娘家人！”——转头又问：这能给多少底气？”；下方设留白简体中文旁白框，写着：“好酒摆上桌撑场面，可席主心里盼着一瓶都别开。”"
+        },
+        {
+          "beat": "婚车群演的报酬与没接刮大白活的三舅",
+          "visible_text": [
+            "“开婚车的，算个群演。”早起刮大白三舅都不搭理，这趟活却接了。",
+            "车是自有、是赁还是有贷款？没人说清，只听见对讲机响。"
+          ],
+          "transcript": "“开婚车的，算个群演。”早起刮大白三舅都不搭理，这趟活却接了。车是自有、是赁还是有贷款？没人说清，只听见对讲机响。",
+          "image_alt": "清晨县城街道上，开大奔跑婚车的人站在黑色大奔旁拿着对讲机，一旁是穿租来西装的县城新郎，画面配有两处简体中文旁白框。",
+          "prompt": "2:3竖幅手机彩色写实连环画，细腻叙事现实主义数字绘画带轻微水粉纸张质感，琥珀暖光与青灰阴影，清晨的中国县城街道。开大奔跑婚车的人（约40岁男性，方脸，黝黑皮肤，五官普通，眉眼疲惫，微乱短发，中等偏壮，穿深色旧夹克）站在黑色大奔旁，右手拿着老式对讲机，身体微微前倾；旁边站着县城新郎（25-30岁青年，方圆脸，五官普通，眉眼拘谨，短黑发，中等偏瘦，穿租来深色西装、白衬衫、略松腰带、胸前别红花），抬手整理衣领。背景是清晨安静的县城道路与居民楼，不交代车辆归属或贷款细节，无品牌标识。中景稍广镜头，肢体动作清晰。左上留白处设简体中文旁白框，写着：““开婚车的，算个群演。”早起刮大白三舅都不搭理，这趟活却接了。”；右下留白处设简体中文旁白框，写着：“车是自有、是赁还是有贷款？没人说清，只听见对讲机响。”"
+        },
+        {
+          "beat": "舞台宣誓与台下彩礼、改口费的现实盘算",
+          "visible_text": [
+            "台上十指相扣说着“无论贫穷富贵”。",
+            "台下却绕不开彩礼差几万、改口费少两千的账。"
+          ],
+          "transcript": "台上十指相扣说着“无论贫穷富贵”。台下却绕不开彩礼差几万、改口费少两千的账。",
+          "image_alt": "县城婚礼舞台上，县城新娘与县城新郎十指相扣面对彼此，灯光打在身上，前景虚化呈现宴席氛围，配有简体中文旁白框。",
+          "prompt": "2:3竖幅手机彩色写实连环画，细腻叙事现实主义数字绘画带轻微水粉纸张质感，琥珀暖光与青灰阴影，中国县城婚礼宴会厅舞台。画面中景聚焦县城新娘（28岁女性，宽鹅蛋脸，平弯眉，较大内双，圆鼻头，上唇略厚，黑发低盘髻带碎发，穿象牙白有袖婚纱、小珍珠耳钉）与县城新郎（25-30岁青年，方圆脸，五官普通，眉眼拘谨，短黑发，中等偏瘦，穿租来深色西装、白衬衫、胸前别红花）站在舞台灯光下，两人双手十指相扣、四目相对，新娘眼眶微红带几分紧张，新郎神情略显紧绷；画面下缘浅景深中可见宴席餐桌与模糊宾客轮廓，不写具体数字牌子，无品牌标志。上方留白处设简体中文旁白框，写着：“台上十指相扣说着“无论贫穷富贵”。”；下方留白处设简体中文旁白框，写着：“台下却绕不开彩礼差几万、改口费少两千的账。”"
+        },
+        {
+          "beat": "席主私下叮嘱熟人快吃快走以防开酒",
+          "visible_text": [
+            "“一上菜就快吃，吃完赶紧起身走。”",
+            "熟人一离席，别人不好意思拆酒，十万出去盼着回血九万八。"
+          ],
+          "transcript": "“一上菜就快吃，吃完赶紧起身走。”熟人一离席，别人不好意思拆酒，十万出去盼着回血九万八。",
+          "image_alt": "县城婚宴厅餐桌旁，县城婚宴席主侧身向熟人低声叮嘱并做起身手势，桌上摆着无标酒瓶，配有对话气泡与旁白框。",
+          "prompt": "2:3竖幅手机彩色写实连环画，细腻叙事现实主义数字绘画带轻微水粉纸张质感，琥珀暖光与青灰阴影，中国县城婚宴厅餐桌边。县城婚宴席主（51岁男性，宽梯形脸，秃顶两侧黑灰短发，细弯眉，小内双，圆鼻头，宽嘴厚唇，黑圆框眼镜，微胖，穿藏蓝休闲西装配浅绿衬衫）半侧身靠近身旁熟人（仅露半侧肩背剪影以维持焦点），右手做出示意起身走动的动作，左手轻按桌沿，眼神专注克制而非贪婪；餐桌上摆着几瓶无字无商标的酒瓶与餐具，无真实人物头像。席主上方设留白简体中文对话气泡，写着：““一上菜就快吃，吃完赶紧起身走。””；画面底部设留白简体中文旁白框，写着：“熟人一离席，别人不好意思拆酒，十万出去盼着回血九万八。”"
+        },
+        {
+          "beat": "宴席上的肘子与各算各账的席间气氛",
+          "visible_text": [
+            "有人研究今天的肘子怎么没炖烂，有人盘算房子贷款和改口费。",
+            "热闹还在继续，谁也没把心底那本账摊开。"
+          ],
+          "transcript": "有人研究今天的肘子怎么没炖烂，有人盘算房子贷款和改口费。热闹还在继续，谁也没把心底那本账摊开。",
+          "image_alt": "县城婚宴大厅内，餐桌上有炖肘子与无标酒瓶，县城婚宴席主在厅侧观察，县城新娘与县城新郎在厅内停顿，配有简体中文旁白框。",
+          "prompt": "2:3竖幅手机彩色写实连环画，细腻叙事现实主义数字绘画带轻微水粉纸张质感，琥珀暖光与青灰阴影，热闹的县城婚宴大厅。中景偏广角呈现婚宴厅一角：近处餐桌上有带皮肘子菜肴与无字无标酒瓶，远处可见县城新娘（28岁女性，宽鹅蛋脸，黑发低盘髻，穿象牙白有袖婚纱）与县城新郎（25-30岁青年，短黑发，穿租来深色西装、胸前别红花）站在人群中稍作停顿，侧后方县城婚宴席主（51岁男性，秃顶两侧黑灰短发，黑圆框眼镜，微胖，穿藏蓝休闲西装配浅绿衬衫）立在厅边神色平静地看着厅内；不写定婚姻或家庭结局，无品牌标识。上方设留白简体中文旁白框，写着：“有人研究今天的肘子怎么没炖烂，有人盘算房子贷款和改口费。”；下方设留白简体中文旁白框，写着：“热闹还在继续，谁也没把心底那本账摊开。”"
+        },
+        {
+          "beat": "散场后归还礼服婚车与退回未开封的酒",
+          "visible_text": [
+            "礼服送回婚纱店，车队散去，没喝完的酒退回烟酒行。",
+            "面子留在热闹里，里子慢慢往回退。"
+          ],
+          "transcript": "礼服送回婚纱店，车队散去，没喝完的酒退回烟酒行。面子留在热闹里，里子慢慢往回退。",
+          "image_alt": "傍晚至夜晚的县城街道上，县城婚宴席主搬着无标酒箱走向铺面，远处开大奔跑婚车的人驾驶黑色大奔驶过，配有简体中文旁白框。",
+          "prompt": "2:3竖幅手机彩色写实连环画，细腻叙事现实主义数字绘画带轻微水粉纸张质感，琥珀暖光与青灰阴影，傍晚转入夜色的中国县城街道。近处人行道上，县城婚宴席主（51岁男性，宽梯形脸，秃顶两侧黑灰短发，黑圆框眼镜，微胖，穿藏蓝休闲西装配浅绿衬衫）双手抱着整箱未开封的无字无标酒盒，步伐稳重地走向临街铺面；中景街面上，开大奔跑婚车的人（约40岁男性，方脸，黝黑皮肤，微乱短发，穿深色旧夹克）坐在黑色大奔驾驶座内，车灯亮起沿街驶过。无品牌商标、无价格标签、无文字乱码。上方留白处设简体中文旁白框，写着：“礼服送回婚纱店，车队散去，没喝完的酒退回烟酒行。”；下方留白处设简体中文旁白框，写着：“面子留在热闹里，里子慢慢往回退。”"
+        },
+        {
+          "beat": "卸妆后面对下个月三千房贷与三百元短袖的争执",
+          "visible_text": [
+            "卸下妆容，回到日常：下个月三千块房贷怎么还？",
+            "转眼又为一件三百块钱的短袖吵了起来。"
+          ],
+          "transcript": "卸下妆容，回到日常：下个月三千块房贷怎么还？转眼又为一件三百块钱的短袖吵了起来。",
+          "image_alt": "县城普通居室夜晚，卸去婚纱与浓妆的县城新娘和脱去婚服的县城新郎在客厅或餐桌旁争执，桌上放着账单与叠放的短袖，配有对话气泡与旁白框。",
+          "prompt": "2:3竖幅手机彩色写实连环画，细腻叙事现实主义数字绘画带轻微水粉纸张质感，琥珀暖光与青灰阴影，现代中国县城普通居室室内夜晚。县城新娘（28岁女性，宽鹅蛋脸，平弯眉，较大内双，圆鼻头，上唇略厚，黑发低盘髻带额边细碎发，已卸去舞台妆容，换上宽松日常居家上衣，无婚纱无耳钉）站在餐桌旁语气急切地说话；对面县城新郎（25-30岁青年，方圆脸，五官普通，短黑发，中等偏瘦，脱下婚礼西装换穿普通便服，无胸花）眉头紧锁、抬手比划回应。桌上摆着一张普通纸质账单与一件叠好的短袖衣衫（无品牌商标、无多余文字）。新娘上方设留白简体中文对话气泡，写着：“卸下妆容，回到日常：下个月三千块房贷怎么还？”；画面底部设留白简体中文旁白框，写着：“转眼又为一件三百块钱的短袖吵了起来。”"
+        },
+        {
+          "beat": "争吵后的短暂停顿与未写完的县城日常",
+          "visible_text": [
+            "话音落下的空档里，灯还亮着。",
+            "账单还没算完，日子还在往前走。"
+          ],
+          "transcript": "话音落下的空档里，灯还亮着。账单还没算完，日子还在往前走。",
+          "image_alt": "县城普通居室夜晚的克制收尾镜头，卸妆换上便服的县城新娘与县城新郎各自安静停顿，室内灯光亮着，窗外夜色沉静，配有简体中文旁白框。",
+          "prompt": "2:3竖幅手机彩色写实连环画，细腻叙事现实主义数字绘画带轻微水粉纸张质感，琥珀暖光与青灰阴影，现代中国县城普通居室室内夜晚。画面采用克制安静的中景构图：县城新娘（28岁女性，宽鹅蛋脸，平弯眉，较大内双，圆鼻头，上唇略厚，黑发低盘髻带碎发，穿日常便服）与县城新郎（25-30岁青年，方圆脸，五官普通，短黑发，中等偏瘦，穿普通便服）在争吵后各自停下动作，一人低头沉思、一人望向窗外夜色，彼此之间留出安静空间；室内吸顶灯亮着，桌角放着纸质账单与折叠短袖，不交代未来婚姻或经济结局，无品牌标识与多余文字。上方设留白简体中文旁白框，写着：“话音落下的空档里，灯还亮着。”；下方设留白简体中文旁白框，写着：“账单还没算完，日子还在往前走。”"
+        }
+      ]
+    },
+    {
+      "title": "第十二话：宾馆等了三天三夜的“通讯录好友”",
+      "arc": "屏幕与执念",
+      "logline": "碎边油膜的手机屏幕上跳出“对方是你的通讯录好友”和“我在白城等你”，老大爷一笔一划手写回复，临沂老大爷五进白城在宾馆等了三天三夜却空等一场。",
+      "character_ids": [
+        115,
+        479,
+        1176
+      ],
+      "cast_names": [
+        "县城老大爷",
+        "县城临沂老大爷",
+        "县城老嫂子"
+      ],
+      "references": [
+        {
+          "id": 115,
+          "slug": "0115-county-old-man",
+          "name": "县城老大爷",
+          "source_indices": [
+            161,
+            162,
+            163
+          ]
+        },
+        {
+          "id": 479,
+          "slug": "0479-linyi-grandpa",
+          "name": "县城临沂老大爷",
+          "source_indices": [
+            163
+          ]
+        },
+        {
+          "id": 1176,
+          "slug": "1176-county-old-sister",
+          "name": "县城老嫂子",
+          "source_indices": [
+            137,
+            161,
+            162,
+            163
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "beat": "第一幅：建立手机物件与屏幕错觉",
+          "visible_text": [
+            "手机膜上全是油，还碎了边子。",
+            "“对方是你的通讯录好友”"
+          ],
+          "transcript": "旁白：手机膜上全是油，还碎了边子。画面提示字样：“对方是你的通讯录好友”",
+          "image_alt": "2:3竖幅彩色写实特写，一双布满老年斑与老茧的粗糙老人双手捧着一台旧智能手机，屏幕钢化膜边缘碎裂且沾满油污，模糊屏幕里是一位美颜滤镜下浓妆烫发的县城老嫂子，上方白色圆角旁白框和下方提示框留白清晰。",
+          "prompt": "2:3 vertical realistic manhua illustration, subtle gouache paper texture, amber warm indoor light and cool slate shadows, modern Chinese county setting. Close-up on the weathered, calloused hands of a 73-year-old Chinese man (referencing character 115, wearing dark brown sweater sleeves) holding an old smartphone. The phone screen has a cracked, oil-smudged tempered glass protector; on the blurry screen is a heavily filtered, made-up 50s Chinese woman (referencing character 1176, perm hair, tight top, soft glow) smiling at the camera without any social media icons or numbers. At the top left, place a clean white rectangular narration box with black Simplified Chinese text: '手机膜上全是油，还碎了边子。' Near the bottom of the screen area, place a clean white rounded caption box with black Simplified Chinese text: '“对方是你的通讯录好友”'. Ample margin, crisp legible Chinese characters, no extra text, no brand logos, no UI clutter."
+        },
+        {
+          "beat": "第二幅：手写一上午的评论执念",
+          "visible_text": [
+            "美女我在通讯录里翻了好久，怎么没找到你？",
+            "两个人聊了十几句天，硬生生手写了一上午。"
+          ],
+          "transcript": "县城老大爷（心声/低语）：美女我在通讯录里翻了好久，怎么没找到你？旁白：两个人聊了十几句天，硬生生手写了一上午。",
+          "image_alt": "2:3竖幅彩色写实中景，73岁清瘦的县城老大爷戴灰针织帽、穿整洁藏蓝棉马甲和深棕毛衣，坐在光线朴素的县城老屋木桌旁，低头伸出右手食指在手机屏幕上一笔一划手写，窗外透进上午自然光，桌角放着旧茶杯与散烟盒。",
+          "prompt": "2:3 vertical realistic manhua illustration, subtle gouache paper texture, natural morning window light with amber warmth and slate shadows, modest Chinese county home interior. Medium shot of character 115 (73-year-old slender Chinese man, narrow long face, deep forehead wrinkles, drooping white eyebrows, small eyes, slightly bent nose, thick earlobes, short white beard, grey knit beanie, neat navy quilted vest over dark brown sweater) sitting at a worn wooden table, leaning forward with intense concentration as his right index finger slowly writes stroke by stroke on the cracked, oil-filmed phone screen. A plain ceramic mug sits on the table. Upper left white speech/thought bubble with clean Simplified Chinese text: '美女我在通讯录里翻了好久，怎么没找到你？' Bottom right white rectangular narration box with clean Simplified Chinese text: '两个人聊了十几句天，硬生生手写了一上午。' Ample white space inside boxes, no gibberish, no extra labels."
+        },
+        {
+          "beat": "第三幅：屏幕另一端的批量流水线",
+          "visible_text": [
+            "谢谢大哥支持！",
+            "日均三点五四条视频，朋友圈一天八更，条条都回。"
+          ],
+          "transcript": "县城老嫂子：谢谢大哥支持！旁白：日均三点五四条视频，朋友圈一天八更，条条都回。",
+          "image_alt": "2:3竖幅彩色写实中近景，夜晚简朴县城卧室里，微胖圆脸、浓妆艳唇、烫染短发的五十多岁县城老嫂子穿着紧身针织衫和包臀裙，坐在补光灯前沙哑着嗓子对着支架手机微笑回复，屏幕冷光映亮她疲惫却挂着营业笑容的脸。",
+          "prompt": "2:3 vertical realistic manhua illustration, subtle gouache paper texture, night interior of a modest Chinese county bedroom illuminated by a clip-on ring light and phone screen glow against cool slate shadows. Medium close-up of character 1176 (50s slightly plump Chinese woman, round face, heavy makeup with distinct eyeliner and bright lipstick, permed dyed short hair, wearing a tight knit top and bodycon skirt) sitting by a plain bed, holding her phone and replying with a practiced smile, her throat visibly strained. Top right white speech bubble pointing to her with clean Simplified Chinese text: '谢谢大哥支持！' Bottom left white rectangular narration box with clean Simplified Chinese text: '日均三点五四条视频，朋友圈一天八更，条条都回。' Clean margins, no social media UI, no brands, no extra text."
+        },
+        {
+          "beat": "第四幅：跨省“我在白城等你”的误读",
+          "visible_text": [
+            "你在哪啊？我在白城等你啊！",
+            "他以为，这话是专程说给自己听的。"
+          ],
+          "transcript": "手机画外音：你在哪啊？我在白城等你啊！旁白：他以为，这话是专程说给自己听的。",
+          "image_alt": "2:3竖幅彩色写实双层对照构图，上半格是模糊手机屏幕里县城老嫂子凑近镜头挥手喊话的画面，下半格是县城老大爷在暮色小院里抬头怔住、攥紧手机的侧脸特写，晚风吹动灰针织帽边角。",
+          "prompt": "2:3 vertical realistic manhua illustration, split-level composition with a clean horizontal divider, subtle gouache paper texture, dusk amber and slate blue lighting. Upper half: close-up of the oil-smudged phone screen showing character 1176 waving warmly toward the viewer in soft-focus filter light, accompanied by a jagged white audio bubble reading '你在哪啊？我在白城等你啊！'. Lower half: side-profile close-up of character 115 (73-year-old man in grey knit beanie and navy quilted vest) standing in a quiet county courtyard at dusk, gripping the phone tightly with widened, moved eyes. Bottom white rectangular narration box with clean Simplified Chinese text: '他以为，这话是专程说给自己听的。' Well-spaced legible typography, no extra symbols."
+        },
+        {
+          "beat": "第五幅：同一条链条上的沉重账本",
+          "visible_text": [
+            "儿子念大专、彩礼和债，全压在这一头。",
+            "另一头，是连二十块都舍不得掏的口袋。"
+          ],
+          "transcript": "旁白上：儿子念大专、彩礼和债，全压在这一头。旁白下：另一头，是连二十块都舍不得掏的口袋。",
+          "image_alt": "2:3竖幅彩色写实纵深构图，前景昏暗台灯下县城老嫂子低头翻看一沓皱巴巴的纸质账单与催款单据，眉头紧锁；背景虚化处老旧防盗门外仿佛站着游手好闲的年轻身影，画面色调冷峻压抑。",
+          "prompt": "2:3 vertical realistic manhua illustration, subtle gouache paper texture, dim warm desk lamp contrasting with cold slate room shadows, modest Chinese county apartment. Medium shot of character 1176 (50s woman in tight sweater, heavy makeup slightly smudged at the end of the day) sitting at a small table looking down anxiously at a stack of crumpled paper bills and handwritten debt notes without any readable numbers or logos, her hand resting on her forehead. In the softly blurred background near a plain metal apartment door stands the silhouette of a slouching young man. Top left white narration box: '儿子念大专、彩礼和债，全压在这一头。' Bottom right white narration box: '另一头，是连二十块都舍不得掏的口袋。' Crisp Simplified Chinese text, generous padding, no forged IDs or brand marks."
+        },
+        {
+          "beat": "第六幅：临沂老大爷五进白城",
+          "visible_text": [
+            "临沂有位老大爷，前前后后五进白城。",
+            "拎着一只旧布旅行袋，又一次站到了陌生站台。"
+          ],
+          "transcript": "旁白上：临沂有位老大爷，前前后后五进白城。旁白下：拎着一只旧布旅行袋，又一次站到了陌生站台。",
+          "image_alt": "2:3竖幅彩色写实全景镜头，北方县级小城火车站出站口外，微寒阴天光线下，69岁瘦高个的县城临沂老大爷戴旧细金框眼镜、穿深棕棉夹克和深蓝毛衣，一手拎洗得发白的帆布旅行袋，一手握着手机四处张望，周围是普通县城行人与出租车。",
+          "prompt": "2:3 vertical realistic manhua illustration, subtle gouache paper texture, overcast cool slate daylight with muted amber accents, ordinary northern Chinese county train station plaza without any station name signs. Full-length establishing shot of character 479 (69-year-old tall slender Chinese man, narrow rectangular face, wide forehead, sparse grey-white eyebrows, small inner-double eyelids, large nose tip, thin lips with slightly drooping corners, short grey hair, old thin gold-rimmed glasses, wearing a dark brown cotton jacket over a dark blue sweater and dark trousers) standing outside the exit carrying a worn canvas travel bag in one hand and holding his phone in the other, looking around expectantly. Top left white narration box: '临沂有位老大爷，前前后后五进白城。' Bottom right white narration box: '拎着一只旧布旅行袋，又一次站到了陌生站台。' No signage text, no brand logos, clean readable bubbles."
+        },
+        {
+          "beat": "第七幅：小宾馆里的第一天等待",
+          "visible_text": [
+            "我到了，就在车站旁边的宾馆里。",
+            "消息发出去，屏幕再没亮起新回信。"
+          ],
+          "transcript": "县城临沂老大爷（低声自语）：我到了，就在车站旁边的宾馆里。旁白：消息发出去，屏幕再没亮起新回信。",
+          "image_alt": "2:3竖幅彩色写实室内中景，普通县城小宾馆标间里，白色床单整齐、老式木床头柜上放着暖水瓶，临沂老大爷坐在床沿，旧布旅行袋搁在脚边，他低头一笔一划发完消息后把手机捧在膝上静静等着，窗帘透进午后斜阳。",
+          "prompt": "2:3 vertical realistic manhua illustration, subtle gouache paper texture, afternoon amber sunlight filtering through thin curtains into an ordinary modest Chinese county guesthouse room with cool slate shadows. Medium shot of character 479 (69-year-old slender man with thin gold-rimmed glasses, dark brown cotton jacket, dark blue sweater) sitting upright on the edge of a plain white-sheeted single bed, his worn canvas travel bag resting by his feet, a classic thermos bottle on the wooden nightstand. He holds his smartphone in both hands on his lap, waiting quietly. Upper left white speech bubble pointing to him: '我到了，就在车站旁边的宾馆里。' Bottom right white narration box: '消息发出去，屏幕再没亮起新回信。' No hotel names, no room numbers, crisp legible Simplified Chinese."
+        },
+        {
+          "beat": "第八幅：三天三夜的时间流逝",
+          "visible_text": [
+            "第一夜，第二夜，第三夜……",
+            "整整三天三夜，房间里只有暖水瓶凉了又热。"
+          ],
+          "transcript": "旁白上：第一夜，第二夜，第三夜……旁白下：整整三天三夜，房间里只有暖水瓶凉了又热。",
+          "image_alt": "2:3竖幅彩色写实斜向蒙太奇构图，同一间小宾馆窗边，从夜色路灯到清晨微光再到黄昏余晖的光影变化中，临沂老大爷始终穿着深棕棉夹克坐在靠窗旧扶手椅上，双手捧着温水杯，身旁小桌放着没动过的馒头与旧手机，神情从期盼渐渐沉静下来。",
+          "prompt": "2:3 vertical realistic manhua illustration, subtle gouache paper texture, poetic diagonal light transition from cold slate night streetlight to pale dawn and dim dusk across a modest county hotel window. Medium shot of character 479 (69-year-old man with thin gold-rimmed glasses, short grey hair, dark brown cotton jacket over dark blue sweater) seated in a plain armchair beside the window, both hands wrapped around a warm glass cup, his smartphone lying face-up on the small side table next to a simple steamed bun in a plain paper bag. His expression is calm, tired, and patient. Top left white narration box: '第一夜，第二夜，第三夜……' Bottom right white narration box: '整整三天三夜，房间里只有暖水瓶凉了又热。' Ample margins, no UI, no logos."
+        },
+        {
+          "beat": "第九幅：荒诞的口播调侃",
+          "visible_text": [
+            "“在宾馆等三天哪能体现诚意？”",
+            "“你直接在白城租个房子试试呢？”"
+          ],
+          "transcript": "屏幕画外调侃声：“在宾馆等三天哪能体现诚意？”“你直接在白城租个房子试试呢？”",
+          "image_alt": "2:3竖幅彩色写实特写，第四天清晨冷灰光线里，临沂老大爷站在宾馆大厅靠窗玻璃前，低头看着手机屏幕，玻璃倒影出他清瘦疲惫的脸与空荡荡的县城街道，上方两个错落的锯齿形白底画外音气泡呈现调侃口播。",
+          "prompt": "2:3 vertical realistic manhua illustration, subtle gouache paper texture, cool slate morning light with faint amber reflections on a plain glass lobby window of an ordinary county hotel. Close-up three-quarter view of character 479 (69-year-old slender man with thin gold-rimmed glasses, dark brown cotton jacket, dark blue sweater) standing by the window looking down at his phone, his tired face faintly reflected in the glass against an empty quiet county street outside. Near the top right, two staggered jagged white voiceover bubbles with clean Simplified Chinese text: '“在宾馆等三天哪能体现诚意？”' and '“你直接在白城租个房子试试呢？”'. Clean whitespace, no signs, no IDs, no extra text."
+        },
+        {
+          "beat": "第十幅：空等之后的留白停顿",
+          "visible_text": [
+            "三天三夜过去，白城的风依旧吹着。",
+            "他后来回没回临沂、有没有第六回，没人知道。"
+          ],
+          "transcript": "旁白上：三天三夜过去，白城的风依旧吹着。旁白下：他后来回没回临沂、有没有第六回，没人知道。",
+          "image_alt": "2:3竖幅彩色写实远景留白构图，秋末冬初的县城宽阔马路边，临沂老大爷手提旧布旅行袋独自站在公交站牌旁，微风吹起衣角，他把手机揣回棉夹克内袋，抬头望向灰蓝天空下延伸向远方的路口，未作任何动作。",
+          "prompt": "2:3 vertical realistic manhua illustration, subtle gouache paper texture, crisp late-autumn slate blue sky with low pale amber horizon light, wide quiet northern Chinese county avenue. Wide medium-long shot from behind and slightly to the side of character 479 (69-year-old tall slender man in dark brown cotton jacket, dark blue sweater, short grey hair, thin gold-rimmed glasses) standing alone at a plain county bus stop with his worn canvas travel bag at his side. He has just tucked his phone back into his inner jacket pocket and stands still, looking toward the open crossroads ahead in the breeze. Top left white narration box: '三天三夜过去，白城的风依旧吹着。' Bottom right white narration box: '他后来回没回临沂、有没有第六回，没人知道。' Clean composition, ample white space in text boxes, no readable street signs or brand logos."
+        }
+      ]
     }
   ]
 }
