@@ -1,0 +1,15 @@
+# CountyUkiyoe-Comics
+
+> On his first shift at the breakfast stall, Chen He’s wontons fall apart. What will the regular say? Start with one line and read on.
+
+- [Repository](https://github.com/yuxuan6426/CountyUkiyoe-Comics)
+- [中英文任务指南](https://yuxuan6426.github.io/CountyUkiyoe-Comics/guide/)
+- [English guide](https://yuxuan6426.github.io/CountyUkiyoe-Comics/guide/?lang=en)
+- [Instructions](https://raw.githubusercontent.com/yuxuan6426/CountyUkiyoe-Comics/main/AGENTS.md)
+- [Task metadata](https://yuxuan6426.github.io/CountyUkiyoe-Comics/agent.json)
+- [Extended context](https://yuxuan6426.github.io/CountyUkiyoe-Comics/llms-full.txt)
+
+早市上，新来的陈禾把馄饨煮散了。熟客赵叔会怎么说？翻一幅画，沿着一句对白读完一话。
+
+Python 3.13+ · python tools/reuse.py list · python tools/reuse.py show wonton
+保留话数、幅号、原作链接和署名。按需取单幅文字稿，不改画面，不扩写情节，不把创作参考当作出场记录。 Keep the chapter, panel, original link and credit. Fetch only the requested transcript. Preserve the art and story. A reference does not establish an appearance.

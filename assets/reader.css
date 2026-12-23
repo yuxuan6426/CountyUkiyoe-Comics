@@ -1,10 +1,5 @@
 :root {
-  color-scheme: light;
-  --paper: #ffffff;
-  --ink: #18181b;
-  --muted: #52525b;
-  --line: #e4e4e7;
-  --gutter: clamp(.75rem, 3vw, 2rem);
+  --gutter: clamp(1rem, 3vw, 2rem);
   font-family: "Atkinson Hyperlegible Next", "Microsoft YaHei", system-ui, sans-serif;
   font-synthesis: none;
 }
@@ -183,3 +178,91 @@ main { padding-block-end: max(3rem, env(safe-area-inset-bottom)); }
 .accessible-text li + li { margin-block-start: .75rem; }
 
 .transcript-lines { display: block; white-space: pre-line; }
+
+/* Full-height panels keep their original proportions at every reading width. */
+:root{
+ --paper:#fffdf7;--ink:#241f1a;--muted:#514c42;--line:#cec6b6;
+ --accent:#93381c;--shade:#f5efdf;
+ --serif:"STZhongsong","Songti SC","SimSun",Georgia,serif;
+ color-scheme:light dark;
+}
+@media(prefers-color-scheme:dark){
+ :root{--paper:#191715;--ink:#f9f3e6;--muted:#d5cbbc;--line:#6f675d;--accent:#ffb093;--shade:#302c27}
+}
+[hidden]{display:none!important}
+html{scroll-padding-top:14px}
+body{font-size:1.0625rem}
+:is(a,button,summary,input):focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+a:hover,summary:hover,button:hover{color:var(--accent)}
+button,input,textarea{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);padding:.55rem .85rem;min-height:44px}
+button{cursor:pointer}
+.skip{position:absolute;top:-99px}.skip:focus{top:0;background:var(--paper);padding:12px}
+.masthead{border-bottom:2px solid var(--ink)}
+.masthead .measure,.reading-links,.browse,.panel figcaption,.search-row,.chapter-head{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.masthead .measure{justify-content:space-between;min-height:64px;gap:.5rem}
+.masthead .brand{font:700 1.25rem var(--serif);text-decoration:none;gap:.65rem}
+.brand span{font:500 .88rem system-ui,sans-serif;color:var(--accent)}
+h1,h2,h3,.start,.accessible-text summary{font-family:var(--serif)}
+.folio{font:600 .95rem/1.6 Consolas,"Microsoft YaHei",monospace;color:var(--accent);letter-spacing:.055em}
+.hero{
+ display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,.92fr);align-items:center;
+ gap:clamp(2rem,5vw,5rem);padding-block:clamp(1.5rem,4vw,3.25rem)
+}
+.hero h1{font-size:clamp(3.1rem,7vw,5.7rem);line-height:1.12;margin-block:.65rem 1.3rem;letter-spacing:.01em}
+.hero-copy>p:not(.folio){font-size:clamp(1.05rem,1.65vw,1.29rem);line-height:1.85;max-width:27em}
+.reading-links{gap:.6rem 1.3rem;margin-top:1.3rem}
+.reading-links a,.browse a,.hero-copy>a,.chapter-intro summary,.chapter-card summary{display:inline-flex;align-items:center;min-height:44px}
+summary{cursor:pointer}
+.reading-links .start{background:var(--accent);color:var(--paper);padding:.75rem 1.1rem;text-decoration:none;font-weight:700}
+.start:hover{text-decoration:underline}
+.hero-copy>a{margin-top:.75rem}.front{margin:0;max-width:21.4rem;justify-self:center}
+.front img{display:block;border:1px solid var(--ink);width:100%;height:auto}
+.front figcaption{color:var(--muted);font-size:.9rem;margin-top:.5rem;text-align:center}
+.chapter-directory{border-top:3px double var(--ink);padding-top:2rem}
+.chapter-directory h2{font-size:1.8rem}
+.browse{gap:.15rem 1.5rem}
+#search{padding:1.45rem;background:var(--shade);margin:1.6rem 0 2.5rem}
+#query{min-width:0;flex:1}
+.search-row{gap:.45rem;margin-top:.6rem}
+#query::placeholder{color:var(--muted)}
+#hits{font-size:.96rem;color:var(--muted);margin:.85rem 0 0}
+#hits:empty,#matches:empty{display:none}
+#matches{padding-left:1.85rem}
+#matches a{display:inline-block;min-height:44px;padding-block:.45rem;margin-right:1rem}
+#matches a+a{color:var(--accent)}
+#matches li{border-bottom:1px solid var(--line)}
+.season-group{margin-top:1.3rem}.season-group+.season-group{margin-top:3.25rem}
+.chapter-head{flex-wrap:nowrap;align-items:flex-start;gap:.8rem}
+.chapter-head .folio{padding-top:.35rem}
+.chapter-card{border-color:var(--ink)}
+.chapter-card details{margin-top:auto}
+.chapter-card .chapter-meta{margin-top:0}
+.chapter-card summary,.chapter-intro summary{color:var(--accent);font-size:.95rem}
+:is(.chapter-card,.chapter-intro) summary:before{content:"＋";margin-right:.4rem}
+:is(.chapter-card,.chapter-intro) details[open] summary:before{content:"－"}
+.chapter-intro .reading-links{margin-top:.3rem;font-size:1rem}
+.panel figcaption{justify-content:space-between;font-size:.93rem;gap:.2rem .75rem;color:var(--muted)}
+.panel figcaption > *{min-height:44px;display:inline-flex;align-items:center}
+.panel figcaption button{background:none;border:none;padding:.3rem 0;text-decoration:underline;text-underline-offset:.2em}
+.panel:target figcaption a:first-child,.source-review{color:var(--accent);font-weight:700}
+.panel:focus,.accessible-text li:focus{outline:none}
+.accessible-text ol{list-style:none;padding:0}
+.accessible-text li{padding:1rem 0;border-bottom:1px solid var(--line)}
+.accessible-text li:target{border-left:4px solid var(--accent);padding:1rem;background:var(--shade)}
+.accessible-text li>a{display:inline-flex;min-height:44px;align-items:center;font-size:.95rem}
+.accessible-text strong{display:block;color:var(--muted);font-weight:500;font-size:.96rem}
+.transcript-lines{font:1.25rem/1.8 var(--serif);margin-top:.75rem}
+#copy-result{background:var(--ink);color:var(--paper);position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);padding:.8rem;text-align:center;width:min(92vw,24rem);z-index:2}
+#manual{background:var(--paper);color:var(--ink);width:min(90vw,35rem)}
+#manual textarea{width:100%;display:block;margin:1rem 0}
+footer.measure{padding:1.25rem var(--gutter) 3rem;border-top:1px solid var(--line);font-size:.91rem;color:var(--muted)}
+@media(max-width:720px){
+ .hero{grid-template-columns:1fr;gap:1.3rem;padding-block:1.65rem}
+ .hero-copy>p:not(.folio){max-width:35em}.hero h1{font-size:clamp(2.6rem,12vw,3.6rem);margin-block:.4rem .85rem}
+ .reading-links{margin-top:1.1rem;gap:.8rem 1.1rem}
+ .front{max-width:min(90%,19rem)}
+ .chapter-directory h2{font-size:1.55rem}.chapter-card h3{font-size:1.3rem}
+ .chapter-card{padding-bottom:0}
+ #search{padding:1rem}#query{font-size:1rem}
+ .masthead .brand{font-size:1.125rem}
+}
