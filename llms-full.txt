@@ -1,0 +1,70 @@
+# CountyUkiyoe-Comics
+
+> On his first shift at the breakfast stall, Chen He’s wontons fall apart. What will the regular say? Start with one line and read on.
+
+- [Repository](https://github.com/yuxuan6426/CountyUkiyoe-Comics)
+- [中英文任务指南](https://yuxuan6426.github.io/CountyUkiyoe-Comics/guide/)
+- [English guide](https://yuxuan6426.github.io/CountyUkiyoe-Comics/guide/?lang=en)
+- [Instructions](https://raw.githubusercontent.com/yuxuan6426/CountyUkiyoe-Comics/main/AGENTS.md)
+- [Task metadata](https://yuxuan6426.github.io/CountyUkiyoe-Comics/agent.json)
+- [Extended context](https://yuxuan6426.github.io/CountyUkiyoe-Comics/llms-full.txt)
+
+早市上，新来的陈禾把馄饨煮散了。熟客赵叔会怎么说？翻一幅画，沿着一句对白读完一话。
+
+Python 3.13+ · python tools/reuse.py list · python tools/reuse.py show wonton
+保留话数、幅号、原作链接和署名。按需取单幅文字稿，不改画面，不扩写情节，不把创作参考当作出场记录。 Keep the chapter, panel, original link and credit. Fetch only the requested transcript. Preserve the art and story. A reference does not establish an appearance.
+
+## wonton · 赵叔说“夹不起来”，是哪一幅？ / Where is the line about the wontons?
+
+[season.json](https://github.com/yuxuan6426/CountyUkiyoe-Comics/blob/main/season.json#L2029)
+python tools/reuse.py show wonton
+从一句原话定位画面和文字稿。 Find a panel and its transcript from one line.
+唯一结果在第 15 话第 4 幅。画面和文字稿分别指向 #panel-04 与 #text-04。 Chapter 15, panel 4 is the sole match. The anchors are #panel-04 and #text-04.
+
+## stall · A01 这个摊位出现在哪几话？ / Follow stand A01 through the night market
+
+[season.json](https://github.com/yuxuan6426/CountyUkiyoe-Comics/blob/main/season.json#L2954)
+python tools/reuse.py show stall
+查台词和画面说明，按话数分组。 Check dialogue and descriptions by chapter.
+第 21 至 24 话依次命中 3、3、1、6 幅。画面说明也参与检索。 Chapters 21–24 match 3, 3, 1 and 6 panels. Scene descriptions are indexed too.
+
+## balance · 谁说“谁签字谁担尾款”？ / Who mentions the final banquet bill?
+
+[season.json](https://github.com/yuxuan6426/CountyUkiyoe-Comics/blob/main/season.json#L2239)
+python tools/reuse.py show balance
+区分原话和画面说明。 Distinguish speech and visual notes.
+王二丫说“谁签字谁担尾款。”黑板变动属于画面说明。 Wang Erya speaks. The change on the board is visual context.
+
+## ginger · 末班车和一罐姜片怎么引用？ / Credit the last-bus panel
+
+[season.json](https://github.com/yuxuan6426/CountyUkiyoe-Comics/blob/main/season.json#L1784)
+python tools/reuse.py show ginger
+生成链接、编号和署名。 Prepare the links, number and credit.
+陶罐故事的 #panel-01，附县城浮世绘竖屏连环画 · yuxuan6426 和 CC BY-NC-ND 4.0。 The citation links to #panel-01 of the jar story and includes credit and CC BY-NC-ND 4.0.
+
+## work-47 · 第 47 篇能佐证哪张卡？ / Which profile lists work 47?
+
+[reference-map.json](https://github.com/yuxuan6426/CountyUkiyoe-Comics/blob/main/reference-map.json#L24)
+python tools/reuse.py show work-47
+对照原始编目与固定图鉴。 Compare the editorial references with the pinned gallery.
+两张卡都列第 205 篇。47 是 0098 的作品索引，0006 的 47 仅保留原编目待核。 Both list 205. Work 47 is direct for 0098. Its connection to 0006 is unconfirmed.
+
+## cast · 参考过的人物，就是出场人物吗？ / Do all sources appear in the cast?
+
+[tools/comic_data.py](https://github.com/yuxuan6426/CountyUkiyoe-Comics/blob/main/tools/comic_data.py#L32)
+python tools/reuse.py show cast
+对照第 20 话的人物名单与第六份参考材料。 Compare chapter 20’s cast with its sixth reference.
+0119 是创作材料，作品索引有 16 和 18，70 仅见于背景说明。 0119 is a source. Works 16 and 18 are direct, 70 is background. The cast has a separate list.
+
+## seasons · 四季分别有多少话？ / How many chapters are in each season?
+
+[tools/panels.py](https://github.com/yuxuan6426/CountyUkiyoe-Comics/blob/main/tools/panels.py#L20)
+python tools/reuse.py show seasons
+按季汇总目录。 Group the chapter list by season.
+四季各有 12、4、4、8 话，分别为 120、40、48、96 幅，共 304 幅。 The seasons have 12, 4, 4 and 8 chapters with 120, 40, 48 and 96 panels. The total is 304.
+
+第 1、3、4 季取材于图鉴。第 2 季是原创虚构故事。Gemini Carbon 负责剧本与分镜，GPT Image 生成插画。 Seasons 1, 3 and 4 draw on the gallery. Season 2 is original fiction. Scripts and storyboards by Gemini Carbon. Illustrations by GPT Image.
+
+图鉴材料与出场人物分列。第 3 话 0006 对应的第 47 篇仍待核。角色关系和故事情节均为虚构。 The cast and the gallery references are listed separately. Chapter 3’s link between card 0006 and work 47 is unconfirmed. Relationships and events are fictional.
+
+县城浮世绘竖屏连环画 · yuxuan6426　原创图文 CC BY-NC-ND 4.0，代码 AGPL-3.0-only。第三方材料权利归各权利人。 县城浮世绘竖屏连环画 · yuxuan6426. Original work under CC BY-NC-ND 4.0. Code under AGPL-3.0-only. Third-party rights remain with their owners.
